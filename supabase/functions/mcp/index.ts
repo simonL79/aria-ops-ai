@@ -28,7 +28,7 @@ var SERVICES = [
   { name: "Remove Google Reviews", path: "/services/remove-google-reviews", description: "Remove fake or defamatory Google reviews." },
   { name: "Online Impersonation (UK)", path: "/services/online-impersonation-uk", description: "Tackle online impersonation and fake profiles." },
   { name: "Brand Protection", path: "/services/brand-protection", description: "Protect brand assets and identity online." },
-  { name: "Legal Shield", path: "/services/legal-shield", description: "General legal information, evidence organisation and draft letters for solicitor review. Not a law firm, not legal advice." }
+  { name: "Legal Shield", path: "/services/legal-shield", description: "Legal escalation workflow for reputation threats." }
 ];
 var list_services_default = defineTool({
   name: "list_reputation_services",
