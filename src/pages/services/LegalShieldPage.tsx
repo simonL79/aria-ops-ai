@@ -65,8 +65,8 @@ const supportAreas: { icon: React.ElementType; title: string; items: string[]; h
     icon: Trophy,
     title: 'Sports & Entertainment',
     items: ['Athlete contracts', 'Sponsorship agreements', 'Image rights', 'Commercial partnerships', 'Management agreements', 'Intellectual property awareness', 'Dispute preparation'],
-    href: '/athlete-reputation-management#capabilities',
-    linkLabel: 'Explore athlete reputation',
+    href: '/services/legal-shield/athletes',
+    linkLabel: 'Explore athlete reputation Legal Shield',
   },
   {
     icon: Building2,
@@ -391,6 +391,14 @@ const LegalShieldPage = () => {
         <div className="container mx-auto px-6 max-w-5xl"><SectionDivider /></div>
 
         {/* What the product produces */}
+        <section className="container mx-auto px-6 py-12 max-w-4xl">
+          <div className="glass-card border-primary/40 p-8">
+            <Trophy className="h-8 w-8 text-primary mb-4" aria-hidden="true" />
+            <h2 className="font-display text-3xl font-semibold mb-4">Legal Shield for sport and professional life</h2>
+            <p className="text-muted-foreground leading-relaxed mb-6">Athletes, fighters, creators and executives can organise impersonation, harassment, disputed sponsor claims, contracts and fight-week incident evidence. Prepare safeguarding referrals and an agreed agent, manager or promoter hand-off with consent. The same plan limits apply; legal advice remains with a separately instructed solicitor.</p>
+            <Button asChild variant="outline"><Link to="/services/legal-shield/athletes">Explore athlete reputation Legal Shield <ArrowRight className="ml-2 h-4 w-4" /></Link></Button>
+          </div>
+        </section>
         <section className="container mx-auto px-6 py-12 max-w-4xl">
           <h2 className="font-display text-3xl md:text-4xl font-semibold mb-8">What the product produces</h2>
           <div className="grid md:grid-cols-2 gap-6">

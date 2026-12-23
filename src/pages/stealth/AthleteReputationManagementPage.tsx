@@ -93,6 +93,7 @@ const cfg: StealthPageConfig = {
     { q: 'Do you cover combat sports?', a: 'Yes, boxing, MMA and combat-sport athletes are a core engagement type, given the visibility, sponsor sensitivity and historic-content profile of the sport.' },
   ],
   relatedLinks: [
+    { to: '/services/legal-shield/athletes', label: 'Athlete Reputation Legal Shield' },
     { to: '/executive-reputation-protection', label: 'Executive Reputation Protection' },
     { to: '/founder-reputation-protection', label: 'Founder Reputation Protection' },
     { to: '/crisis-reputation-management', label: 'Crisis Reputation Management' },

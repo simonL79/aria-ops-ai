@@ -80,6 +80,7 @@ const SimonLindsayAriaPage = () => (
       },
     ]}
     related={[
+      { label: 'Athlete reputation Legal Shield', href: '/services/legal-shield/athletes' },
       { label: 'Simon Lindsay: AI', href: '/simon-lindsay/ai' },
       { label: 'Simon Lindsay: Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
       { label: 'Brand Protection (UK)', href: '/services/brand-protection' },

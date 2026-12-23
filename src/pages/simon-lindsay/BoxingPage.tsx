@@ -74,6 +74,7 @@ const SimonLindsayBoxingPage = () => (
       },
     ]}
     related={[
+      { label: 'Athlete reputation Legal Shield', href: '/services/legal-shield/athletes' },
       { label: 'Simon Lindsay: Commercial Strategist', href: '/simon-lindsay/commercial-strategist' },
       { label: 'Simon Lindsay: Entrepreneur', href: '/simon-lindsay/entrepreneur' },
       { label: 'Brand Protection (UK)', href: '/services/brand-protection' },

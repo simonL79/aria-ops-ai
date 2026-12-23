@@ -11,3 +11,9 @@
 - [x] Confirm VAT-inclusive prices, the 90-day initial period and 30 days’ cancellation notice with Simon.
 - [x] Align confirmed billing wording across preview, FAQ/schema, terms, llms and saved chat instructions.
 - [x] Check billing wording and pricing tests without publishing or deploying.
+
+# Sports and professional Legal Shield (preview only)
+
+- [x] Add dedicated athlete/professional page, use cases, consent and safeguarding boundaries.
+- [x] Link from Legal Shield, athlete and Simon/NNSM positioning; align FAQ schema and llms.
+- [x] Check routes, tier content and desktop/mobile preview without deployment.

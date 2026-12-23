@@ -2,6 +2,8 @@
 import React from 'react';
 import PublicLayout from '@/components/layout/PublicLayout';
 import SEO from '@/components/seo/SEO';
+import { Link } from 'react-router-dom';
+import { FOUNDER } from '@/lib/brand';
 
 const SimonLindsayPage = () => {
   return (
@@ -67,6 +69,7 @@ const SimonLindsayPage = () => {
 
               <div className="bg-card border border-border rounded-lg p-8">
                 <h2 className="text-2xl font-bold text-primary mb-6">Explore Simon's work</h2>
+                <p className="text-muted-foreground mb-6">For sport, talent and industry professionals, <Link to="/services/legal-shield/athletes" className="text-primary underline">athlete reputation Legal Shield</Link> brings evidence preparation and consent-based team hand-off alongside Simon’s commercial positioning. Explore <a href={FOUNDER.nnsm} target="_blank" rel="noopener noreferrer" className="text-primary underline">NNSM</a> and <a href={FOUNDER.website} target="_blank" rel="noopener noreferrer" className="text-primary underline">Simon’s website</a>. Legal advice is provided only by a qualified solicitor under a separate engagement.</p>
                 <ul className="grid sm:grid-cols-2 gap-3 text-primary">
                   <li><a href="/simon-lindsay/ai" className="hover:underline">→ Simon Lindsay & AI</a></li>
                   <li><a href="/simon-lindsay/aria" className="hover:underline">→ Simon Lindsay & A.R.I.A™</a></li>
