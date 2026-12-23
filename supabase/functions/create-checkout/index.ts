@@ -12,20 +12,20 @@ const corsHeaders = {
 // amount is in pence; interval is the billing cadence for the subscription.
 const PLAN_PRICES: Record<string, { name: string; description: string; amount: number; interval: "month" | "year" }> = {
   "basic": {
-    name: "A.R.I.A™ Personal Shield",
-    description: "Reputation monitoring + everyday legal protection",
+    name: "A.R.I.A™ Monitor",
+    description: "Monthly search and AI description check, evidence log, alert summary and self-serve next steps",
     amount: 2900,
     interval: "month",
   },
   "individual": {
-    name: "A.R.I.A™ Creator Shield",
-    description: "Reputation + defamation prep for creators & public figures",
+    name: "A.R.I.A™ Protect",
+    description: "Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report",
     amount: 9700,
     interval: "month",
   },
   "pro": {
-    name: "A.R.I.A™ Business Shield",
-    description: "Executive & business protection with full legal support",
+    name: "A.R.I.A™ Defend",
+    description: "Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation",
     amount: 39700,
     interval: "month",
   },

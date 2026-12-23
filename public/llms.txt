@@ -47,10 +47,13 @@
 
 ## Pricing
 
-- Personal Shield: £29 per month
-- Creator Shield: £97 per month
-- Business Shield: £397 per month
+- Monitor: £29 per month. Monthly search and AI description check, evidence log, alert summary and self-serve next steps.
+- Protect: £97 per month. Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report.
+- Defend: £397 per month. Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation.
 - These are the only published prices. Private audits, campaigns, the Crisis Pack, A.R.I.A Shield membership and enterprise programmes are quoted on application.
+
+- Monitoring frequencies are not response-time promises or round-the-clock support. No guarantee of correction or removal. General information only, not legal advice.
+- Monthly automatic renewal. Current terms specify a 90-day initial engagement, then cancellation on reasonable notice unless otherwise agreed in writing. VAT treatment and the exact cancellation notice period await confirmation: confirm before subscribing.
 
 ## Resources
 

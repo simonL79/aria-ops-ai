@@ -6,6 +6,7 @@ import { Check, Loader2 } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
+import { PRICE_LADDER, PLAN_COMPARISON, PLAN_LIMITATIONS, BILLING_TERMS } from '@/lib/brand';
 
 type PlanId = 'basic' | 'individual' | 'pro';
 
@@ -60,88 +61,13 @@ const PricingSection = () => {
     }
   }, [handleCheckout]);
 
-  const plans: Array<{
-    id: PlanId;
-    name: string;
-    price: string;
-    period: string;
-    description: string;
-    features: string[];
-    buttonText: string;
-    popular: boolean;
-  }> = [
-    {
-      id: "basic",
-      name: "Personal Shield",
-      price: "£29",
-      period: "/month",
-      description: "Reputation monitoring + everyday legal protection",
-      features: [
-        "Personal reputation monitoring",
-        "Basic threat detection",
-        "Legal Shield: guided intake & AI legal information",
-        "Evidence timeline & document organisation",
-        "1 solicitor-ready case pack / month",
-        "Email support",
-      ],
-      buttonText: "Get Started",
-      popular: false
-    },
-    {
-      id: "individual",
-      name: "Creator Shield",
-      price: "£97",
-      period: "/month",
-      description: "For creators & public figures, reputation + defamation prep",
-      features: [
-        "Advanced reputation & social media monitoring",
-        "Search engine tracking",
-        "Legal Shield: defamation & harassment evidence prep",
-        "Removal request preparation",
-        "Unlimited solicitor-ready case packs",
-        "OCR evidence extraction & malware scanning",
-        "Priority email support",
-      ],
-      buttonText: "Get Started",
-      popular: true
-    },
-    {
-      id: "pro",
-      name: "Business Shield",
-      price: "£397",
-      period: "/month",
-      description: "Executive & business protection with full legal support",
-      features: [
-        "Executive protection suite",
-        "Advanced threat intelligence & real-time alerts",
-        "Public data-leak monitoring",
-        "Legal Shield: contracts, invoices & supplier disputes",
-        "Crisis evidence packs & solicitor handover files",
-        "Partner solicitor network access",
-        "Crisis response team",
-        "Priority support",
-      ],
-      buttonText: "Get Started",
-      popular: false
-    }
-  ];
-
-  const enterprisePlan = {
-    name: "Enterprise",
-    price: "Quoted on application", period: "",
-    description: "Full organization coverage with bespoke legal & reputation cover",
-    features: [
-      "Full organization coverage",
-      "Custom threat models",
-      "Multi-entity reputation & legal monitoring",
-      "Dedicated account manager",
-      "Bespoke solicitor network arrangements",
-      "API access & advanced analytics dashboard",
-      "Daily reports",
-      "Priority support",
-    ],
-    buttonText: "Contact Sales"
-  };
+  const plans = PRICE_LADDER.map((plan) => ({
+    ...plan,
+    price: `£${plan.monthlyGbp}`,
+    period: '/month',
+    buttonText: `Choose ${plan.name}`,
+    popular: plan.id === 'individual',
+  }));
 
   return (
     <section id="pricing" className="scroll-mt-24 py-28 md:py-36 bg-background">
@@ -151,7 +77,7 @@ const PricingSection = () => {
             Plans
           </span>
           <h2 className="font-display text-3xl md:text-5xl font-semibold mt-4 text-foreground">
-            One subscription. Intelligence and legal cover.
+            Monitor. Protect. Defend.
           </h2>
         </div>
         
@@ -166,7 +92,7 @@ const PricingSection = () => {
               {plan.popular && (
                 <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
                   <span className="bg-primary text-primary-foreground px-4 py-1 rounded-full text-sm font-bold">
-                    Most Popular
+                    Weekly monitoring
                   </span>
                 </div>
               )}
@@ -209,28 +135,23 @@ const PricingSection = () => {
           ))}
         </div>
 
-        <div className="max-w-3xl mx-auto mt-8">
-          <div className="glass-card p-8 transition-colors hover:border-primary/30 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-            <div className="flex-1">
-              <h3 className="font-display text-2xl font-semibold mb-2 text-primary">{enterprisePlan.name}</h3>
-              <div className="mb-3">
-                <span className="text-2xl font-bold text-foreground">{enterprisePlan.price}</span>
-                <span className="text-muted-foreground ml-1">{enterprisePlan.period}</span>
-              </div>
-              <p className="text-card-foreground mb-4">{enterprisePlan.description}</p>
-              <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2">
-                {enterprisePlan.features.map((feature, i) => (
-                  <li key={i} className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mr-2 mt-0.5 flex-shrink-0" />
-                    <span className="text-muted-foreground text-sm">{feature}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <Button asChild className="bg-primary hover:bg-primary/90 text-primary-foreground py-3 px-8 md:self-center whitespace-nowrap">
-              <Link to="/contact">{enterprisePlan.buttonText}</Link>
-            </Button>
+        <div className="max-w-5xl mx-auto mt-12">
+          <h3 className="font-display text-2xl font-semibold mb-6 text-foreground">Compare the three plans</h3>
+          <div className="overflow-x-auto rounded-xl border border-border" tabIndex={0} role="region" aria-label="Plan comparison">
+            <table className="w-full min-w-[680px] text-sm text-left">
+              <caption className="sr-only">Monthly A.R.I.A plan comparison</caption>
+              <thead className="bg-secondary text-foreground">
+                <tr><th scope="col" className="p-4">Included support</th>{plans.map((plan) => <th scope="col" key={plan.id} className="p-4">{plan.name}<span className="block font-normal text-muted-foreground">{plan.price} per month</span></th>)}</tr>
+              </thead>
+              <tbody>{PLAN_COMPARISON.map((row) => <tr key={row.label} className="border-t border-border"><th scope="row" className="p-4 font-medium text-foreground">{row.label}</th>{row.values.map((value, i) => <td key={i} className="p-4 text-muted-foreground align-top">{value}</td>)}</tr>)}</tbody>
+            </table>
           </div>
+          <p className="mt-6 text-sm text-muted-foreground leading-relaxed">{PLAN_LIMITATIONS}</p>
+          <div className="mt-6 glass-card p-6">
+            <h3 className="text-lg font-semibold text-foreground mb-2">Billing, renewal and cancellation</h3>
+            <p className="text-sm text-muted-foreground leading-relaxed">{BILLING_TERMS} <Link to="/terms" className="text-primary underline">Read current terms</Link>.</p>
+          </div>
+          <p className="mt-6 text-sm text-muted-foreground">Private audits, campaigns and enterprise programmes are quoted on application. <Link to="/contact" className="text-primary underline">Discuss a private engagement</Link>.</p>
         </div>
       </div>
     </section>

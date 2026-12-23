@@ -7,6 +7,7 @@ import { Check, Lock, Loader2, ArrowUpCircle } from 'lucide-react';
 import { supabase } from '@/integrations/supabase/client';
 import { useAuth } from '@/hooks/useAuth';
 import { toast } from 'sonner';
+import { PRICE_LADDER, PLAN_LIMITATIONS, BILLING_TERMS } from '@/lib/brand';
 
 type PlanId = 'basic' | 'individual' | 'pro';
 
@@ -19,51 +20,14 @@ interface Plan {
   highlight?: boolean;
 }
 
-const PLANS: Plan[] = [
-  {
-    id: 'basic',
-    name: 'Personal Shield',
-    priceLabel: '£29 / month',
-    blurb: 'Continuous monitoring and visibility into your digital footprint.',
-    features: [
-      { label: 'Live OSINT monitoring', included: true },
-      { label: 'Threat detection alerts', included: true },
-      { label: 'Monthly intelligence reports', included: true },
-      { label: 'Reputation Defence (Removal Requests)', included: false },
-      { label: 'Requiem suppression pipeline', included: false },
-      { label: 'Priority operator support', included: false },
-    ],
-  },
-  {
-    id: 'individual',
-    name: 'Creator Shield',
-    priceLabel: '£97 / month',
-    blurb: 'Everything in Personal Shield, plus active reputation defence and removals.',
-    highlight: true,
-    features: [
-      { label: 'Live OSINT monitoring', included: true },
-      { label: 'Threat detection alerts', included: true },
-      { label: 'Weekly intelligence reports', included: true },
-      { label: 'Reputation Defence (Removal Requests)', included: true },
-      { label: 'Requiem suppression pipeline', included: true },
-      { label: 'Priority operator support', included: false },
-    ],
-  },
-  {
-    id: 'pro',
-    name: 'Business Shield',
-    priceLabel: '£397 / month',
-    blurb: 'Full-spectrum protection for high-profile individuals and executives.',
-    features: [
-      { label: 'Live OSINT monitoring', included: true },
-      { label: 'Threat detection alerts', included: true },
-      { label: 'Real-time intelligence reports', included: true },
-      { label: 'Reputation Defence (Removal Requests)', included: true },
-      { label: 'Requiem suppression pipeline', included: true },
-      { label: 'Priority operator support', included: true },
-    ],
-  },
-];
+const PLANS: Plan[] = PRICE_LADDER.map((plan) => ({
+  id: plan.id,
+  name: plan.name,
+  priceLabel: `£${plan.monthlyGbp} / month`,
+  blurb: plan.description,
+  features: plan.features.map((label) => ({ label, included: true })),
+  highlight: plan.id === 'individual',
+}));
 
 const tierRank: Record<string, number> = { basic: 0, individual: 1, pro: 2 };
 
@@ -120,7 +84,7 @@ const PortalUpgrade = () => {
             <div>
               <div className="text-xs uppercase tracking-widest text-white/50">Current plan</div>
               <div className="text-2xl font-semibold text-white capitalize mt-1">
-                {loading ? '…' : currentTier}
+                {loading ? '…' : PRICE_LADDER.find((plan) => plan.id === currentTier)?.name ?? currentTier}
               </div>
             </div>
             <Badge variant="outline" className="border-orange-500/40 text-orange-400 bg-orange-500/10">
@@ -148,7 +112,7 @@ const PortalUpgrade = () => {
                       <h3 className="text-lg font-semibold text-white">{plan.name}</h3>
                       {plan.highlight && (
                         <Badge className="bg-orange-500/20 text-orange-300 border border-orange-500/40 hover:bg-orange-500/20">
-                          Most popular
+                          Weekly monitoring
                         </Badge>
                       )}
                     </div>
@@ -206,9 +170,7 @@ const PortalUpgrade = () => {
         </div>
 
         <p className="text-xs text-white/40 max-w-2xl">
-          Payments are processed securely via Stripe. Your portal access updates after our team confirms
-          the new subscription: usually within minutes. Need a custom Enterprise arrangement? Contact your
-          account manager.
+          {PLAN_LIMITATIONS} {BILLING_TERMS} Private engagements are quoted on application.
         </p>
       </div>
     </PortalLayout>

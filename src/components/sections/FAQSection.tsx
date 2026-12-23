@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
+import { PRICE_LADDER, PLAN_LIMITATIONS, BILLING_TERMS } from '@/lib/brand';
 
 export const faqs = [
   {
@@ -34,7 +35,7 @@ export const faqs = [
   },
   {
     question: "How quickly do you respond?",
-    answer: "Monitoring runs continuously and urgent matters are prioritised. Response times depend on the situation and are agreed with you at onboarding."
+    answer: "Monitor checks monthly, Protect monitors weekly and Defend monitors daily. These are monitoring frequencies, not guaranteed response times. We do not promise round-the-clock support or a fixed response time."
   },
   {
     question: "Is my data confidential?",
@@ -42,8 +43,10 @@ export const faqs = [
   },
   {
     question: "How does pricing work?",
-    answer: "There are three monthly plans: Personal Shield at £29, Creator Shield at £97 and Business Shield at £397. These are the only published prices. Private audits, campaigns and enterprise programmes are quoted on application."
-  }
+    answer: PRICE_LADDER.map((plan) => `${plan.name} at £${plan.monthlyGbp} per month: ${plan.features.join(", ")}.`).join(" ") + " These are the only published prices. Private audits, campaigns and enterprise programmes are quoted on application."
+  },
+  { question: "Do plans renew automatically, and how do VAT and cancellation work?", answer: BILLING_TERMS },
+  { question: "What are the limits of the service?", answer: PLAN_LIMITATIONS }
 ];
 
 export const homeFaqSchema = {

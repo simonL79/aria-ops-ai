@@ -26,7 +26,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'What\'s the cost of brand protection in the UK?',
-    a: 'A.R.I.A™ publishes three monthly plans: Personal Shield at £29, Creator Shield at £97 and Business Shield at £397. Private audits, campaigns and larger programmes are quoted on application.',
+    a: 'A.R.I.A™ publishes three monthly plans: Monitor at £29, Protect at £97 and Defend at £397. Private audits, campaigns and larger programmes are quoted on application.',
   },
 ];
 

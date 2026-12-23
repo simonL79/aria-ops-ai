@@ -38,8 +38,8 @@ describe('public price ladder', () => {
     const pricing = read('src/components/sections/PricingSection.tsx');
     for (const p of PRICE_LADDER) {
       expect(checkout).toMatch(new RegExp(`"${p.id}": \\{\\s*name: "A\\.R\\.I\\.A™ ${p.name}",[^}]*amount: ${p.monthlyGbp * 100},\\s*interval: "month"`));
-      expect(portal).toMatch(new RegExp(`id: '${p.id}',\\s*name: '${p.name}',\\s*priceLabel: '£${p.monthlyGbp} / month'`));
-      expect(pricing).toMatch(new RegExp(`id: "${p.id}",\\s*name: "${p.name}",\\s*price: "£${p.monthlyGbp}",\\s*period: "/month"`));
+      expect(portal).toContain('PRICE_LADDER.map');
+      expect(pricing).toContain('PRICE_LADDER.map');
     }
   });
 

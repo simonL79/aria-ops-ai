@@ -37,8 +37,20 @@ export const LAWFUL_COMMITMENTS = [
 
 /** The only public A.R.I.A prices. Everything else is quoted on application. */
 export const PRICE_LADDER = [
-  { id: 'basic', name: 'Personal Shield', monthlyGbp: 29 },
-  { id: 'individual', name: 'Creator Shield', monthlyGbp: 97 },
-  { id: 'pro', name: 'Business Shield', monthlyGbp: 397 },
+  { id: 'basic', name: 'Monitor', monthlyGbp: 29, description: 'Understand how you appear in search and AI descriptions.', features: ['Monthly search and AI description check', 'Evidence log', 'Alert summary', 'Self-serve next steps'] },
+  { id: 'individual', name: 'Protect', monthlyGbp: 97, description: 'Turn priority alerts into a clear correction plan.', features: ['Weekly monitoring', 'Priority alerts', 'Correction plan', 'Owner, due date and next step', 'Monthly report'] },
+  { id: 'pro', name: 'Defend', monthlyGbp: 397, description: 'Case-led support for complex reputation concerns.', features: ['Daily monitoring', 'Named case owner', 'Crisis response planning', 'Lawful correction/removal requests', 'Weekly report', 'Private consultation'] },
 ] as const;
+
+export const PLAN_COMPARISON = [
+  { label: 'Monitoring', values: ['Monthly search and AI description check', 'Weekly monitoring', 'Daily monitoring'] },
+  { label: 'Alerts', values: ['Alert summary', 'Priority alerts', 'Case-owner review'] },
+  { label: 'Action support', values: ['Evidence log and self-serve next steps', 'Correction plan with owner, due date and next step', 'Crisis response planning and lawful correction/removal requests'] },
+  { label: 'Reporting', values: ['Alert summary and evidence log', 'Monthly report', 'Weekly report'] },
+  { label: 'Personal support', values: ['Self-serve', 'Plan with assigned owner for each next step', 'Named case owner and private consultation'] },
+] as const;
+
+export const PLAN_LIMITATIONS = 'Monitoring uses public sources. Monitoring frequency is not a response-time promise or round-the-clock support. Lawful methods only, with no guarantee of correction or removal. General information only, not legal advice; consult a qualified solicitor for legal advice.';
+export const BILLING_TERMS = 'Billed monthly with automatic renewal. Current terms state a 90-day initial engagement, followed by cancellation on reasonable notice unless otherwise agreed in writing. VAT treatment and the exact cancellation notice period are awaiting confirmation. Please confirm these before subscribing.';
+
 export const PRICE_ON_APPLICATION = 'Quoted on application';

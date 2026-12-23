@@ -8,9 +8,9 @@ import LoginForm from "@/components/auth/LoginForm";
 import SEO from "@/components/seo/SEO";
 
 const PLAN_NAMES: Record<string, string> = {
-  basic: "Personal Shield",
-  individual: "Creator Shield",
-  pro: "Business Shield",
+  basic: "Monitor",
+  individual: "Protect",
+  pro: "Defend",
 };
 
 const Authentication = () => {

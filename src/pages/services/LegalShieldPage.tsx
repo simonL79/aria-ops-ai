@@ -131,7 +131,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'How does billing work?',
-    a: 'Personal Shield (£29/mo), Creator Shield (£97/mo) and Business Shield (£397/mo) are billed monthly by subscription. You can manage or cancel your membership from your account portal at any time. These are the only published prices. The Crisis Pack and any private audit or campaign are quoted on application.',
+    a: 'Monitor (£29/mo), Protect (£97/mo) and Defend (£397/mo) are billed monthly by subscription. Subscriptions renew automatically each month. Current terms specify a 90-day initial engagement, then cancellation on reasonable notice unless otherwise agreed in writing. VAT treatment and the exact cancellation notice period await confirmation; confirm before subscribing. These are the only published prices. The Crisis Pack and any private audit or campaign are quoted on application.',
   },
   {
     q: 'What is the Crisis Pack?',
@@ -216,26 +216,26 @@ const scopeLevels: {
 
 const packages = [
   {
-    name: 'Personal Shield',
+    name: 'Monitor',
     price: '£29',
     cadence: '/month',
-    for: 'Consumers, tenants, employees, online abuse, complaints and disputes.',
+    for: 'Monthly search and AI description check, evidence log, alert summary and self-serve next steps.',
     icon: ShieldCheck,
     featured: false,
   },
   {
-    name: 'Creator Shield',
+    name: 'Protect',
     price: '£97',
     cadence: '/month',
-    for: 'Influencers, fighters and public figures, reputation attacks, defamation preparation, removal requests and harassment evidence.',
+    for: 'Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report.',
     icon: Users,
     featured: true,
   },
   {
-    name: 'Business Shield',
+    name: 'Defend',
     price: '£397',
     cadence: '/month',
-    for: 'Small businesses: unpaid invoices, bad reviews, supplier issues, contracts and complaints.',
+    for: 'Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation. General information only, not legal advice.',
     icon: Scale,
     featured: false,
   },
