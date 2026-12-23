@@ -25,7 +25,7 @@ const PLANS: Plan[] = PRICE_LADDER.map((plan) => ({
   name: plan.name,
   priceLabel: `£${plan.monthlyGbp} / month`,
   blurb: plan.description,
-  features: plan.features.map((label) => ({ label, included: true })),
+  features: [...plan.features, plan.legalShield].map((label) => ({ label, included: true })),
   highlight: plan.id === 'individual',
 }));
 

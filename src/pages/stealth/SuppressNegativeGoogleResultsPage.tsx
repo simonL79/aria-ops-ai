@@ -118,7 +118,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'What is the right to be forgotten in the UK?',
-      a: 'Under UK GDPR Article 17 and the post-Costeja framework, EU/UK citizens can request that search engines delist URLs returning their name where the content is inaccurate, irrelevant, excessive or outdated. We file these requests directly and escalate to the ICO when denied.',
+      a: 'Under UK GDPR Article 17 and the post-Costeja framework, EU/UK citizens can request that search engines delist URLs returning their name where the content is inaccurate, irrelevant, excessive or outdated. We help you prepare the request and the supporting evidence. You submit it, or a solicitor does, and a refused request can be taken to the ICO. The outcome is decided by the search engine or the regulator.',
     },
     {
       q: 'Can I remove a Facebook page about me that\'s no longer active?',

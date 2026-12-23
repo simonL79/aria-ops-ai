@@ -44,7 +44,7 @@ const SimonLindsayReputationIntelligencePage = () => (
             <li><strong className="text-foreground">Detect.</strong> Continuous OSINT across news, social, forums, and other publicly accessible sources.</li>
             <li><strong className="text-foreground">Score.</strong> 1–10 severity scoring against the client's specific threat surface.</li>
             <li><strong className="text-foreground">Respond.</strong> Narrative defence, page-one ownership, and counter-content deployment.</li>
-            <li><strong className="text-foreground">Remove.</strong> Legal Ops desk filing UK GDPR, DMCA, and Defamation Act notices end-to-end.</li>
+            <li><strong className="text-foreground">Remove.</strong> Evidence preparation and draft UK GDPR, DMCA and Defamation Act notices for solicitor review, with referral to a qualified solicitor where needed.</li>
           </ul>
         ),
       },

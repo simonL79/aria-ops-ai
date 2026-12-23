@@ -169,11 +169,11 @@ const OnlineImpersonationUKPage = () => {
         {/* CTA */}
         <section className="container mx-auto px-6 py-16 max-w-4xl">
           <div className="bg-card border border-primary/40 rounded-lg p-10 text-center">
-            <h2 className="text-2xl md:text-3xl font-bold mb-4">Need this handled today?</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-4">Need help preparing your case?</h2>
             <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
-              A.R.I.A™ Legal Ops takes over end-to-end: evidence preparation, platform escalation,
-              Action Fraud filing, and where needed Norwich Pharmacal Orders to unmask anonymous
-              impersonators. Median resolution: 7 days.
+              ARIA Legal Shield™ organises your evidence, builds a chronology and prepares draft
+              reports and letters for a solicitor to review. Court applications and other regulated
+              work are for a qualified solicitor under a separate engagement. Removal is not guaranteed.
             </p>
             <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
               <Link to="/scan">

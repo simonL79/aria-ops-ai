@@ -103,6 +103,15 @@ describe('ARIA Legal Shield', () => {
     }
   });
 
+  it('does not say A.R.I.A files, sends or handles legal requests itself, and shows the allowance at checkout and in the portal', () => {
+    const bad: string[] = [];
+    for (const f of publicFiles) if (/We file these requests|Legal Ops (?:desk filing|takes over|team handles)|Action Fraud filing/i.test(read(f))) bad.push(f);
+    expect(bad).toEqual([]);
+    const checkout = read('supabase/functions/create-checkout/index.ts');
+    for (const p of PRICE_LADDER) expect(checkout).toContain(p.legalShield);
+    expect(read('src/pages/portal/PortalUpgrade.tsx')).toContain('plan.legalShield');
+  });
+
   it('never tells anyone they can cancel at any time or that there is no lock-in', () => {
     const bad: string[] = [];
     for (const f of publicFiles) if (/cancel (?:at )?any ?time|no lock-?in|no minimum term|no contract/i.test(read(f))) bad.push(f);

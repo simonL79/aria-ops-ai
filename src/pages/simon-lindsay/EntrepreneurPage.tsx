@@ -51,7 +51,7 @@ const SimonLindsayEntrepreneurPage = () => (
             </p>
             <p>
               <strong className="text-foreground">Operator Doctrine.</strong> Internal frameworks (Persona
-              Saturation, Threat Analysis Tree, Legal Ops automation) that give A.R.I.A™ operators a defined
+              Saturation, Threat Analysis Tree, Legal Shield preparation) that give A.R.I.A™ operators a defined
               playbook for each threat category.
             </p>
           </>

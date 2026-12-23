@@ -13,19 +13,19 @@ const corsHeaders = {
 const PLAN_PRICES: Record<string, { name: string; description: string; amount: number; interval: "month" | "year" }> = {
   "basic": {
     name: "A.R.I.A™ Monitor",
-    description: "Monthly search and AI description check, evidence log, alert summary and self-serve next steps",
+    description: "Monthly search and AI description check, evidence log, alert summary and self-serve next steps. No Legal Shield case pack",
     amount: 2900,
     interval: "month",
   },
   "individual": {
     name: "A.R.I.A™ Protect",
-    description: "Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report",
+    description: "Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report. Legal Shield evidence preparation, up to 1 evidence pack per month",
     amount: 9700,
     interval: "month",
   },
   "pro": {
     name: "A.R.I.A™ Defend",
-    description: "Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation",
+    description: "Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation. Legal Shield case preparation and priority solicitor hand-off, up to 2 open matters at a time",
     amount: 39700,
     interval: "month",
   },
