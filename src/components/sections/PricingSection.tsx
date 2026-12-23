@@ -128,8 +128,7 @@ const PricingSection = () => {
 
   const enterprisePlan = {
     name: "Enterprise",
-    price: "Custom",
-    period: "pricing",
+    price: "Quoted on application", period: "",
     description: "Full organization coverage with bespoke legal & reputation cover",
     features: [
       "Full organization coverage",
@@ -215,7 +214,7 @@ const PricingSection = () => {
             <div className="flex-1">
               <h3 className="font-display text-2xl font-semibold mb-2 text-primary">{enterprisePlan.name}</h3>
               <div className="mb-3">
-                <span className="text-3xl font-bold text-foreground">{enterprisePlan.price}</span>
+                <span className="text-2xl font-bold text-foreground">{enterprisePlan.price}</span>
                 <span className="text-muted-foreground ml-1">{enterprisePlan.period}</span>
               </div>
               <p className="text-card-foreground mb-4">{enterprisePlan.description}</p>

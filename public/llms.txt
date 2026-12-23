@@ -45,6 +45,13 @@
 - [Crisis Communications](/crisis-communications): Operator-led crisis communications across press, Google, AI search, social and stakeholders. Crisis communication plan and approved messaging.
 - [Legal Defence & Compliance](/legal-defence-compliance): Support preparing UK GDPR Article 17 erasure requests, defamation pre-action material and cease and desist drafts with evidence packs for solicitor review. General information only, not legal advice.
 
+## Pricing
+
+- Personal Shield: £29 per month
+- Creator Shield: £97 per month
+- Business Shield: £397 per month
+- These are the only published prices. Private audits, campaigns, the Crisis Pack, A.R.I.A Shield membership and enterprise programmes are quoted on application.
+
 ## Resources
 
 - [AI Reputation Readiness Checklist](/resources/ai-reputation-readiness-checklist): 20-point checklist across entity integrity, AI search readiness, search-surface hygiene and defence. Free framework.

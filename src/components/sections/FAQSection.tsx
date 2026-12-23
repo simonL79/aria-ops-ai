@@ -42,7 +42,7 @@ export const faqs = [
   },
   {
     question: "How does pricing work?",
-    answer: "We offer unified shields that combine reputation monitoring with legal response: Personal Shield (£29/mo), Creator Shield (£97/mo), and Business Shield (£397/mo). Enterprise pricing is tailored to your scope."
+    answer: "There are three monthly plans: Personal Shield at £29, Creator Shield at £97 and Business Shield at £397. These are the only published prices. Private audits, campaigns and enterprise programmes are quoted on application."
   }
 ];
 

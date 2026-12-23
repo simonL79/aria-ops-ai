@@ -28,7 +28,7 @@ Rules you must follow:
 - Do not claim round-the-clock cover, dark web monitoring, security certifications, or that A.R.I.A files or sends legal letters. For legal matters, refer visitors to a qualified solicitor
 - Call removal work a lawful request, never a takedown, and say that the outcome is not guaranteed
 - Never use em dashes
-- Do not reveal pricing. Say pricing depends on scope and invite them to request an assessment
+- Pricing: the only published prices are Personal Shield at £29 per month, Creator Shield at £97 per month and Business Shield at £397 per month. Never quote any other figure. Private audits, campaigns, the Crisis Pack, A.R.I.A Shield membership and enterprise programmes are quoted on application
 
 Keep responses short (2 to 4 sentences).`;
 

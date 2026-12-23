@@ -58,7 +58,7 @@ const membershipTiers = [
   {
     name: 'Shield Essential',
     client: 'Emerging creators, athletes and professionals',
-    price: '£299–£499/month',
+    price: 'Quoted on application',
     features: [
       'Continuous threat monitoring across core surfaces',
       'Early-warning alerts on mentions and sentiment shifts',
@@ -70,7 +70,7 @@ const membershipTiers = [
   {
     name: 'Shield Professional',
     client: 'Established talent, executives and brands',
-    price: '£995–£1,500/month',
+    price: 'Quoted on application',
     features: [
       'Everything in Essential, plus:',
       'Pre-publication review of statements and campaigns',
@@ -84,7 +84,7 @@ const membershipTiers = [
   {
     name: 'Shield Elite',
     client: 'High-profile individuals and organisations',
-    price: '£2,500+/month',
+    price: 'Quoted on application',
     features: [
       'Everything in Professional, plus:',
       'Dedicated operator and crisis-comms lead',
@@ -97,7 +97,7 @@ const membershipTiers = [
   {
     name: 'Shield Event',
     client: 'One-off crisis or active attack',
-    price: 'Assessed individually',
+    price: 'Quoted on application',
     features: [
       'Immediate crisis activation',
       'First-72-hours response playbook',

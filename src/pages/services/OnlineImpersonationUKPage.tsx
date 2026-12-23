@@ -30,7 +30,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'Can I sue an anonymous impersonator?',
-    a: 'Yes. A Norwich Pharmacal Order compels the platform to disclose the account holder\'s identifying data (IP, email, phone). Costs typically £4,000–£8,000 in legal fees but unmasks the impersonator and unlocks claims for defamation, harassment, or passing off.',
+    a: 'Yes. A Norwich Pharmacal Order compels the platform to disclose the account holder\'s identifying data (IP, email, phone). This is a court application with legal fees that a solicitor can quote. It can identify the impersonator and may open the way to claims for defamation, harassment, or passing off.',
   },
 ];
 

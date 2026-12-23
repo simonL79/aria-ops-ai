@@ -22,7 +22,7 @@ interface Plan {
 const PLANS: Plan[] = [
   {
     id: 'basic',
-    name: 'Basic',
+    name: 'Personal Shield',
     priceLabel: '£29 / month',
     blurb: 'Continuous monitoring and visibility into your digital footprint.',
     features: [
@@ -36,9 +36,9 @@ const PLANS: Plan[] = [
   },
   {
     id: 'individual',
-    name: 'Individual',
+    name: 'Creator Shield',
     priceLabel: '£97 / month',
-    blurb: 'Everything in Basic, plus active reputation defence and removals.',
+    blurb: 'Everything in Personal Shield, plus active reputation defence and removals.',
     highlight: true,
     features: [
       { label: 'Live OSINT monitoring', included: true },
@@ -51,7 +51,7 @@ const PLANS: Plan[] = [
   },
   {
     id: 'pro',
-    name: 'PRO',
+    name: 'Business Shield',
     priceLabel: '£397 / month',
     blurb: 'Full-spectrum protection for high-profile individuals and executives.',
     features: [

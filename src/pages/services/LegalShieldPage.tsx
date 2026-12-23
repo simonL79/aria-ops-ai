@@ -131,11 +131,11 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'How does billing work?',
-    a: 'Personal Shield (£29/mo), Creator Shield (£97/mo) and Business Shield (£397/mo) are billed monthly by subscription. You can manage or cancel your membership from your account portal at any time. The Crisis Pack is a one-off £99 purchase, no recurring commitment.',
+    a: 'Personal Shield (£29/mo), Creator Shield (£97/mo) and Business Shield (£397/mo) are billed monthly by subscription. You can manage or cancel your membership from your account portal at any time. These are the only published prices. The Crisis Pack and any private audit or campaign are quoted on application.',
   },
   {
-    q: 'What is the £99 Crisis Pack?',
-    a: 'The Crisis Pack is a single, one-off purchase for urgent situations. It includes an emergency evidence pack, a draft letter tailored to your facts, a timeline of events, a risk summary and a solicitor handover file, so you can move quickly when a legal issue needs immediate attention.',
+    q: 'What is the Crisis Pack?',
+    a: 'The Crisis Pack is a separate one-off engagement for urgent situations, quoted on application. It includes an emergency evidence pack, a draft letter tailored to your facts, a timeline of events, a risk summary and a solicitor handover file, so you can move quickly when a legal issue needs immediate attention.',
   },
   {
     q: 'How does this connect to the rest of A.R.I.A™?',
@@ -241,8 +241,7 @@ const packages = [
   },
   {
     name: 'Crisis Pack',
-    price: '£99',
-    cadence: 'one-off',
+    price: 'Quoted on application', cadence: '',
     for: 'Emergency evidence pack, letter draft, timeline, risk summary and solicitor handover file.',
     icon: AlertTriangle,
     featured: false,
@@ -270,7 +269,7 @@ const LegalShieldPage = () => {
     areaServed: { '@type': 'Country', name: 'United Kingdom' },
     description:
       'AI-powered legal protection, evidence building and solicitor-ready case preparation for individuals, creators and businesses. Not a law firm; does not replace a solicitor.',
-    offers: packages.map((p) => ({
+    offers: packages.filter((p) => p.price.startsWith('£')).map((p) => ({
       '@type': 'Offer',
       name: p.name,
       price: p.price.replace('£', ''),
@@ -687,12 +686,12 @@ const LegalShieldPage = () => {
                 <Icon className="h-8 w-8 text-primary mb-4" />
                 <h3 className="text-xl font-bold mb-1">{name}</h3>
                 <p className="mb-3">
-                  <span className="font-display text-3xl md:text-4xl font-semibold">{price}</span>
+                  <span className={`font-display font-semibold ${price.startsWith('£') ? 'text-3xl md:text-4xl' : 'text-xl'}`}>{price}</span>
                   <span className="text-muted-foreground"> {cadence}</span>
                 </p>
                 <p className="text-muted-foreground leading-relaxed mb-6">{forWho}</p>
                 <Button asChild variant={featured ? 'default' : 'outline'} className="w-full">
-                  <Link to="/services/legal-shield/intake">Get {name}</Link>
+                  <Link to="/services/legal-shield/intake">{price.startsWith('£') ? `Get ${name}` : `Ask about ${name}`}</Link>
                 </Button>
               </div>
             ))}

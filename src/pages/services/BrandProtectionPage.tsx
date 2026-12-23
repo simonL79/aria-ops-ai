@@ -26,7 +26,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'What\'s the cost of brand protection in the UK?',
-    a: 'Entry-level monitoring starts around £97/month. Full-service AI threat detection plus active defence sits in the £297–£2,000/month range depending on profile size and threat surface. Enterprise (executive teams, listed companies, family offices) is typically priced annually.',
+    a: 'A.R.I.A™ publishes three monthly plans: Personal Shield at £29, Creator Shield at £97 and Business Shield at £397. Private audits, campaigns and larger programmes are quoted on application.',
   },
 ];
 
