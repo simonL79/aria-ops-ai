@@ -22,6 +22,7 @@
 - [About](/about): Company background and mission.
 - [Features](/features): Threat detection, narrative defense, identity protection, search positioning.
 - [AI Reputation Readiness](/ai-reputation-readiness): Reputation intelligence for the human, LLM and agentic web. Covers AI reputation management, AI reputation monitoring, AI reputation repair, online reputation management UK, reputation management agency, executive and founder reputation management, athlete and public figure reputation protection, Google search reputation repair, negative search result suppression, right to be forgotten UK, crisis reputation management, LLM visibility, generative engine optimisation (GEO), answer engine optimisation, ChatGPT / Gemini / Perplexity reputation visibility, AI Overview optimisation, entity and knowledge panel optimisation, schema markup reputation, digital identity protection, doxxing protection, public-source reputation monitoring, predictive reputation analysis, and reputation recovery strategy.
+- [Pricing](/pricing): Monitor, Protect and Defend plan comparison, Legal Shield differences, billing and cancellation terms.
 - [How it Works](/how-it-works): End-to-end detection-to-response workflow.
 - [Free Scan](/scan): Run a public reputation threat scan.
 - [Cybersecurity Framework](/cybersecurity-framework): How A.R.I.A approaches security and data protection.
@@ -47,13 +48,20 @@
 
 ## Pricing
 
-- Monitor: £29 per month. Monthly search and AI description check, evidence log, alert summary and self-serve next steps.
-- Protect: £97 per month. Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report.
-- Defend: £397 per month. Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation.
+- Monitor: £29 per month. Monthly search and AI description check, evidence log, alert summary and self-serve next steps. No Legal Shield case pack.
+- Protect: £97 per month. Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report. Legal Shield evidence preparation, up to 1 evidence pack per month.
+- Defend: £397 per month. Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation. Legal Shield case preparation and priority solicitor hand-off, up to 2 open matters at a time.
 - These are the only published prices. Private audits, campaigns, the Crisis Pack, A.R.I.A Shield membership and enterprise programmes are quoted on application.
 
 - Monitoring frequencies are not response-time promises or round-the-clock support. No guarantee of correction or removal. General information only, not legal advice.
 - All plan prices are VAT-inclusive. Billed monthly with automatic renewal. The initial engagement period is 90 days. After the initial 90 days, you may cancel with 30 days’ notice.
+
+## ARIA Legal Shield
+
+- [ARIA Legal Shield](/services/legal-shield): general legal information, evidence organisation, chronology, document checklists, draft letters for solicitor review, and solicitor referral and hand-off.
+- Legal Shield has no separate fee. It is part of the plans above: none on Monitor, evidence preparation on Protect, case preparation and priority solicitor hand-off on Defend.
+- Fair use applies: each pack or matter covers one dispute concerning one person or organisation. Unused packs do not carry over.
+- Not a law firm and not legal advice. Regulated legal work is carried out only by a qualified solicitor under a separate engagement. A.R.I.A does not send letters or file requests on your behalf. Solicitor fees are separate. No removal or other outcome is guaranteed.
 
 ## Resources
 

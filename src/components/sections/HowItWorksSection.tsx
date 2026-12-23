@@ -21,7 +21,7 @@ const STEPS = [
   {
     n: '04',
     title: 'Legal Response',
-    body: 'When a threat crosses into legal exposure, ARIA Legal Shield™ prepares evidence packs, letters and solicitor-ready case files.',
+    body: 'When a threat crosses into legal exposure, ARIA Legal Shield™ organises evidence and prepares draft letters and a case file for a solicitor to review.',
   },
 ];
 

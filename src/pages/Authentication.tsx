@@ -160,7 +160,7 @@ const Authentication = () => {
       {isCheckout && (
         <div className="mt-6 flex items-center gap-2 text-xs text-muted-foreground">
           <Check className="h-4 w-4 text-primary" />
-          <span>Secure checkout · Cancel anytime · UK-based support</span>
+          <span>Secure checkout · VAT-inclusive · 90-day initial period, then 30 days’ notice</span>
         </div>
       )}
     </div>

@@ -43,7 +43,7 @@ const EnhancedCTASection = () => {
             <h3 className="text-xl font-bold mb-2 text-foreground">Take Action</h3>
             <p className="text-foreground mb-4">Implement our recommendations or let us handle it for you.</p>
             <Button asChild variant="outline" className="mt-auto border-white text-foreground hover:bg-white hover:text-premium-darkGray">
-              <Link to="/home#pricing">View Plans</Link>
+              <Link to="/pricing">View Plans</Link>
             </Button>
           </div>
         </div>
@@ -66,7 +66,7 @@ const EnhancedCTASection = () => {
             </div>
             <div className="flex items-center gap-2 text-sm">
               <Check className="h-5 w-5 text-green-400" />
-              <span className="text-foreground">Cancel anytime</span>
+              <span className="text-foreground">Clear monthly terms</span>
             </div>
             <div className="flex items-center gap-2 text-sm">
               <Check className="h-5 w-5 text-green-400" />

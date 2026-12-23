@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { PRICE_LADDER, BILLING_TERMS } from '@/lib/brand';
+import { PRICE_LADDER, BILLING_TERMS, PLAN_COMPARISON, LEGAL_SHIELD_SCOPE, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH, LEGAL_SHIELD_DEFEND_OPEN_MATTERS } from '@/lib/brand';
 import { faqs } from '@/components/sections/FAQSection';
 
 const read = (f: string) => readFileSync(f, 'utf8');
@@ -58,5 +58,62 @@ describe('public price ladder', () => {
       for (const p of PRICE_LADDER) expect(text).toMatch(new RegExp(`${p.name}[^.]{0,20}£${p.monthlyGbp}\\b`));
       expect(text).toMatch(/quoted on application/i);
     }
+  });
+});
+
+describe('ARIA Legal Shield', () => {
+  const page = read('src/pages/services/LegalShieldPage.tsx');
+  const publicFiles = [...walk('src/pages'), ...walk('src/components')].filter((f) => !/[\\/]admin[\\/]/.test(f));
+
+  it('is defined as six things only', () => {
+    expect(LEGAL_SHIELD_SCOPE.map((x) => x.title)).toEqual([
+      'General legal information',
+      'Evidence organisation',
+      'Chronology',
+      'Document checklists',
+      'Draft letters for solicitor review',
+      'Solicitor referral and hand-off',
+    ]);
+  });
+
+  it('says it is not a law firm, not legal advice, guarantees nothing and leaves regulated work to a solicitor under a separate engagement', () => {
+    expect(LEGAL_SHIELD_STATEMENT).toMatch(/not a law firm/);
+    expect(LEGAL_SHIELD_STATEMENT).toMatch(/does not give legal advice/);
+    expect(LEGAL_SHIELD_STATEMENT).toMatch(/only by a qualified solicitor under a separate engagement/);
+    expect(LEGAL_SHIELD_STATEMENT).toMatch(/No removal or other outcome is guaranteed/);
+    expect(page).toContain('LEGAL_SHIELD_STATEMENT');
+  });
+
+  it('has no separate price, no membership and no unlimited claims', () => {
+    expect(page).not.toMatch(/£\s?\d/); // prices come only from PRICE_LADDER
+    expect(page).not.toMatch(/unlimited|membership|always-on|continuous legal/i);
+    for (const text of [read('public/llms.txt'), read('supabase/functions/chat/index.ts').replace('Never offer unlimited guidance or drafting', '')]) expect(text).not.toMatch(/unlimited/i);
+  });
+
+  it('gives Monitor no case pack, Protect a stated number of evidence packs and Defend case preparation with priority solicitor hand-off', () => {
+    const [monitor, protect, defend] = PRICE_LADDER.map((p) => p.legalShield);
+    expect(monitor).toBe('No Legal Shield case pack');
+    expect(protect).toBe(`Legal Shield evidence preparation, up to ${LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH} evidence pack per month`);
+    expect(defend).toBe(`Legal Shield case preparation and priority solicitor hand-off, up to ${LEGAL_SHIELD_DEFEND_OPEN_MATTERS} open matters at a time`);
+    expect(PLAN_COMPARISON.some((row) => row.label === 'Legal Shield')).toBe(true);
+    for (const text of [JSON.stringify(faqs), read('public/llms.txt'), read('supabase/functions/chat/index.ts')]) {
+      expect(text).toMatch(/No Legal Shield case pack|no Legal Shield case pack|does not include a Legal Shield case pack/);
+      expect(text).toMatch(/up to 1 (?:Legal Shield )?evidence pack per month/);
+      expect(text).toMatch(/up to 2 open matters at a time/);
+    }
+  });
+
+  it('never tells anyone they can cancel at any time or that there is no lock-in', () => {
+    const bad: string[] = [];
+    for (const f of publicFiles) if (/cancel (?:at )?any ?time|no lock-?in|no minimum term|no contract/i.test(read(f))) bad.push(f);
+    expect(bad).toEqual([]);
+    expect(read('public/llms.txt')).not.toMatch(/cancel (?:at )?any ?time|no lock-?in/i);
+  });
+
+  it('serves /pricing as a real page linked from the header and footer', () => {
+    expect(read('src/App.tsx')).toContain('<Route path="/pricing" element={<PricingPage />} />');
+    expect(read('src/components/layout/PublicLayout.tsx')).toContain('to="/pricing"');
+    expect(read('src/components/layout/Footer.tsx')).toContain("to: '/pricing'");
+    expect(read('public/sitemap.xml')).toContain('https://www.ariaops.co.uk/pricing<');
   });
 });

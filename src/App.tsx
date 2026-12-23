@@ -62,6 +62,7 @@ const RemoveGoogleReviewsPage = lazy(() => import("./pages/services/RemoveGoogle
 const OnlineImpersonationUKPage = lazy(() => import("./pages/services/OnlineImpersonationUKPage"));
 const BrandProtectionPage = lazy(() => import("./pages/services/BrandProtectionPage"));
 const LegalShieldPage = lazy(() => import("./pages/services/LegalShieldPage"));
+const PricingPage = lazy(() => import("./pages/PricingPage"));
 const LegalShieldIntakePage = lazy(() => import("./pages/services/LegalShieldIntakePage"));
 const SimonLindsayAIPage = lazy(() => import("./pages/simon-lindsay/AIPage"));
 const SimonLindsayEntrepreneurPage = lazy(() => import("./pages/simon-lindsay/EntrepreneurPage"));
@@ -147,6 +148,7 @@ function App() {
                       <Route path="/services/online-impersonation-uk" element={<OnlineImpersonationUKPage />} />
                       <Route path="/services/brand-protection" element={<BrandProtectionPage />} />
                       <Route path="/services/legal-shield" element={<LegalShieldPage />} />
+                      <Route path="/pricing" element={<PricingPage />} />
                       <Route path="/services/legal-shield/intake" element={<LegalShieldIntakePage />} />
                       <Route path="/ai-reputation-readiness" element={<AIReputationReadinessPage />} />
                       <Route path="/ai-reputation-management" element={<StealthAIReputationManagementPage />} />

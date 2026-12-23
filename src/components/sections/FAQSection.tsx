@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
-import { PRICE_LADDER, PLAN_LIMITATIONS, BILLING_TERMS } from '@/lib/brand';
+import { PRICE_LADDER, PLAN_LIMITATIONS, BILLING_TERMS, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_LIMITS, LEGAL_SHIELD_FAIR_USE } from '@/lib/brand';
 
 export const faqs = [
   {
@@ -27,7 +27,11 @@ export const faqs = [
   },
   {
     question: "Is ARIA Legal Shield™ legal advice?",
-    answer: "No. ARIA Legal Shield™ provides general information and helps you organise evidence, timelines and draft documents that a solicitor can review. It is not legal advice and does not replace a qualified solicitor."
+    answer: `No. ${LEGAL_SHIELD_STATEMENT}`
+  },
+  {
+    question: "Which plans include ARIA Legal Shield™?",
+    answer: `${LEGAL_SHIELD_LIMITS.slice(0, 3).join(" ")} There is no separate Legal Shield fee. ${LEGAL_SHIELD_FAIR_USE}`
   },
   {
     question: "How are alerts handled?",
@@ -43,7 +47,7 @@ export const faqs = [
   },
   {
     question: "How does pricing work?",
-    answer: PRICE_LADDER.map((plan) => `${plan.name} at £${plan.monthlyGbp} per month: ${plan.features.join(", ")}.`).join(" ") + " These are the only published prices. Private audits, campaigns and enterprise programmes are quoted on application."
+    answer: PRICE_LADDER.map((plan) => `${plan.name} at £${plan.monthlyGbp} per month: ${plan.features.join(", ")}. ${plan.legalShield}.`).join(" ") + " These are the only published prices. Private audits, campaigns and enterprise programmes are quoted on application."
   },
   { question: "Do plans renew automatically, and how do VAT and cancellation work?", answer: BILLING_TERMS },
   { question: "What are the limits of the service?", answer: PLAN_LIMITATIONS }

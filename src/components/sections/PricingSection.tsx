@@ -91,7 +91,7 @@ const PricingSection = () => {
             >
               {plan.popular && (
                 <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                  <span className="bg-primary text-primary-foreground px-4 py-1 rounded-full text-sm font-bold">
+                  <span className="bg-primary text-primary-foreground px-4 py-1 rounded-full text-sm font-bold whitespace-nowrap">
                     Weekly monitoring
                   </span>
                 </div>
@@ -104,7 +104,7 @@ const PricingSection = () => {
               </div>
               <p className="text-card-foreground mb-6">{plan.description}</p>
               
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-3 mb-6">
                 {plan.features.map((feature, featureIndex) => (
                   <li key={featureIndex} className="flex items-start">
                     <Check className="h-5 w-5 text-primary mr-3 mt-0.5 flex-shrink-0" />
@@ -112,6 +112,9 @@ const PricingSection = () => {
                   </li>
                 ))}
               </ul>
+              <p className="text-sm text-muted-foreground border-t border-border pt-4 mb-8" data-testid={`legal-shield-${plan.id}`}>
+                {plan.legalShield}
+              </p>
               
               <Button
                 onClick={() => handleCheckout(plan.id)}
@@ -151,7 +154,8 @@ const PricingSection = () => {
             <h3 className="text-lg font-semibold text-foreground mb-2">Billing, renewal and cancellation</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">{BILLING_TERMS} <Link to="/terms" className="text-primary underline">Read current terms</Link>.</p>
           </div>
-          <p className="mt-6 text-sm text-muted-foreground">Private audits, campaigns and enterprise programmes are quoted on application. <Link to="/contact" className="text-primary underline">Discuss a private engagement</Link>.</p>
+          <p className="mt-6 text-sm text-muted-foreground">Legal Shield is part of the plans and has no separate fee. <Link to="/services/legal-shield#plans" className="text-primary underline">See Legal Shield limits, fair use and exclusions</Link>.</p>
+          <p className="mt-3 text-sm text-muted-foreground">Private audits, campaigns and enterprise programmes are quoted on application. <Link to="/contact" className="text-primary underline">Discuss a private engagement</Link>.</p>
         </div>
       </div>
     </section>

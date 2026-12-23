@@ -76,7 +76,7 @@ const PublicLayout = ({ children }: PublicLayoutProps) => {
               <Link to="/services/legal-shield" className="text-muted-foreground hover:text-foreground transition-colors text-sm lg:text-base">
                 Legal Shield
               </Link>
-              <Link to="/home#pricing" className="text-muted-foreground hover:text-foreground transition-colors text-sm lg:text-base">
+              <Link to="/pricing" className="text-muted-foreground hover:text-foreground transition-colors text-sm lg:text-base">
                 Pricing
               </Link>
               <Link to="/about" className="text-muted-foreground hover:text-foreground transition-colors text-sm lg:text-base">
@@ -164,7 +164,7 @@ const PublicLayout = ({ children }: PublicLayoutProps) => {
                   Legal Shield
                 </Link>
                 <Link 
-                  to="/home#pricing" 
+                  to="/pricing" 
                   className="text-muted-foreground hover:text-foreground transition-colors py-2"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >

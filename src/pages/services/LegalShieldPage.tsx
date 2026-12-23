@@ -9,7 +9,8 @@ import CinematicImage, { CINEMATIC_VARIANTS } from '@/components/ui/CinematicIma
 import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import StickyPricingBar from '@/components/widgets/StickyPricingBar';
-import { BILLING_TERMS } from '@/lib/brand';
+import { BILLING_TERMS, PRICE_LADDER, LEGAL_SHIELD_SCOPE, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_LIMITS, LEGAL_SHIELD_FAIR_USE, LEGAL_SHIELD_EXCLUSIONS } from '@/lib/brand';
+import LegalShieldPlanScope from '@/components/services/LegalShieldPlanScope';
 import {
   Accordion,
   AccordionContent,
@@ -42,7 +43,7 @@ const supportAreas: { icon: React.ElementType; title: string; items: string[]; h
   {
     icon: ShieldCheck,
     title: 'Personal Legal Protection',
-    items: ['Consumer disputes', 'Debt and finance', 'Insurance issues', 'Parking appeals', 'Small claims preparation', 'Identity theft', 'Fraud guidance', 'Neighbour disputes', 'Harassment evidence organisation'],
+    items: ['Consumer disputes', 'Debt and finance', 'Insurance issues', 'Parking appeals', 'Small claims preparation', 'Identity theft', 'Fraud reporting information', 'Neighbour disputes', 'Harassment evidence organisation'],
     href: '/legal-defence-compliance#capabilities',
     linkLabel: 'Explore legal defence',
   },
@@ -56,7 +57,7 @@ const supportAreas: { icon: React.ElementType; title: string; items: string[]; h
   {
     icon: Briefcase,
     title: 'Employment',
-    items: ['Workplace grievances', 'Disciplinary preparation', 'Redundancy guidance', 'Employment rights information', 'Settlement agreement preparation', 'Evidence organisation'],
+    items: ['Workplace grievances', 'Disciplinary preparation', 'Redundancy information', 'Employment rights information', 'Settlement agreement preparation', 'Evidence organisation'],
     href: '/legal-defence-compliance#problem',
     linkLabel: 'Explore employment support',
   },
@@ -70,7 +71,7 @@ const supportAreas: { icon: React.ElementType; title: string; items: string[]; h
   {
     icon: Building2,
     title: 'Business Protection',
-    items: ['Contract reviews', 'Supplier disputes', 'Client disputes', 'Late payment documentation', 'Terms and conditions guidance', 'HR documentation', 'Compliance checklists'],
+    items: ['Contract summaries for solicitor review', 'Supplier disputes', 'Client disputes', 'Late payment documentation', 'Terms and conditions checklists', 'HR documentation', 'Compliance checklists'],
     href: '/legal-defence-compliance#methodology',
     linkLabel: 'Explore business legal defence',
   },
@@ -90,20 +91,6 @@ const supportAreas: { icon: React.ElementType; title: string; items: string[]; h
   },
 ];
 
-const membershipBenefits: string[] = [
-  'Unlimited AI legal guidance and explanations',
-  'Unlimited document drafting',
-  'Contract analysis',
-  'Evidence vault with timestamps',
-  'Case timelines',
-  'Deadline reminders',
-  'Risk assessments',
-  'Letter generation',
-  'Solicitor-ready case packs',
-  'Secure storage of legal documents',
-  'Escalation guidance when a regulated professional is likely to be needed',
-];
-
 const ecosystem: { icon: React.ElementType; name: string; body: string }[] = [
   { icon: ShieldCheck, name: 'ARIA Reputation™', body: 'Protects your name.' },
   { icon: Smartphone, name: 'ARIA Mobile™', body: 'Keeps you connected.' },
@@ -116,15 +103,27 @@ const ecosystem: { icon: React.ElementType; name: string; body: string }[] = [
 const faqs: { q: string; a: string }[] = [
   {
     q: 'Is ARIA Legal Shield a law firm?',
-    a: 'No. ARIA Legal Shield is not a law firm and does not replace a solicitor. It provides AI-powered legal information, document preparation and evidence organisation to help you understand your position and prepare before taking professional legal advice. When a matter needs a regulated professional, we tell you, and hand over a solicitor-ready case pack.',
+    a: `No. ${LEGAL_SHIELD_STATEMENT}`,
   },
   {
     q: 'What does ARIA Legal Shield actually produce?',
-    a: 'A plain-English legal issue summary, an evidence checklist, a timeline of events, a draft complaint or response letter, risk flags, suggested next steps, a "speak to a solicitor if…" escalation trigger, and a downloadable PDF case pack you can hand to a regulated solicitor.',
+    a: `${LEGAL_SHIELD_SCOPE.map((x) => x.title).join(', ')}. Nothing outside this list is offered.`,
   },
   {
     q: 'Can it conduct legal proceedings or go to court for me?',
     a: 'No. In England & Wales certain activities are "reserved legal activities", such as conducting litigation, rights of audience, probate, conveyancing, notarial work and administering oaths. ARIA does not perform these and does not act as a solicitor. It prepares you so a regulated firm can act faster and at lower cost.',
+  },
+  {
+    q: 'Which plans include Legal Shield, and what are the limits?',
+    a: `${LEGAL_SHIELD_LIMITS.join(' ')} ${LEGAL_SHIELD_FAIR_USE}`,
+  },
+  {
+    q: 'What is not included?',
+    a: `${LEGAL_SHIELD_EXCLUSIONS.join('. ')}.`,
+  },
+  {
+    q: 'Can you guarantee that content will be removed?',
+    a: 'No. Nobody can honestly guarantee removal. Any request is decided by the platform, publisher, regulator or court, and any formal step is taken by you or your solicitor.',
   },
   {
     q: 'Who is it for?',
@@ -132,11 +131,11 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'How does billing work?',
-    a: `Monitor (£29/mo), Protect (£97/mo) and Defend (£397/mo) are billed monthly by subscription. ${BILLING_TERMS} These are the only published prices. The Crisis Pack and any private audit or campaign are quoted on application.`,
+    a: `Legal Shield has no separate fee. It is part of the A.R.I.A plans: ${PRICE_LADDER.map((p) => `${p.name} at £${p.monthlyGbp} per month`).join(', ')}. ${BILLING_TERMS} These are the only published prices. The Crisis Pack and any private audit or campaign are quoted on application.`,
   },
   {
     q: 'What is the Crisis Pack?',
-    a: 'The Crisis Pack is a separate one-off engagement for urgent situations, quoted on application. It includes an emergency evidence pack, a draft letter tailored to your facts, a timeline of events, a risk summary and a solicitor handover file, so you can move quickly when a legal issue needs immediate attention.',
+    a: 'The Crisis Pack is a separate one-off engagement for urgent situations, quoted on application. It includes an evidence pack, a chronology, a draft letter for solicitor review, a risk summary and a solicitor hand-off file.',
   },
   {
     q: 'How does this connect to the rest of A.R.I.A™?',
@@ -148,7 +147,7 @@ const produces = [
   { icon: FileSearch, title: 'Legal issue summary', body: 'Your situation explained in plain English, what it means and where you stand.' },
   { icon: ListChecks, title: 'Evidence checklist', body: 'Exactly what to gather and keep, so nothing critical is lost.' },
   { icon: Clock, title: 'Timeline of events', body: 'A structured chronology that turns scattered messages into a clear record.' },
-  { icon: FileText, title: 'Draft complaint / response letter', body: 'Draft wording for complaints, responses, disputes or allegations, for you to review and send yourself.' },
+  { icon: FileText, title: 'Draft complaint / response letter', body: 'Draft wording for complaints, responses, disputes or allegations, prepared for a qualified solicitor to review before anything is sent.' },
   { icon: AlertTriangle, title: 'Risk flags', body: 'Where the real exposure is, and what to be careful about before you act.' },
   { icon: Scale, title: 'Solicitor-ready case pack', body: 'A clean PDF handover file with a "speak to a solicitor if…" escalation trigger.' },
 ];
@@ -157,10 +156,10 @@ const workflow: string[] = [
   'You start a guided interview',
   'ARIA builds a complete timeline',
   'Collects and organises your evidence',
-  'Finds the applicable legislation',
+  'Points to legislation that may be relevant',
   'Explains the law in plain English',
-  'Identifies your possible options',
-  'Generates documents and letters',
+  'Sets out the general routes that may be available',
+  'Prepares document checklists and draft letters for solicitor review',
   'Produces a solicitor-ready case file',
   'Tells you when to speak to a regulated professional',
 ];
@@ -175,16 +174,16 @@ const scopeLevels: {
   {
     tone: 'green',
     badge: 'What ARIA does',
-    title: 'AI Legal Intelligence',
+    title: 'General information and preparation',
     body: 'ARIA asks questions, then helps you understand and prepare, you stay in control of every decision.',
     items: [
       'Explains the relevant law',
       'Points to applicable legislation',
       'Organises your evidence',
-      'Drafts letters from your facts',
+      'Drafts letters for solicitor review',
       'Builds timelines and chronologies',
       'Prepares draft forms for you to check and submit yourself',
-      'Suggests possible options',
+      'Sets out general routes that may be available',
       'Produces a solicitor-ready case file',
     ],
   },
@@ -204,46 +203,34 @@ const scopeLevels: {
     tone: 'red',
     badge: 'Not what we do',
     title: 'Regulated legal practice',
-    body: 'These are reserved legal activities for authorised firms, ARIA hands over to a regulated professional instead.',
+    body: 'Regulated legal work is carried out only by a qualified solicitor, under a separate engagement between you and that solicitor.',
     items: [
       'Representing clients',
       'Filing proceedings on your behalf',
       'Negotiating legal settlements',
       'Appearing before courts or tribunals',
       'Holding itself out as a law firm',
+      'Guaranteeing removal or any outcome',
     ],
   },
 ];
 
+const PLAN_ICONS = [ShieldCheck, Users, Scale];
 const packages = [
-  {
-    name: 'Monitor',
-    price: '£29',
+  ...PRICE_LADDER.map((plan, i) => ({
+    name: plan.name as string,
+    price: `£${plan.monthlyGbp}`,
     cadence: '/month',
-    for: 'Monthly search and AI description check, evidence log, alert summary and self-serve next steps.',
-    icon: ShieldCheck,
-    featured: false,
-  },
-  {
-    name: 'Protect',
-    price: '£97',
-    cadence: '/month',
-    for: 'Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report.',
-    icon: Users,
-    featured: true,
-  },
-  {
-    name: 'Defend',
-    price: '£397',
-    cadence: '/month',
-    for: 'Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation. General information only, not legal advice.',
-    icon: Scale,
-    featured: false,
-  },
+    for: `${plan.features.join(', ')}.`,
+    legalShield: `${plan.legalShield}.`,
+    icon: PLAN_ICONS[i],
+    featured: plan.id === 'individual',
+  })),
   {
     name: 'Crisis Pack',
     price: 'Quoted on application', cadence: '',
-    for: 'Emergency evidence pack, letter draft, timeline, risk summary and solicitor handover file.',
+    for: 'A separate one-off engagement: evidence pack, chronology, draft letter for solicitor review and a solicitor hand-off file.',
+    legalShield: 'Not part of the monthly plans.',
     icon: AlertTriangle,
     featured: false,
   },
@@ -265,11 +252,11 @@ const LegalShieldPage = () => {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: 'ARIA Legal Shield',
-    serviceType: 'Legal information & document preparation',
+    serviceType: 'General legal information and evidence preparation',
     provider: { '@type': 'Organization', name: 'A.R.I.A™', url: 'https://www.ariaops.co.uk/' },
     areaServed: { '@type': 'Country', name: 'United Kingdom' },
     description:
-      'AI-powered legal protection, evidence building and solicitor-ready case preparation for individuals, creators and businesses. Not a law firm; does not replace a solicitor.',
+      'General legal information, evidence organisation, chronology, document checklists, draft letters for solicitor review and solicitor referral. Not a law firm and not legal advice.',
     offers: packages.filter((p) => p.price.startsWith('£')).map((p) => ({
       '@type': 'Offer',
       name: p.name,
@@ -306,8 +293,8 @@ const LegalShieldPage = () => {
         />
       </Helmet>
       <SEO
-        title="ARIA Legal Shield™: AI-Powered Legal Support Before You Need a Solicitor"
-        description="AI-powered legal information, document preparation and case organisation for individuals, creators and businesses. Understand your rights, organise evidence, and approach solicitors fully prepared. Not a law firm."
+        title="ARIA Legal Shield™: Legal Information and Evidence Preparation Before You See a Solicitor"
+        description="General legal information, evidence organisation, chronology, document checklists, draft letters for solicitor review and solicitor referral. Included with Protect and Defend. Not a law firm, not legal advice."
         path="/services/legal-shield"
         jsonLd={[faqJsonLd, serviceJsonLd, breadcrumbJsonLd]}
       />
@@ -324,7 +311,7 @@ const LegalShieldPage = () => {
               hero.visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
             }`}
           >
-            <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">ARIA Legal Shield™: Your AI Legal Protection Platform</span>
+            <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">ARIA Legal Shield™: general legal information and evidence preparation</span>
             <h1 className="font-display text-4xl md:text-6xl font-semibold mt-5 mb-6 leading-tight text-shadow">
               Make legal understanding accessible to everyone
             </h1>
@@ -340,17 +327,16 @@ const LegalShieldPage = () => {
                 the cost of knowing where they stand.
               </p>
               <p>
-                That's why we created ARIA Legal Shield™, an AI-powered legal intelligence and case
-                preparation platform designed to help people understand complex legal matters, organise
-                evidence, prepare professional documentation and make informed decisions before seeking
-                regulated legal representation where necessary.
+                That's why we created ARIA Legal Shield™. It gives you general legal information,
+                organises your evidence, builds a chronology and document checklist, and prepares
+                draft letters for a solicitor to review, so you are ready before you instruct one.
               </p>
               <p>
                 Whether you're negotiating a contract, dealing with a dispute, protecting your
                 reputation, resolving a consumer issue, challenging a parking charge, navigating
                 employment concerns, managing a property dispute, preparing a sports management
-                agreement or understanding business obligations, ARIA Legal Shield™ provides intelligent
-                guidance, structured preparation and practical support.
+                agreement or understanding business obligations, ARIA Legal Shield™ provides general
+                information, structured preparation and a clear route to a qualified solicitor.
               </p>
               <p>
                 Rather than replacing legal professionals, ARIA Legal Shield™ helps users become better
@@ -382,10 +368,7 @@ const LegalShieldPage = () => {
         <section className="container mx-auto px-6 pb-4 max-w-4xl">
           <div className="glass-card border-primary/40 p-6">
             <p className="text-muted-foreground leading-relaxed">
-              ARIA Legal Shield™ provides AI-powered legal information, document preparation and
-              case organisation. It is not a law firm and does not provide regulated legal services
-              or act as a substitute for independent legal advice. Where appropriate, you will be
-              encouraged to seek advice from a qualified legal professional.
+              {LEGAL_SHIELD_STATEMENT}
             </p>
           </div>
         </section>
@@ -394,20 +377,12 @@ const LegalShieldPage = () => {
 
         {/* What it helps you do */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
-          <h2 className="font-display text-3xl md:text-4xl font-semibold mb-8">What ARIA Legal Shield helps you do</h2>
-          <div className="grid sm:grid-cols-2 gap-3">
-            {[
-              'Understand your rights in plain English',
-              'Build an evidence timeline',
-              'Draft complaint letters',
-              'Prepare solicitor-ready case packs',
-              'Respond to threats, reviews, disputes or allegations',
-              'Track deadlines and next steps',
-              'Escalate to a regulated solicitor when needed',
-            ].map((t) => (
-              <div key={t} className="flex items-start gap-3 glass-card px-4 py-3 text-muted-foreground">
+          <h2 className="font-display text-3xl md:text-4xl font-semibold mb-8">What ARIA Legal Shield is</h2>
+          <div className="grid sm:grid-cols-2 gap-3" data-testid="legal-shield-scope">
+            {LEGAL_SHIELD_SCOPE.map((item) => (
+              <div key={item.title} className="flex items-start gap-3 glass-card px-4 py-3 text-muted-foreground">
                 <ShieldCheck className="h-5 w-5 text-primary mt-0.5 shrink-0" />
-                <span>{t}</span>
+                <span><span className="block font-medium text-foreground">{item.title}</span>{item.body}</span>
               </div>
             ))}
           </div>
@@ -460,7 +435,7 @@ const LegalShieldPage = () => {
             <p className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80 mb-3">When the issue goes further</p>
             <h2 className="font-display text-3xl md:text-4xl font-semibold mb-4">From Legal Shield to a qualified solicitor</h2>
             <p className="text-muted-foreground text-lg leading-relaxed max-w-3xl mx-auto">
-              Most matters stay inside Legal Shield: preparation, guidance and solicitor-ready packs.
+              Most matters stay inside Legal Shield: general information, preparation and solicitor-ready packs.
               When a case involves defamation, unlawful personal data, platform abuse or regulatory
               exposure, we refer you to a qualified solicitor and hand over an organised file.
             </p>
@@ -524,7 +499,7 @@ const LegalShieldPage = () => {
 
         {/* Scope - what we do and don't do */}
         <section className="container mx-auto px-6 py-12 max-w-5xl">
-          <h2 className="font-display text-3xl md:text-4xl font-semibold mb-2">AI Legal Intelligence: not an "AI lawyer"</h2>
+          <h2 className="font-display text-3xl md:text-4xl font-semibold mb-2">General information and preparation, not an "AI lawyer"</h2>
           <p className="text-muted-foreground mb-8 max-w-3xl">
             We are deliberate about scope. ARIA informs and prepares; it never directs your decisions
             or acts as a regulated legal practice. That clear boundary is what keeps you protected.
@@ -570,7 +545,7 @@ const LegalShieldPage = () => {
         {/* Solicitor network */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
           <div className="glass-card border-primary/40 p-8 md:p-12">
-            <p className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80 mb-3">Partner solicitor network</p>
+            <p className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80 mb-3">Solicitor hand-off</p>
             <h2 className="font-display text-3xl md:text-4xl font-semibold mb-4">When you do need a solicitor, they start hours ahead</h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8 max-w-3xl">
               Instead of handing a solicitor 400 random emails, ARIA hands them an organised case pack
@@ -602,7 +577,7 @@ const LegalShieldPage = () => {
         <section className="container mx-auto px-6 py-12 max-w-5xl">
           <h2 className="font-display text-3xl md:text-4xl font-semibold mb-2">Areas ARIA Legal Shield™ can support</h2>
           <p className="text-muted-foreground mb-8 max-w-3xl">
-            From everyday consumer issues to complex commercial matters, intelligent guidance and
+            From everyday consumer issues to complex commercial matters, general information and
             structured preparation across the situations that matter most.
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -633,46 +608,18 @@ const LegalShieldPage = () => {
 
         <div className="container mx-auto px-6 max-w-5xl"><SectionDivider /></div>
 
-        {/* Membership vision */}
-        <section className="container mx-auto px-6 py-12 max-w-5xl">
-          <div className="glass-card border-primary/40 p-8 md:p-12">
-            <p className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80 mb-3">Always-on legal protection</p>
-            <h2 className="font-display text-3xl md:text-4xl font-semibold mb-4">Not "AI legal advice": continuous legal support</h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-8 max-w-3xl">
-              ARIA Legal Shield™ shifts the value from asking an AI a one-off legal question to having
-              an always-on legal support system. One membership keeps your rights, evidence and
-              documents organised: ready the moment you need them.
-            </p>
-            <div className="flex flex-col sm:flex-row sm:items-end gap-2 mb-8">
-              <span className="text-5xl font-bold">£29</span>
-              <span className="text-muted-foreground mb-1">/ month: membership</span>
-            </div>
-            <div className="grid sm:grid-cols-2 gap-3">
-              {membershipBenefits.map((b) => (
-                <div key={b} className="flex items-start gap-3 text-muted-foreground">
-                  <Check className="h-5 w-5 text-primary mt-0.5 shrink-0" />
-                  <span>{b}</span>
-                </div>
-              ))}
-            </div>
-            <div className="mt-8">
-              <Link
-                to="/services/legal-shield/intake"
-                className="group inline-flex items-center justify-center gap-2 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground font-medium px-7 py-3.5 transition-all duration-300 hover:shadow-[0_0_30px_hsl(var(--primary)/0.3)]"
-              >
-                Start your guided intake
-                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-              </Link>
-            </div>
-          </div>
+        {/* Legal Shield by plan */}
+        <section id="plans" className="container mx-auto px-6 py-12 max-w-5xl scroll-mt-24">
+          <LegalShieldPlanScope />
         </section>
 
+        <div className="container mx-auto px-6 max-w-5xl"><SectionDivider /></div>
 
         <section id="packages" className="container mx-auto px-6 py-12 max-w-4xl scroll-mt-24">
           <h2 className="font-display text-3xl md:text-4xl font-semibold mb-2">Packages</h2>
-          <p className="text-muted-foreground mb-8">Choose the level of protection that fits your situation.</p>
+          <p className="text-muted-foreground mb-8">Legal Shield has no separate fee. It is part of the A.R.I.A plans below. {BILLING_TERMS} <Link to="/pricing" className="text-primary underline">Compare the plans in full</Link>.</p>
           <div className="grid sm:grid-cols-2 gap-6">
-            {packages.map(({ icon: Icon, name, price, cadence, for: forWho, featured }) => (
+            {packages.map(({ icon: Icon, name, price, cadence, for: forWho, legalShield, featured }) => (
               <div
                 key={name}
                 className={`relative glass-card p-6 transition-all duration-300 ${
@@ -690,7 +637,8 @@ const LegalShieldPage = () => {
                   <span className={`font-display font-semibold ${price.startsWith('£') ? 'text-3xl md:text-4xl' : 'text-xl'}`}>{price}</span>
                   <span className="text-muted-foreground"> {cadence}</span>
                 </p>
-                <p className="text-muted-foreground leading-relaxed mb-6">{forWho}</p>
+                <p className="text-muted-foreground leading-relaxed mb-3">{forWho}</p>
+                <p className="text-sm text-muted-foreground mb-6">{legalShield}</p>
                 <Button asChild variant={featured ? 'default' : 'outline'} className="w-full">
                   <Link to="/services/legal-shield/intake">{price.startsWith('£') ? `Get ${name}` : `Ask about ${name}`}</Link>
                 </Button>
@@ -800,7 +748,7 @@ const LegalShieldPage = () => {
       </article>
       <StickyPricingBar
         targetId="packages"
-        label="ARIA Legal Shield™: plans from £29/mo"
+        label="ARIA Legal Shield™: included with Protect and Defend"
         ctaText="See packages"
       />
     </PublicLayout>

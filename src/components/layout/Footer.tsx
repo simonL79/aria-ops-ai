@@ -91,7 +91,7 @@ const Footer = () => {
       links: [
         { to: '/about', label: 'About' },
         { to: '/simon-lindsay', label: 'Simon Lindsay' },
-        { to: '/home#pricing', label: 'Pricing' },
+        { to: '/pricing', label: 'Pricing' },
         { to: '/blog', label: 'Blog' },
         { to: '/contact', label: 'Contact' },
         { to: '/cybersecurity-framework', label: 'Security' },
