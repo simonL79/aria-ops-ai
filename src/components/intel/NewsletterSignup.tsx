@@ -5,6 +5,7 @@ import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
 import { cn } from "@/lib/utils";
 import { Radar } from "lucide-react";
+import { contentLeadSchema } from "@/lib/contentLeadValidation";
 
 const db = supabase as any;
 
@@ -14,8 +15,6 @@ interface NewsletterSignupProps {
   description?: string;
   className?: string;
 }
-
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /** Captures a lead into content_leads (anonymous INSERT allowed by RLS). */
 export function NewsletterSignup({
@@ -29,19 +28,22 @@ export function NewsletterSignup({
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!EMAIL_RE.test(email)) {
-      toast.error("Enter a valid email address");
+    const parsed = contentLeadSchema.safeParse({ email, source });
+    if (!parsed.success) {
+      toast.error(parsed.error.issues[0]?.message ?? "Check your subscription details");
       return;
     }
     setBusy(true);
-    const { error } = await db.from("content_leads").insert({ email, source });
-    setBusy(false);
-    if (error) {
+    try {
+      const { error } = await db.from("content_leads").insert(parsed.data);
+      if (error) throw error;
+      setEmail("");
+      toast.success("Subscribed — briefings inbound.");
+    } catch {
       toast.error("Could not subscribe. Please try again.");
-      return;
+    } finally {
+      setBusy(false);
     }
-    setEmail("");
-    toast.success("Subscribed — briefings inbound.");
   };
 
   return (
@@ -58,6 +60,7 @@ export function NewsletterSignup({
           onChange={(e) => setEmail(e.target.value)}
           placeholder="you@organisation.com"
           aria-label="Email address"
+          maxLength={320}
           required
         />
         <Button type="submit" disabled={busy}>
