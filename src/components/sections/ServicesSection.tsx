@@ -17,7 +17,7 @@ const PATHS = [
     eyebrow: 'Intelligence',
     title: 'AI Reputation Intelligence',
     body:
-      'ARIA watches every surface that shapes how the world sees you — search, AI answers, news, social and the dark web — and surfaces risk before it escalates.',
+      'ARIA monitors the public surfaces that shape how the world sees you, including search, AI answers, news, social platforms and forums, and flags risk early.',
     points: [
       'Emerging narrative & threat detection',
       'What ChatGPT, Gemini & Perplexity say about you',
@@ -33,11 +33,11 @@ const PATHS = [
     eyebrow: 'Legal',
     title: 'Legal Protection & Response',
     body:
-      'When something crosses the line, ARIA turns evidence into action — from solicitor-ready case prep to statutory takedowns and regulatory-grade audit trails.',
+      'When something crosses the line, ARIA helps you organise evidence and prepare next steps, from solicitor-ready case preparation to lawful removal requests. General information only, not legal advice.',
     points: [
       'Evidence building & case threading',
-      'GDPR takedowns & right-to-erasure enforcement',
-      'Cease & desist automation with evidence pack',
+      'Support preparing UK GDPR erasure requests',
+      'Draft cease and desist letters for solicitor review',
       'Defamation prep & counsel hand-off',
     ],
     cta: { label: 'Open ARIA Legal Shield', href: '/services/legal-shield' },

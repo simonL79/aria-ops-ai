@@ -135,7 +135,7 @@ const Authentication = () => {
           </p>
         ) : (
           <p className="text-muted-foreground max-w-md">
-            AI Reputation Intelligence Agent — secure your brand's online reputation.
+            Artificial Reputation Intelligence Agent — secure your brand's online reputation.
           </p>
         )}
       </div>

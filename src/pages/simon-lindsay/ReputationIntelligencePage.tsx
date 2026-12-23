@@ -8,7 +8,7 @@ const SimonLindsayReputationIntelligencePage = () => (
     path="/simon-lindsay/reputation-intelligence"
     eyebrow="Simon Lindsay · Reputation Intelligence"
     h1="Simon Lindsay — reputation intelligence operator"
-    lede="Reputation intelligence is the discipline of turning ambient signal — search results, social mentions, forum chatter, dark-web leaks — into actionable defence. Simon Lindsay leads this practice at A.R.I.A™, serving UK executives, athletes, and public figures."
+    lede="Reputation intelligence is the discipline of turning ambient signal — search results, social mentions, forum chatter, publicly reported data leaks — into actionable defence. Simon Lindsay leads this practice at A.R.I.A™, serving UK executives, athletes, and public figures."
     personJobTitle="Reputation Intelligence Operator & Founder, A.R.I.A™"
     personKnowsAbout={[
       'Reputation Intelligence',
@@ -41,7 +41,7 @@ const SimonLindsayReputationIntelligencePage = () => (
         heading: 'The four-layer doctrine',
         body: (
           <ul className="list-disc list-inside space-y-2">
-            <li><strong className="text-foreground">Detect.</strong> Continuous OSINT across news, social, forums, and surfaceable dark-web sources.</li>
+            <li><strong className="text-foreground">Detect.</strong> Continuous OSINT across news, social, forums, and other publicly accessible sources.</li>
             <li><strong className="text-foreground">Score.</strong> 1–10 severity scoring against the client's specific threat surface.</li>
             <li><strong className="text-foreground">Respond.</strong> Narrative defence, page-one ownership, and counter-content deployment.</li>
             <li><strong className="text-foreground">Remove.</strong> Legal Ops desk filing UK GDPR, DMCA, and Defamation Act notices end-to-end.</li>

@@ -1,7 +1,7 @@
 
 export const APP_CONFIG = {
   name: "A.R.I.A™",
-  fullName: "Adaptive Reputation Intelligence & Analysis",
+  fullName: "Artificial Reputation Intelligence Agent",
   description: "Real-time protection for your name, your business, and your future.",
   version: "1.0.0",
   author: "Simon Lindsay"

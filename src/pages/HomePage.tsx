@@ -10,11 +10,12 @@ import ServicesSection from '@/components/sections/ServicesSection';
 import EcosystemSection from '@/components/sections/EcosystemSection';
 import SectionDivider from '@/components/ui/SectionDivider';
 import SEO from '@/components/seo/SEO';
+import { homeFaqSchema } from '@/components/sections/FAQSection';
+import { FOUNDER_PERSON_SCHEMA } from '@/lib/brand';
 
 // Below-the-fold sections — lazy-loaded so they don't block FCP / LCP
 const HowItWorksSection = lazy(() => import('@/components/sections/HowItWorksSection'));
 const TrustSection = lazy(() => import('@/components/sections/TrustSection'));
-const TestimonialsSection = lazy(() => import('@/components/sections/TestimonialsSection'));
 const PricingSection = lazy(() => import('@/components/sections/PricingSection'));
 const FAQSection = lazy(() => import('@/components/sections/FAQSection'));
 const ContactFormSection = lazy(() => import('@/components/sections/ContactFormSection'));
@@ -41,9 +42,10 @@ const HomePage = () => {
     <PublicPagesProtection>
       <PublicLayout>
         <SEO
-          title="A.R.I.A™ — AI Reputation Defence & Legal Response"
-          description="A.R.I.A™ combines AI-powered reputation monitoring with solicitor-ready legal response. Real-time threat detection, narrative defence, identity protection, and AI legal case preparation."
+          title="A.R.I.A™ | Artificial Reputation Intelligence Agent"
+          description="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support for individuals and organisations."
           path="/"
+          jsonLd={[homeFaqSchema, FOUNDER_PERSON_SCHEMA]}
         />
         <div className="text-foreground min-h-screen">
           <HeroSection />
@@ -58,7 +60,6 @@ const HomePage = () => {
             <SectionDivider glow />
             <HowItWorksSection />
             <TrustSection />
-            <TestimonialsSection />
             <SectionDivider glow />
             <PricingSection />
             <FAQSection />

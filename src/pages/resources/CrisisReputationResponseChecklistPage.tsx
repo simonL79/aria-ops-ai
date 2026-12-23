@@ -10,7 +10,7 @@ const CHECKS = [
     'Open shared incident log (timestamped, append-only).',
   ]},
   { window: 'Hour 0–6 — Containment', items: [
-    'Full surface scan: Google, AI, social, news, dark web.',
+    'Full surface scan: Google, AI, social, news, public forums.',
     'Severity-grade each item; identify highest-leverage targets.',
     'File platform escalations (trust & safety, defamation, harassment).',
     'Prepare legal triggers: pre-action defamation, RTBF, takedown.',

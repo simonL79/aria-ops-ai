@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from "@/components/ui/button";
+import { BRAND_EXPANSION, FOUNDER } from '@/lib/brand';
 
 // Hero LCP image. Stable, pre-optimized variants live in /public/hero so the
 // exact URLs can be preloaded from index.html (imagetools hashes prevent that).
@@ -29,7 +30,7 @@ const HeroSection = () => {
         <source type="image/webp" srcSet={commandCentreWebp} sizes="100vw" />
         <img
           src={commandCentre}
-          alt="ARIA digital intelligence command centre — analyst monitoring a global threat map"
+          alt="ARIA digital intelligence command centre with an analyst monitoring a global map"
           className="absolute inset-0 w-full h-full object-cover"
           width={1920}
           height={1088}
@@ -65,7 +66,7 @@ const HeroSection = () => {
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-primary/30 bg-primary/5 backdrop-blur-sm">
             <span className="flex h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
             <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/90">
-              The Digital Protection Platform
+              {BRAND_EXPANSION}
             </span>
           </div>
 
@@ -75,7 +76,18 @@ const HeroSection = () => {
 
           <p className="text-lg md:text-xl leading-relaxed text-muted-foreground max-w-xl">
             Protect your identity, reputation, legal position and digital footprint
-            from a single AI-powered intelligence platform.
+            with A.R.I.A™, the {BRAND_EXPANSION}.
+          </p>
+
+          <p className="text-sm md:text-base text-foreground/90" data-testid="hero-founder">
+            Founded by{' '}
+            <Link to={FOUNDER.profilePath} className="font-semibold text-foreground underline decoration-primary/60 underline-offset-4 hover:decoration-primary">
+              {FOUNDER.name}
+            </Link>
+            <span className="text-muted-foreground"> · </span>
+            <a href={FOUNDER.website} target="_blank" rel="me noopener" className="text-primary hover:underline">simon-lindsay.com</a>
+            <span className="text-muted-foreground"> · </span>
+            <a href={FOUNDER.nnsm} target="_blank" rel="me noopener" className="text-primary hover:underline">nnsm.co.uk</a>
           </p>
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5 pt-2">

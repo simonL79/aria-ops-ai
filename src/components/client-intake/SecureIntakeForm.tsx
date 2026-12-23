@@ -363,7 +363,7 @@ const SecureIntakeForm = () => {
             <h1 className="text-3xl font-bold">A.R.I.A™ Secure Intake</h1>
           </div>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Advanced Reputation Intelligence & Analysis - Confidential client onboarding for enterprise reputation management
+            Artificial Reputation Intelligence Agent. Confidential client onboarding for enterprise reputation management
           </p>
         </div>
 

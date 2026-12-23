@@ -24,7 +24,7 @@ const SimonLindsayPage = () => {
                 <h2 className="text-2xl font-bold text-primary mb-6">About Simon</h2>
                 <div className="space-y-4 text-muted-foreground">
                   <p>
-                    Simon Lindsay is the founder of A.R.I.A™ (AI Reputation Intelligence Agent), an advanced reputation intelligence platform designed to monitor, analyse, and protect digital reputation in an increasingly AI-driven information environment.
+                    Simon Lindsay is the founder of A.R.I.A™ (Artificial Reputation Intelligence Agent), an advanced reputation intelligence platform designed to monitor, analyse, and protect digital reputation in an increasingly AI-driven information environment.
                   </p>
                   <p>
                     With experience spanning combat sports, celebrity management, commercial partnerships, and digital strategy, Simon has developed an international network across sport, media, and business. His work focuses on identifying emerging reputational risks, protecting public profiles, and structuring strategic opportunities that strengthen both personal and organisational brands.

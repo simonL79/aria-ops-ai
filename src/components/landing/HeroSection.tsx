@@ -34,7 +34,7 @@ const HeroSection = ({ onScrollToForm }: HeroSectionProps) => {
         </div>
         
         <h2 className="text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold text-[#247CFF] mb-4 md:mb-6 lg:mb-8 font-['Space_Grotesk'] tracking-wide text-center leading-tight px-2 max-w-4xl mx-auto">
-          ADAPTIVE REPUTATION INTELLIGENCE & ANALYSIS
+          ARTIFICIAL REPUTATION INTELLIGENCE AGENT
         </h2>
         
         <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-[#D8DEE9] mb-8 md:mb-12 lg:mb-16 font-['Inter'] max-w-4xl mx-auto text-center leading-relaxed px-2">

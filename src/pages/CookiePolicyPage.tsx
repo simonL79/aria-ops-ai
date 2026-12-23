@@ -22,7 +22,7 @@ const CookiePolicyPage = () => {
     <LegalDocument
       title="Cookie Policy"
       seoTitle="Cookie Policy — A.R.I.A™"
-      seoDescription="How A.R.I.A™ (AI Reputation Intelligence Agent) uses cookies and similar technologies, and how you can manage your preferences."
+      seoDescription="How A.R.I.A™ (Artificial Reputation Intelligence Agent) uses cookies and similar technologies, and how you can manage your preferences."
       path="/cookie-policy"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
@@ -39,7 +39,7 @@ const CookiePolicyPage = () => {
         },
       }}
       sections={sections}
-      intro="This Cookie Policy explains how A.R.I.A™ (AI Reputation Intelligence Agent) uses cookies and similar technologies when you visit ariaops.co.uk, and the choices available to you."
+      intro="This Cookie Policy explains how A.R.I.A™ (Artificial Reputation Intelligence Agent) uses cookies and similar technologies when you visit ariaops.co.uk, and the choices available to you."
       footerLinks={[
         { to: '/privacy-policy', label: 'Privacy Policy' },
         { to: '/terms', label: 'Terms & Conditions' },

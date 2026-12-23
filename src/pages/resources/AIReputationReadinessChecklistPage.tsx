@@ -24,7 +24,7 @@ const CHECKLIST = [
     'Defamatory or harmful content escalated through legal pre-action where applicable.',
   ]},
   { group: 'Defence & response', items: [
-    'Always-on monitoring across Google, AI, social, news and dark web.',
+    'Always-on monitoring across Google, AI, social, news and other publicly accessible sources.',
     'First-72-hours crisis playbook documented and pre-approved with your team.',
     'Named lawyer-on-call for defamation and privacy.',
     'Reputation threat score baselined and tracked monthly.',

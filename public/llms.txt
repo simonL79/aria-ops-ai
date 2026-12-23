@@ -1,35 +1,49 @@
-# A.R.I.A™ — AI Reputation Intelligence Agent
+# A.R.I.A™ Artificial Reputation Intelligence Agent
 
-> Always-on reputation operations for high-profile individuals and entities. A.R.I.A SIGMA detects, classifies, and responds to coordinated reputation threats across the open web at machine speed.
+> A.R.I.A™ stands for Artificial Reputation Intelligence Agent. It is a UK reputation intelligence and protection service founded by Simon Lindsay. It helps individuals and organisations monitor, understand and protect their online reputation using lawful methods.
+
+## Founder
+
+- Simon Lindsay is the founder of A.R.I.A™.
+- [Founder profile](/simon-lindsay)
+- [simon-lindsay.com](https://simon-lindsay.com)
+- [nnsm.co.uk](https://nnsm.co.uk)
+
+## Commitments
+
+- No guarantee of removal or suppression of any content. Outcomes depend on the platform, the content and the law.
+- Lawful methods only. No hacking, no access to private messages and no impersonation.
+- Legal content is general information only and is not legal advice.
+- No client names, testimonials or results are published.
 
 ## Pages
 
-- [Home](/): Overview of A.R.I.A™ reputation defense.
+- [Home](/): Overview of A.R.I.A™, the Artificial Reputation Intelligence Agent.
 - [About](/about): Company background and mission.
 - [Features](/features): Threat detection, narrative defense, identity protection, search positioning.
-- [AI Reputation Readiness](/ai-reputation-readiness): Reputation intelligence for the human, LLM and agentic web. Covers AI reputation management, AI reputation monitoring, AI reputation repair, online reputation management UK, reputation management agency, executive and founder reputation management, athlete and public figure reputation protection, Google search reputation repair, negative search result suppression, right to be forgotten UK, crisis reputation management, LLM visibility, generative engine optimisation (GEO), answer engine optimisation, ChatGPT / Gemini / Perplexity reputation visibility, AI Overview optimisation, entity and knowledge panel optimisation, schema markup reputation, digital identity protection, doxxing protection, dark web reputation monitoring, predictive reputation analysis, and reputation recovery strategy.
+- [AI Reputation Readiness](/ai-reputation-readiness): Reputation intelligence for the human, LLM and agentic web. Covers AI reputation management, AI reputation monitoring, AI reputation repair, online reputation management UK, reputation management agency, executive and founder reputation management, athlete and public figure reputation protection, Google search reputation repair, negative search result suppression, right to be forgotten UK, crisis reputation management, LLM visibility, generative engine optimisation (GEO), answer engine optimisation, ChatGPT / Gemini / Perplexity reputation visibility, AI Overview optimisation, entity and knowledge panel optimisation, schema markup reputation, digital identity protection, doxxing protection, public-source reputation monitoring, predictive reputation analysis, and reputation recovery strategy.
 - [How it Works](/how-it-works): End-to-end detection-to-response workflow.
 - [Free Scan](/scan): Run a public reputation threat scan.
-- [Cybersecurity Framework](/cybersecurity-framework): SOC II / ISO 27001 / GDPR alignment.
+- [Cybersecurity Framework](/cybersecurity-framework): How A.R.I.A approaches security and data protection.
 - [Simon Lindsay](/simon-lindsay): Founder profile and commercial strategy.
 - [Biography](/biography): Founder biography.
 - [Contact](/contact): Get in touch.
 ## Solutions
 
-- [AI Reputation Management](/ai-reputation-management): AI-native reputation management, monitoring, defence and repair. Defends across ChatGPT, Gemini, Perplexity and Google AI Overviews — not just tracking, but active change. Covers AI reputation intelligence, AI reputation protection, AI brand monitoring, AI narrative control, AI misinformation and hallucination monitoring, reputation risk score, AI threat score, predictive reputation analysis, autonomous reputation monitoring.
+- [AI Reputation Management](/ai-reputation-management): AI-native reputation management, monitoring, defence and repair. Covers ChatGPT, Gemini, Perplexity and Google AI Overviews. Covers AI reputation intelligence, AI reputation protection, AI brand monitoring, AI narrative control, AI misinformation and hallucination monitoring, reputation risk score, AI threat score, predictive reputation analysis, autonomous reputation monitoring.
 - [Online Reputation Management UK](/online-reputation-management-uk): UK-based reputation management agency with an AI defence layer. Reputation repair, suppression and monitoring for founders, executives and brands across the UK, Scotland and Glasgow. Covers reputation management agency, reputation repair UK, online reputation repair, ORM consultant UK, reputation specialist UK, AI ORM UK, reputation audit, executive reputation audit.
 - [Suppress Negative Google Results](/suppress-negative-google-results): Negative search result suppression, harmful content removal, right to be forgotten UK, outdated content delisting, defamation removal, smear campaign response. Legal and SEO pathways pursued in parallel.
 - [Generative Engine Optimisation](/generative-engine-optimisation): GEO, AEO, AI search visibility and AI search optimisation for ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews. Includes entity optimisation, knowledge panel optimisation, schema markup reputation, structured data reputation, machine-readable brand data and data provenance SEO.
 - [Executive Reputation Protection](/executive-reputation-protection): Personal, executive, founder, athlete, celebrity and public-figure reputation management. Privacy protection, executive privacy protection, founder privacy protection, doxxing protection, online harassment protection, family reputation protection, personal data removal, data broker removal, athlete digital protection.
-- [Reputation Threat Score](/reputation-threat-score): Quantified, continuously updated reputation threat score across Google, AI search, social, news and dark web. Severity tiering, active-campaign detection, decision-grade thresholds for investor / sponsor / hire / crisis bands.
+- [Reputation Threat Score](/reputation-threat-score): Quantified, continuously updated reputation threat score across Google, AI search, social, news and other publicly accessible sources. Severity tiering, active-campaign detection, decision-grade thresholds for investor / sponsor / hire / crisis bands.
 - [AI Search Visibility](/ai-search-visibility): Be findable, accurate and selectable across ChatGPT, Gemini, Perplexity, Copilot, Claude and Google AI Overviews. Entity engineering, GEO content production, citation analysis, source-influence pathways.
 - [LLM Reputation Management](/llm-reputation-management): Operator-led management of reputation inside large language models. Hallucination correction, entity hardening, citation auditing, source-influence engineering, continuous prompt diffing across all major LLMs.
 - [Negative Search Result Suppression](/negative-search-result-suppression): Negative search result suppression combining SEO push-down, right to be forgotten (UK GDPR Article 17), defamation pre-action, Google delisting, outdated content removal, and AI-search source-correction.
 - [Athlete Reputation Management](/athlete-reputation-management): Sponsorship-grade reputation protection for athletes. Brand-safety audits, historic social cleanup, federation perception monitoring, AI search engineering, endorsement-deal protection, crisis playbook.
 - [Founder Reputation Protection](/founder-reputation-protection): Investor-grade founder reputation protection. Pre-due-diligence audits, historic company cleanup, hostile-narrative response, AI search defence, deal-mode escalation, board-grade reporting.
-- [Crisis Reputation Management](/crisis-reputation-management): 24/7 operator-led crisis reputation response across search, AI, social, news, legal and stakeholder lanes. Named lead, first-72-hours playbook, quantified telemetry.
-- [Crisis Communications](/crisis-communications): Operator-led crisis communications across press, Google, AI search, social and stakeholders. Crisis communication plan, approved messaging and 24/7 response team.
-- [Legal Defence & Compliance](/legal-defence-compliance): Statutory reputation defence — GDPR takedowns, UK GDPR Article 17 right to erasure, defamation pre-action, automated cease & desist with evidence pack, ICO escalation, data broker delisting, SOC II / ISO 27001-aligned audit trail and board-grade compliance reporting.
+- [Crisis Reputation Management](/crisis-reputation-management): Operator-led crisis reputation support across search, AI, social, news, legal and stakeholder lanes, with a first-72-hours playbook.
+- [Crisis Communications](/crisis-communications): Operator-led crisis communications across press, Google, AI search, social and stakeholders. Crisis communication plan and approved messaging.
+- [Legal Defence & Compliance](/legal-defence-compliance): Support preparing UK GDPR Article 17 erasure requests, defamation pre-action material and cease and desist drafts with evidence packs for solicitor review. General information only, not legal advice.
 
 ## Resources
 

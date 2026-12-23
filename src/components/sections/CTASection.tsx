@@ -49,7 +49,7 @@ const CTASection = () => {
           </div>
 
           <p className="text-sm text-muted-foreground">
-            Response within 24 hours · NDA available on request
+            Confidential enquiries · NDA available on request
           </p>
         </div>
       </div>

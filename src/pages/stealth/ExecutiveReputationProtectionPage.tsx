@@ -83,7 +83,7 @@ const cfg: StealthPageConfig = {
     },
   ],
   methodology: [
-    { step: '01', title: 'Confidential audit', body: 'Full surface review across Google, LLMs, social, data brokers and dark-web mentions of the principal and immediate family.' },
+    { step: '01', title: 'Confidential audit', body: 'Full surface review across Google, LLMs, social, data brokers and public-source mentions of the principal and immediate family.' },
     { step: '02', title: 'Risk modelling', body: 'Threats scored 0–10 against personal, commercial and physical-safety dimensions.' },
     { step: '03', title: 'Privacy lockdown', body: 'Data-broker removal, doxxing-vector closure, account hardening and personal-information takedown sweeps.' },
     { step: '04', title: 'Narrative defence', body: 'Authority content engineered to outrank hostile pages and to be cited correctly by AI assistants.' },

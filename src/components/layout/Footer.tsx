@@ -8,6 +8,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import { useAccordionResetOnRoute } from '@/hooks/useAccordionResetOnRoute';
+import { BRAND_EXPANSION, FOUNDER } from '@/lib/brand';
 
 interface FooterLink {
   to: string;
@@ -107,8 +108,19 @@ const Footer = () => {
     <footer className="bg-premium-black text-premium-silver py-8 text-center">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-start mb-6 gap-8">
-          <div className="flex items-center mb-2 md:mb-0">
+          <div className="flex flex-col items-start text-left gap-3 mb-2 md:mb-0 md:max-w-[220px]">
             <Logo variant="light" size="xl" />
+            <p className="text-xs text-foreground/70">{BRAND_EXPANSION}</p>
+            <div className="text-sm" data-testid="footer-founder">
+              <p className="text-foreground/60 uppercase tracking-wider text-xs mb-1">Founder</p>
+              <Link to={FOUNDER.profilePath} className="text-foreground font-semibold hover:underline">
+                {FOUNDER.name}
+              </Link>
+              <div className="flex flex-col gap-1 mt-1">
+                <a href={FOUNDER.website} target="_blank" rel="me noopener" className="text-premium-silver hover:text-foreground transition-colors">simon-lindsay.com</a>
+                <a href={FOUNDER.nnsm} target="_blank" rel="me noopener" className="text-premium-silver hover:text-foreground transition-colors">nnsm.co.uk</a>
+              </div>
+            </div>
           </div>
           <Accordion
             key={pathname || 'root'}
@@ -160,7 +172,10 @@ const Footer = () => {
                 <span className="font-semibold tracking-wide">ISO 27001</span>
               </div>
             </div>
-            <p>&copy; {new Date().getFullYear()} A.R.I.A™ — AI Reputation Intelligence Agent</p>
+            <p className="text-xs text-premium-silver/80 max-w-2xl">
+              Lawful methods only. No guarantee of removal or suppression. We do not hack accounts, access private messages or impersonate anyone. Legal content is general information only and is not legal advice.
+            </p>
+            <p>&copy; {new Date().getFullYear()} A.R.I.A™ {BRAND_EXPANSION}. Founded by {FOUNDER.name}.</p>
           </div>
         </div>
       </div>

@@ -10,7 +10,7 @@ interface PageLayoutProps {
 
 const PageLayout = ({
   children,
-  title = "A.R.I.A™ – AI Reputation Intelligence Agent",
+  title = "A.R.I.A™ – Artificial Reputation Intelligence Agent",
   description = "Monitor, protect, and repair your digital reputation with A.R.I.A™ — the AI-powered reputation defense system built for founders, influencers, and businesses.",
   className = ""
 }: PageLayoutProps) => {

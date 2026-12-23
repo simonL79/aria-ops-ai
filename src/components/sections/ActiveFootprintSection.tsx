@@ -14,7 +14,7 @@ const SOURCES = [
   'Social',
   'Reviews',
   'Forums',
-  'Dark Web',
+  'Public Web',
   'Corporate Records',
 ];
 

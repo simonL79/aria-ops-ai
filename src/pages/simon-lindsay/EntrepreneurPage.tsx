@@ -72,7 +72,7 @@ const SimonLindsayEntrepreneurPage = () => (
     faqs={[
       {
         q: 'What companies has Simon Lindsay founded?',
-        a: 'Simon is the founder of A.R.I.A™ (AI Reputation Intelligence Agent), the reputation defence platform operating at ariaops.co.uk. He also operates commercial strategy advisory work across combat sports and entertainment.',
+        a: 'Simon is the founder of A.R.I.A™ (Artificial Reputation Intelligence Agent), the reputation defence platform operating at ariaops.co.uk. He also operates commercial strategy advisory work across combat sports and entertainment.',
       },
       {
         q: 'Where is Simon Lindsay based?',

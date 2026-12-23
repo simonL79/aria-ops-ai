@@ -92,7 +92,7 @@ const cfg: StealthPageConfig = {
     },
   ],
   methodology: [
-    { step: '01', title: 'UK reputation audit', body: 'Full surface review: Google UK, news, social, Companies House signals, AI answers, dark web.' },
+    { step: '01', title: 'UK reputation audit', body: 'Full surface review: Google UK, news, social, Companies House signals, AI answers, public forums.' },
     { step: '02', title: 'Risk scoring', body: 'Every threat scored 0–10 for severity, reach and commercial impact under UK context.' },
     { step: '03', title: 'Suppress & remove', body: 'Page-one suppression, ICO/GDPR removal requests, defamation routes where applicable.' },
     { step: '04', title: 'Authority content', body: 'On-brand assets engineered to outrank hostile pages and to be cited by AI systems.' },

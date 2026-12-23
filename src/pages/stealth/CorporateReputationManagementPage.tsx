@@ -29,7 +29,7 @@ const cfg: StealthPageConfig = {
     {
       icon: LineChart,
       title: 'Threat intelligence',
-      body: 'Continuous monitoring across Google, news, social, review platforms and the dark web — with threats clustered to detect coordinated campaigns.',
+      body: 'Continuous monitoring across Google, news, social, review platforms and other publicly accessible sources — with threats clustered to detect coordinated campaigns.',
     },
     {
       icon: Building2,
@@ -79,7 +79,7 @@ const cfg: StealthPageConfig = {
     },
   ],
   methodology: [
-    { step: '01', title: 'Corporate audit', body: 'Full surface review across Google, news, review platforms, social and dark-web mentions of the company and its leadership.' },
+    { step: '01', title: 'Corporate audit', body: 'Full surface review across Google, news, review platforms, social and public-source mentions of the company and its leadership.' },
     { step: '02', title: 'Risk modelling', body: 'Threats scored 0–10 and clustered to distinguish noise from coordinated, board-level risk.' },
     { step: '03', title: 'Defend the surface', body: 'Search suppression, takedowns and outdated-content requests to clear and control the corporate first page.' },
     { step: '04', title: 'Authority build', body: 'Structured brand and leadership content engineered to outrank threats and be cited correctly by AI assistants.' },

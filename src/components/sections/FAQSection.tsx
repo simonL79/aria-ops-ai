@@ -3,40 +3,58 @@ import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
-const faqs = [
+export const faqs = [
   {
     question: "What is A.R.I.A™?",
-    answer: "A.R.I.A™ (Adaptive Reputation Intelligence & Analysis) is an AI-powered platform that monitors, protects, and repairs your digital reputation, and prepares solicitor-ready legal responses through ARIA Legal Shield™ — from threat detection to evidence packs and case preparation."
+    answer: "A.R.I.A™ stands for Artificial Reputation Intelligence Agent. Founded by Simon Lindsay, it helps individuals and organisations monitor, understand and protect their online reputation, and helps them organise evidence for a solicitor through ARIA Legal Shield™."
   },
   {
-    question: "What does the AI detect?",
-    answer: "A.R.I.A™ detects emerging reputation threats including hostile narratives, negative press acceleration, impersonation and profile cloning, synthetic content, review manipulation, search-ranking vulnerabilities, and sentiment volatility across news, social platforms, forums, review sites, and dark-web channels."
+    question: "Who is behind A.R.I.A™?",
+    answer: "A.R.I.A™ was founded by Simon Lindsay. You can read more about him at simon-lindsay.com and nnsm.co.uk, or on the founder page of this site."
+  },
+  {
+    question: "What does A.R.I.A™ look for?",
+    answer: "A.R.I.A™ looks for emerging reputation risks in public sources, such as hostile narratives, negative press, impersonation and cloned profiles, synthetic content, suspicious reviews and changes in search results."
+  },
+  {
+    question: "Can you guarantee that content will be removed?",
+    answer: "No. Nobody can honestly guarantee removal or suppression of online content. Outcomes depend on the platform, the content and the law. We will always tell you which lawful routes are realistic for your situation."
+  },
+  {
+    question: "What methods do you use?",
+    answer: "Lawful methods only. We work with public sources, platform reporting policies and recognised legal routes. We do not hack accounts, access private messages or impersonate anyone."
+  },
+  {
+    question: "Is ARIA Legal Shield™ legal advice?",
+    answer: "No. ARIA Legal Shield™ provides general information and helps you organise evidence, timelines and draft documents that a solicitor can review. It is not legal advice and does not replace a qualified solicitor."
   },
   {
     question: "How are alerts handled?",
-    answer: "Alerts are triaged by severity in real time. Low-risk items are logged for review; medium-risk items trigger playbook suggestions and notification; high-risk or legal-crossover events escalate to human operators and, where needed, ARIA Legal Shield™ begins evidence collection and solicitor-ready case preparation."
+    answer: "Alerts are sorted by severity. Lower-risk items are logged for review, and more serious items are raised with you and reviewed by a person, with suggested next steps."
   },
   {
-    question: "What legal intelligence outputs are produced?",
-    answer: "ARIA Legal Shield™ produces plain-English legal issue summaries, evidence checklists, chronology timelines, draft complaint or response letters, risk flags, deadline reminders, escalation guidance, and a downloadable solicitor-ready PDF case pack."
-  },
-  {
-    question: "How fast do you respond to threats?",
-    answer: "Our AI monitoring runs 24/7. Critical threats trigger instant alerts, and our response team can begin suppression, counter-narrative deployment, or legal preparation within hours — not days."
+    question: "How quickly do you respond?",
+    answer: "Monitoring runs continuously and urgent matters are prioritised. Response times depend on the situation and are agreed with you at onboarding."
   },
   {
     question: "Is my data confidential?",
-    answer: "Absolutely. We operate under strict NDA protocols, GDPR-compliant data handling, and enterprise-grade encryption. Your identity and case details are never shared or stored beyond what's required for your protection."
-  },
-  {
-    question: "What platforms do you monitor?",
-    answer: "A.R.I.A™ scans Google, Bing, social media (X, Facebook, Instagram, LinkedIn, TikTok, Reddit), news sites, review platforms, forums, paste sites, and dark web marketplaces — in multiple languages."
+    answer: "Yes. We handle personal data in line with UK GDPR and offer an NDA on request. Your details are used only to deliver the service you have asked for."
   },
   {
     question: "How does pricing work?",
     answer: "We offer unified shields that combine reputation monitoring with legal response: Personal Shield (£29/mo), Creator Shield (£97/mo), and Business Shield (£397/mo). Enterprise pricing is tailored to your scope."
   }
 ];
+
+export const homeFaqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.question,
+    acceptedAnswer: { "@type": "Answer", text: f.answer },
+  })),
+};
 
 const FAQSection = () => {
   const { ref, visible } = useScrollReveal(0.1);

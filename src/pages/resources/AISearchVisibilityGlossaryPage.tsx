@@ -25,7 +25,7 @@ const TERMS: { term: string; slug: string; definition: string }[] = [
   { term: 'Outdated Content Tool', slug: 'outdated-content-tool', definition: 'Google’s self-serve tool for requesting refresh or removal of stale cached pages and snippets.' },
   { term: 'Prompt Set', slug: 'prompt-set', definition: 'A fixed list of standardised questions used to benchmark LLM outputs about an entity over time and across surfaces.' },
   { term: 'Push-Down', slug: 'push-down', definition: 'SEO suppression technique that displaces negative URLs from page one through engineered authoritative content.' },
-  { term: 'Reputation Threat Score', slug: 'reputation-threat-score', definition: 'A composite, continuously updated 0–100 metric quantifying live reputation exposure across search, AI, social and dark-web surfaces.' },
+  { term: 'Reputation Threat Score', slug: 'reputation-threat-score', definition: 'A composite, continuously updated 0–100 metric quantifying live reputation exposure across search, AI, social and other public surfaces.' },
   { term: 'Retrieval-Augmented Generation (RAG)', slug: 'rag', definition: 'LLM architecture pattern that grounds generated answers in live retrieved sources; central to AI-search behaviour.' },
   { term: 'Right to be Forgotten (RTBF)', slug: 'rtbf', definition: 'Right under UK/EU GDPR Article 17 to request delisting of personal data from search results in defined circumstances.' },
   { term: 'Schema.org', slug: 'schema-org', definition: 'Open vocabulary for structured data markup that helps search engines and LLMs understand entity facts and relationships.' },

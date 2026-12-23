@@ -6,7 +6,7 @@ const STEPS = [
   {
     n: '01',
     title: 'AI Monitoring',
-    body: 'ARIA continuously scans the surfaces that shape your reputation — search, news, social, forums and the dark web — for any mention of your name, brand or legal exposure.',
+    body: 'ARIA monitors the public surfaces that shape your reputation, including search, news, social platforms and forums, for mentions of your name, brand or legal exposure.',
   },
   {
     n: '02',

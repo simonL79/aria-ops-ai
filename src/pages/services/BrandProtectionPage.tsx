@@ -14,7 +14,7 @@ import { Brain, ShieldCheck, Scale, Activity, Search, Sparkles, ArrowRight } fro
 const faqs: { q: string; a: string }[] = [
   {
     q: 'What does brand protection actually cover?',
-    a: 'In the A.R.I.A™ model, brand protection covers six overlapping disciplines: AI-driven threat detection (catching attacks before they escalate), narrative defence (counter-content that pushes harmful material off page one), identity protection (executive impersonation and deepfake monitoring), search positioning (defensive page-one ranking), AI reputation readiness (how ChatGPT, Gemini and Perplexity describe you), and legal removal & compliance (DMCA, defamation notices, GDPR takedowns, trademark enforcement). Most agencies only deliver the last one.',
+    a: 'In the A.R.I.A™ model, brand protection covers six overlapping disciplines: AI-driven threat detection (catching attacks before they escalate), narrative defence (counter-content that pushes harmful material off page one), identity protection (executive impersonation and deepfake monitoring), search positioning (defensive page-one ranking), AI reputation readiness (how ChatGPT, Gemini and Perplexity describe you), and legal removal & compliance (DMCA, defamation notices, GDPR erasure requests, trademark enforcement). Most agencies only deliver the last one.',
   },
   {
     q: 'How is brand protection different from PR or reputation management?',
@@ -66,7 +66,7 @@ const BrandProtectionPage = () => {
     {
       icon: Brain,
       title: 'AI Threat Detection',
-      body: 'Continuous OSINT scanning of news, social, forums, and dark-web mentions. Severity-scored 1–10 against your specific threat surface, surfaced before incidents go viral.',
+      body: 'Continuous OSINT scanning of news, social, forums, and public-source mentions. Severity-scored 1–10 against your specific threat surface, surfaced before incidents go viral.',
     },
     {
       icon: Activity,

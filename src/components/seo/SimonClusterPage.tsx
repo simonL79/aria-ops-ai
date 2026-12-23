@@ -1,3 +1,4 @@
+import { FOUNDER_PERSON_SCHEMA } from '@/lib/brand';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import PublicLayout from '@/components/layout/PublicLayout';
@@ -32,21 +33,7 @@ export interface SimonClusterPageProps {
   heroAlt?: string;
 }
 
-const PERSON_BASE = {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: 'Simon Lindsay',
-  url: 'https://www.ariaops.co.uk/simon-lindsay',
-  worksFor: {
-    '@type': 'Organization',
-    name: 'A.R.I.A™',
-    url: 'https://www.ariaops.co.uk/',
-  },
-  sameAs: [
-    'https://www.ariaops.co.uk/simon-lindsay',
-    'https://www.ariaops.co.uk/biography',
-  ],
-};
+const PERSON_BASE = FOUNDER_PERSON_SCHEMA;
 
 const SimonClusterPage: React.FC<SimonClusterPageProps> = ({
   title,

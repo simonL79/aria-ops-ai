@@ -8,7 +8,7 @@ const SimonLindsayAIPage = () => (
     path="/simon-lindsay/ai"
     eyebrow="Simon Lindsay · AI"
     h1="Simon Lindsay and the rise of AI-driven reputation intelligence"
-    lede="Simon Lindsay is the founder of A.R.I.A™ (AI Reputation Intelligence Agent) — a system that applies LLM analysis, OSINT scanning, and autonomous response to reputational threats faced by executives, athletes, and high-profile UK clients."
+    lede="Simon Lindsay is the founder of A.R.I.A™ (Artificial Reputation Intelligence Agent) — a system that applies LLM analysis, OSINT scanning, and autonomous response to reputational threats faced by executives, athletes, and high-profile UK clients."
     personJobTitle="Founder, A.R.I.A™ — AI Reputation Intelligence"
     personKnowsAbout={[
       'Artificial Intelligence',
@@ -43,7 +43,7 @@ const SimonLindsayAIPage = () => (
           <>
             <p>
               <strong className="text-foreground">Threat detection.</strong> Continuous scanning of news, social,
-              forums and dark-web mentions, severity-scored 1–10 against the client's specific threat surface.
+              forums and public-source mentions, severity-scored 1–10 against the client's specific threat surface.
             </p>
             <p>
               <strong className="text-foreground">Narrative analysis.</strong> Entity clustering identifies
@@ -54,8 +54,8 @@ const SimonLindsayAIPage = () => (
               is engineered to outrank harmful results and reclaim search territory.
             </p>
             <p>
-              <strong className="text-foreground">Legal Ops automation.</strong> GDPR removal requests, DMCA
-              notices, and Defamation Act letters generated and tracked end-to-end.
+              <strong className="text-foreground">Legal Ops support.</strong> Drafting support for GDPR removal requests, DMCA
+              notices and Defamation Act letters, reviewed by a person before use. General information only, not legal advice.
             </p>
           </>
         ),

@@ -28,7 +28,7 @@ const cfg: StealthPageConfig = {
     {
       icon: Radar,
       title: 'Cross-surface coverage',
-      body: 'Google SERPs, Google AI Overviews, ChatGPT, Gemini, Perplexity, Copilot, social platforms, review platforms, news, forums and the dark web.',
+      body: 'Google SERPs, Google AI Overviews, ChatGPT, Gemini, Perplexity, Copilot, social platforms, review platforms, news, forums and other publicly accessible sources.',
     },
     {
       icon: AlertTriangle,
@@ -92,7 +92,7 @@ const cfg: StealthPageConfig = {
     },
   ],
   methodology: [
-    { step: '01', title: 'Baseline scan', body: 'Full surface scan of Google, AI search, social, news and dark web. Every signal logged, graded and timestamped.' },
+    { step: '01', title: 'Baseline scan', body: 'Full surface scan of Google, AI search, social, news and other publicly accessible sources. Every signal logged, graded and timestamped.' },
     { step: '02', title: 'Entity graph build', body: 'Disambiguate the subject from namesakes and merge all aliases, handles, registered entities and historical mentions into a single graph.' },
     { step: '03', title: 'Threat clustering', body: 'Detect whether negative signals are organic, coordinated, or a single bad actor amplified by AI surfaces.' },
     { step: '04', title: 'Score computation', body: 'Composite 0–100 score with full breakdown by contributing dimension — published to a private dashboard you can share with stakeholders.' },
@@ -114,7 +114,7 @@ const cfg: StealthPageConfig = {
   },
   faqs: [
     { q: 'How is the reputation threat score calculated?', a: 'It is a weighted composite of search-surface exposure, AI-search misalignment, sentiment trajectory, threat-actor activity, recovery velocity and entity-graph integrity. Each dimension is individually scored and the methodology is documented so the result is defensible.' },
-    { q: 'How is this different from a BrandYourself score?', a: 'BrandYourself and similar tools score what is visible on Google. A.R.I.A scores what is visible — and influential — across Google, AI search, social, news and the dark web, and includes active-campaign detection that consumer tools do not perform.' },
+    { q: 'How is this different from a BrandYourself score?', a: 'BrandYourself and similar tools score what is visible on Google. A.R.I.A scores what is visible — and influential — across Google, AI search, social, news and other publicly accessible sources, and includes active-campaign detection that consumer tools do not perform.' },
     { q: 'Can the score be shared with investors or sponsors?', a: 'Yes. Each score comes with a methodology brief and signal breakdown that is intentionally built to be shared with investors, sponsors, lenders, insurers and boards.' },
     { q: 'How often is the score updated?', a: 'Continuously. Standard subscriptions refresh on a daily cycle; crisis engagements run continuous scanning.' },
     { q: 'Does a high score guarantee suppression?', a: 'No score is a guarantee. The score quantifies risk and pinpoints what to act on — A.R.I.A’s operator team then executes legal, SEO, GEO and narrative response on the items flagged.' },

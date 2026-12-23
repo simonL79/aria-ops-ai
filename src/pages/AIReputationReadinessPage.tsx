@@ -190,7 +190,7 @@ const CAPABILITY_CLUSTERS: { title: string; items: string[] }[] = [
       'Brand sentiment monitoring',
       'Media monitoring AI',
       'Social listening reputation',
-      'Dark web reputation monitoring',
+      'Public-source reputation monitoring',
       'Public perception monitoring',
       'AI crisis detection',
       'Predictive reputation analysis',

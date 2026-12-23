@@ -30,7 +30,7 @@ export const INTELLIGENCE_CATEGORIES: CategoryDef[] = [
   { slug: "ai-monitoring", name: "AI Monitoring", description: "Tracking how LLMs describe and judge your reputation.", kind: "topic", icon: "Brain" },
   { slug: "crisis", name: "Crisis Intelligence", description: "Real-time response frameworks for reputation crises.", kind: "topic", icon: "AlertTriangle" },
   { slug: "search-reputation", name: "Search Reputation", description: "SERP control, suppression and optimisation.", kind: "topic", icon: "Search" },
-  { slug: "digital-threat-intel", name: "Digital Threat Intel", description: "OSINT and dark web threat monitoring.", kind: "topic", icon: "Shield" },
+  { slug: "digital-threat-intel", name: "Digital Threat Intel", description: "OSINT and other publicly accessible sources threat monitoring.", kind: "topic", icon: "Shield" },
   // Format buckets (match content_items.type)
   { slug: "guides", name: "Intelligence Guides", description: "Operational manuals and field guides.", kind: "format", typeMatch: "guide", icon: "BookOpen" },
   { slug: "reports", name: "Intelligence Reports", description: "In-depth reports and analysis.", kind: "format", typeMatch: "report", icon: "FileText" },

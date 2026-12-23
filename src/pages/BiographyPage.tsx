@@ -1,4 +1,5 @@
 
+import { FOUNDER_PERSON_SCHEMA } from '@/lib/brand';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -49,21 +50,7 @@ class PageErrorBoundary extends React.Component<
 }
 
 const BiographyPage = () => {
-  const simonLindseySchema = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Simon Lindsay",
-    "url": "https://www.ariaops.co.uk/simon-lindsay",
-    "jobTitle": "Founder & CEO",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "A.R.I.A™"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/simon-lindsay",
-      "https://medium.com/@simon-lindsay"
-    ]
-  };
+  const simonLindseySchema = FOUNDER_PERSON_SCHEMA;
 
   return (
     <PublicLayout>
@@ -80,7 +67,7 @@ const BiographyPage = () => {
             <div className="mb-8">
               <h1 className="text-3xl font-bold tracking-tight text-foreground">About Simon Lindsay</h1>
               <p className="text-muted-foreground mt-2">
-                Founder of A.R.I.A™ — the AI Reputation Intelligence Agent
+                Founder of A.R.I.A™ — the Artificial Reputation Intelligence Agent
               </p>
             </div>
 
@@ -113,7 +100,7 @@ const BiographyPage = () => {
                     </div>
                     <div className="md:w-2/3">
                       <p className="leading-7 mb-4 text-muted-foreground">
-                        Simon Lindsay is the founder of <strong className="text-foreground">A.R.I.A™</strong> (AI Reputation Intelligence Agent), an advanced reputation intelligence platform designed to monitor, analyse, and protect digital reputation in an increasingly AI-driven information environment.
+                        Simon Lindsay is the founder of <strong className="text-foreground">A.R.I.A™</strong> (Artificial Reputation Intelligence Agent), an advanced reputation intelligence platform designed to monitor, analyse, and protect digital reputation in an increasingly AI-driven information environment.
                       </p>
                       <p className="leading-7 mb-4 text-muted-foreground">
                         With experience spanning combat sports, celebrity management, commercial partnerships, and digital strategy, Simon has developed an international network across sport, media, and business. His work focuses on identifying emerging reputational risks, protecting public profiles, and structuring strategic opportunities that strengthen both personal and organisational brands.

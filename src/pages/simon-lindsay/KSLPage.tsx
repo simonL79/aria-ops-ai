@@ -30,7 +30,7 @@ const SimonLindsayKSLPage = () => (
           <>
             <p>
               Simon Lindsay is a Scottish entrepreneur based in Glasgow. He is the founder of A.R.I.A™
-              (AI Reputation Intelligence Agent), a UK reputation defence platform serving executives,
+              (Artificial Reputation Intelligence Agent), a UK reputation defence platform serving executives,
               athletes and public-facing organisations.
             </p>
             <p>

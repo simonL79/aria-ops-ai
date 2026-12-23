@@ -29,7 +29,7 @@ const cfg: StealthPageConfig = {
     {
       icon: Radar,
       title: 'Detect',
-      body: 'Continuous reputation threat monitoring across Google, AI Overviews, ChatGPT, Gemini, Perplexity, social platforms, news, reviews and the dark web. Every signal scored 0–10.',
+      body: 'Continuous reputation threat monitoring across Google, AI Overviews, ChatGPT, Gemini, Perplexity, social platforms, news, reviews and other publicly accessible sources. Every signal scored 0–10.',
     },
     {
       icon: Shield,
@@ -86,7 +86,7 @@ const cfg: StealthPageConfig = {
     },
   ],
   methodology: [
-    { step: '01', title: 'Detect', body: 'Live scanning across Google, LLMs, social and the dark web with severity-scored alerts.' },
+    { step: '01', title: 'Detect', body: 'Live scanning across Google, LLMs, social and other publicly accessible sources with severity-scored alerts.' },
     { step: '02', title: 'Classify', body: 'Each signal is graded for intent, reach, decay and commercial impact before any response.' },
     { step: '03', title: 'Suppress', body: 'Hostile content is buried, delisted or removed through SEO, legal and platform-policy routes.' },
     { step: '04', title: 'Reshape', body: 'Authority assets are published as structured data LLMs can ingest, so the AI answer flips.' },

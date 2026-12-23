@@ -44,7 +44,7 @@ const EnhancedFooter = () => {
               <span className="text-lg md:text-xl font-bold text-white font-['Space_Grotesk'] tracking-wide">A.R.I.A™</span>
             </div>
             <p className="text-[#D8DEE9] text-sm font-['Inter']">
-              Adaptive Reputation Intelligence & Analysis - Protecting what matters most.
+              Artificial Reputation Intelligence Agent - Protecting what matters most.
             </p>
           </div>
 
@@ -84,7 +84,7 @@ const EnhancedFooter = () => {
         <div className="border-t border-[#247CFF]/20 pt-6 md:pt-8 mt-6 md:mt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-[#D8DEE9] text-sm font-['Inter'] text-center md:text-left">
-              &copy; 2025 A.R.I.A™ — AI Reputation Intelligence Agent. All rights reserved.
+              &copy; 2025 A.R.I.A™ — Artificial Reputation Intelligence Agent. All rights reserved.
             </p>
             <div className="flex flex-wrap items-center justify-center space-x-4 md:space-x-6">
               <span className="text-xs text-[#D8DEE9]/60 font-['Inter']">🔒 GDPR Compliant</span>

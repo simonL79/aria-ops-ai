@@ -6,9 +6,9 @@ const cfg: StealthPageConfig = {
   path: '/legal-defence-compliance',
   title: 'Legal Defence & Compliance — A.R.I.A™',
   metaDescription:
-    'Reputation-grade legal defence and compliance: GDPR takedowns, defamation pre-action, cease & desist automation, right to be forgotten UK, SOC II / ISO 27001 aligned audit trail.',
+    'Reputation-grade legal defence and compliance: GDPR erasure requests, defamation pre-action, cease and desist drafting, right to be forgotten UK, SOC II / ISO 27001 aligned audit trail.',
   breadcrumbName: 'Legal Defence & Compliance',
-  serviceType: 'Legal reputation defence, GDPR takedown, defamation pre-action and compliance logging',
+  serviceType: 'Legal reputation defence, GDPR erasure request, defamation pre-action and compliance logging',
   heroEyebrow: 'Legal Defence & Compliance',
   h1: (
     <>
@@ -16,7 +16,7 @@ const cfg: StealthPageConfig = {
     </>
   ),
   heroSubhead:
-    'GDPR takedowns, right-to-erasure enforcement, defamation pre-action, automated cease & desist, and compliance-grade audit logging — engineered to sit underneath every A.R.I.A defence operation.',
+    'GDPR erasure requests, right-to-erasure enforcement, defamation pre-action, a cease and desist draft for solicitor review, and compliance-grade audit logging — engineered to sit underneath every A.R.I.A defence operation.',
   problem: {
     heading: 'SEO push-down alone does not satisfy a defamation case, a regulator or a board.',
     body: [
@@ -28,13 +28,13 @@ const cfg: StealthPageConfig = {
   capabilities: [
     {
       icon: Scale,
-      title: 'GDPR & RTBF takedowns',
+      title: 'GDPR & RTBF requests',
       body: 'UK GDPR Article 17 (right to erasure) requests, Google delisting under EU/UK rulings, data-broker removal and ICO escalation where a controller refuses to comply.',
     },
     {
       icon: Gavel,
-      title: 'Defamation & C&D automation',
-      body: 'Pre-action protocol letters, automated cease & desist generation with evidence packs, platform abuse-team escalation, and counsel-ready case files.',
+      title: 'Defamation & C&D preparation',
+      body: 'Pre-action protocol letters, cease and desist drafts with evidence packs for solicitor review, platform abuse-team escalation, and counsel-ready case files.',
     },
     {
       icon: FileCheck,
@@ -50,7 +50,7 @@ const cfg: StealthPageConfig = {
         'Defamation protection UK',
         'Defamation pre-action protocol',
         'Cease and desist online reputation',
-        'Cease and desist automation',
+        'Cease and desist drafting',
         'Online defamation removal',
         'Libel and slander response',
         'Reputation litigation support',
@@ -96,7 +96,7 @@ const cfg: StealthPageConfig = {
       { feature: 'Defamation pre-action letters', competitor: true, aria: true },
       { feature: 'Technical surface mapping (URLs, mirrors, AI citations)', competitor: false, aria: true },
       { feature: 'GDPR / RTBF takedown filing', competitor: 'Partial', aria: true },
-      { feature: 'Automated cease & desist with evidence pack', competitor: false, aria: true },
+      { feature: 'Cease and desist drafting with evidence pack', competitor: false, aria: true },
       { feature: 'Data broker delisting', competitor: false, aria: true },
       { feature: 'AI-search source correction', competitor: false, aria: true },
       { feature: 'SOC II / ISO 27001-aligned audit trail', competitor: false, aria: true },
@@ -114,7 +114,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'How do you handle defamation cases?',
-      a: 'We assemble a counsel-ready evidence pack — archived captures, timestamps, hash digests, provenance — and dispatch a pre-action protocol letter or automated cease & desist. Where the threshold for litigation is met, instructed counsel takes the case forward with the technical record already complete.',
+      a: 'We assemble a counsel-ready evidence pack — archived captures, timestamps, hash digests, provenance — and dispatch a pre-action protocol letter or a cease and desist draft for solicitor review. Where the threshold for litigation is met, instructed counsel takes the case forward with the technical record already complete.',
     },
     {
       q: 'Is your audit trail admissible?',
@@ -122,7 +122,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'How fast can a takedown be initiated?',
-      a: 'For ≥7 severity items: C&D dispatched within 24 hours of NDA execution and evidence capture. RTBF and platform filings within 48 hours. Litigation hand-off, where required, within the same week.',
+      a: 'Timing depends on the matter and the evidence available. Urgent items are prioritised, and any letter is reviewed by a person before it is sent. We cannot guarantee how quickly a platform, publisher or regulator will respond.',
     },
     {
       q: 'Does this work alongside the SEO suppression service?',

@@ -4,11 +4,11 @@ import SimonClusterPage from '@/components/seo/SimonClusterPage';
 const SimonLindsayAriaPage = () => (
   <SimonClusterPage
     title="Simon Lindsay & A.R.I.A™ — Founder of AI Reputation Intelligence"
-    description="Simon Lindsay founded A.R.I.A™ (AI Reputation Intelligence Agent) to detect, analyse, and defend against reputational threats at machine speed for UK clients."
+    description="Simon Lindsay founded A.R.I.A™ (Artificial Reputation Intelligence Agent) to detect, analyse, and defend against reputational threats at machine speed for UK clients."
     path="/simon-lindsay/aria"
     eyebrow="Simon Lindsay · A.R.I.A™"
     h1="Simon Lindsay — founder of A.R.I.A™"
-    lede="A.R.I.A™ — AI Reputation Intelligence Agent — is the operational platform Simon Lindsay built to monitor, score, and defend against reputational threats facing executives, athletes, and public figures. This page covers the founding thesis, the platform architecture, and Simon's role inside the organisation."
+    lede="A.R.I.A™ — Artificial Reputation Intelligence Agent — is the operational platform Simon Lindsay built to monitor, score, and defend against reputational threats facing executives, athletes, and public figures. This page covers the founding thesis, the platform architecture, and Simon's role inside the organisation."
     personJobTitle="Founder & CEO, A.R.I.A™"
     personKnowsAbout={[
       'A.R.I.A™ platform',
@@ -25,7 +25,7 @@ const SimonLindsayAriaPage = () => (
           <>
             <p>
               A.R.I.A™ is a closed-loop reputation defence system. It scans the open web, social platforms, forums,
-              and surfaceable dark-web mentions, scores findings on a 1–10 severity scale, and routes high-priority
+              and public-source mentions, scores findings on a 1–10 severity scale, and routes high-priority
               items into a response pipeline — narrative defence, takedown notices, or legal escalation.
             </p>
             <p>
@@ -60,7 +60,7 @@ const SimonLindsayAriaPage = () => (
             <li><strong className="text-foreground">Requiem Pipeline</strong> — bulk SEO and reputation defence engine.</li>
             <li><strong className="text-foreground">EIDETIC Memory</strong> — long-term sentiment and relationship tracking.</li>
             <li><strong className="text-foreground">Threat Analysis Tree</strong> — entity clustering for hostile-campaign detection.</li>
-            <li><strong className="text-foreground">Legal Ops</strong> — automated GDPR and Cease & Desist generation.</li>
+            <li><strong className="text-foreground">Legal Ops</strong> — drafting support for GDPR requests and cease and desist letters, reviewed by a person.</li>
           </ul>
         ),
       },
@@ -68,7 +68,7 @@ const SimonLindsayAriaPage = () => (
     faqs={[
       {
         q: 'What does A.R.I.A™ stand for?',
-        a: 'A.R.I.A™ stands for AI Reputation Intelligence Agent. It is the reputation defence platform founded and operated by Simon Lindsay.',
+        a: 'A.R.I.A™ stands for Artificial Reputation Intelligence Agent. It is the reputation defence platform founded and operated by Simon Lindsay.',
       },
       {
         q: 'Is A.R.I.A™ a SaaS product or a service?',

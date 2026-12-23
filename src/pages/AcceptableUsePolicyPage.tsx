@@ -22,7 +22,7 @@ const AcceptableUsePolicyPage = () => {
     <LegalDocument
       title="Acceptable Use Policy"
       seoTitle="Acceptable Use Policy — A.R.I.A™"
-      seoDescription="Acceptable Use Policy for A.R.I.A™ (AI Reputation Intelligence Agent). Prohibits unlawful suppression, harassment, impersonation, misleading content and review manipulation."
+      seoDescription="Acceptable Use Policy for A.R.I.A™ (Artificial Reputation Intelligence Agent). Prohibits unlawful suppression, harassment, impersonation, misleading content and review manipulation."
       path="/acceptable-use"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
@@ -39,7 +39,7 @@ const AcceptableUsePolicyPage = () => {
         },
       }}
       sections={sections}
-      intro="This Acceptable Use Policy governs how clients and users may use A.R.I.A™ (AI Reputation Intelligence Agent) services. Reputation work carries real-world consequences, and these rules exist to ensure our services are used lawfully, ethically and only for legitimate reputation protection."
+      intro="This Acceptable Use Policy governs how clients and users may use A.R.I.A™ (Artificial Reputation Intelligence Agent) services. Reputation work carries real-world consequences, and these rules exist to ensure our services are used lawfully, ethically and only for legitimate reputation protection."
       footerLinks={[
         { to: '/terms', label: 'Terms & Conditions' },
         { to: '/disclaimer', label: 'Service Disclaimer' },
