@@ -1,5 +1,6 @@
 import React from 'react';
 import LegalDocument, { LegalSectionBlock, LegalSection } from '@/components/legal/LegalDocument';
+import { BILLING_TERMS } from '@/lib/brand';
 
 const sections: LegalSection[] = [
   { id: 'identity', title: 'Business Identity' },
@@ -164,10 +165,7 @@ const Terms = () => {
         <Bullet>
           <li>Fees are payable in advance unless otherwise agreed in writing.</li>
           <li>Onboarding may take up to <strong>3 business days</strong> after payment is received.</li>
-          <li>
-            The initial engagement period is <strong>90 days</strong>, after which the client may
-            cancel on reasonable notice unless an alternative term has been agreed.
-          </li>
+          <li>{BILLING_TERMS}</li>
           <li>
             <strong>No refunds</strong> are issued for work already started, including strategy
             time, monitoring, analysis, reports or content already produced.

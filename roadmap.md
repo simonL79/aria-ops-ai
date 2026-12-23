@@ -8,4 +8,6 @@
 
 - [x] Align plan scope, comparison table, FAQ/schema, llms and saved chat/checkout labels.
 - [x] Check desktop/mobile preview and all 51 tests without publishing or deploying.
-- [ ] Confirm VAT treatment and precise cancellation terms with Simon (awaiting decision).
+- [x] Confirm VAT-inclusive prices, the 90-day initial period and 30 days’ cancellation notice with Simon.
+- [x] Align confirmed billing wording across preview, FAQ/schema, terms, llms and saved chat instructions.
+- [x] Check billing wording and pricing tests without publishing or deploying.

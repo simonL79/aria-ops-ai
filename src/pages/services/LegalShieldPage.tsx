@@ -9,6 +9,7 @@ import CinematicImage, { CINEMATIC_VARIANTS } from '@/components/ui/CinematicIma
 import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import StickyPricingBar from '@/components/widgets/StickyPricingBar';
+import { BILLING_TERMS } from '@/lib/brand';
 import {
   Accordion,
   AccordionContent,
@@ -131,7 +132,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'How does billing work?',
-    a: 'Monitor (£29/mo), Protect (£97/mo) and Defend (£397/mo) are billed monthly by subscription. Subscriptions renew automatically each month. Current terms specify a 90-day initial engagement, then cancellation on reasonable notice unless otherwise agreed in writing. VAT treatment and the exact cancellation notice period await confirmation; confirm before subscribing. These are the only published prices. The Crisis Pack and any private audit or campaign are quoted on application.',
+    a: `Monitor (£29/mo), Protect (£97/mo) and Defend (£397/mo) are billed monthly by subscription. ${BILLING_TERMS} These are the only published prices. The Crisis Pack and any private audit or campaign are quoted on application.`,
   },
   {
     q: 'What is the Crisis Pack?',

@@ -35,7 +35,7 @@ Plan scope:
 - Protect at £97 per month: weekly monitoring, priority alerts, correction plan with owner, due date and next step, monthly report
 - Defend at £397 per month: daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation
 - Monitoring frequencies are not response-time promises. No guarantee of correction or removal. Private consultation is not legal advice
-- Billing: monthly automatic renewal. Current terms specify a 90-day initial engagement, then cancellation on reasonable notice unless otherwise agreed in writing. VAT treatment and the exact cancellation notice period await confirmation. Tell visitors to confirm these before subscribing; never invent VAT inclusion, a notice period, refunds or a self-service cancellation facility
+- Billing: all plan prices are VAT-inclusive. Billed monthly with automatic renewal. The initial engagement period is 90 days. After the initial 90 days, customers may cancel with 30 days’ notice. Never invent refunds or a self-service cancellation facility
 
 Keep responses short (2 to 4 sentences).`;
 

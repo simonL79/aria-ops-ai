@@ -51,6 +51,6 @@ export const PLAN_COMPARISON = [
 ] as const;
 
 export const PLAN_LIMITATIONS = 'Monitoring uses public sources. Monitoring frequency is not a response-time promise or round-the-clock support. Lawful methods only, with no guarantee of correction or removal. General information only, not legal advice; consult a qualified solicitor for legal advice.';
-export const BILLING_TERMS = 'Billed monthly with automatic renewal. Current terms state a 90-day initial engagement, followed by cancellation on reasonable notice unless otherwise agreed in writing. VAT treatment and the exact cancellation notice period are awaiting confirmation. Please confirm these before subscribing.';
+export const BILLING_TERMS = 'All plan prices are VAT-inclusive. Billed monthly with automatic renewal. The initial engagement period is 90 days. After the initial 90 days, you may cancel with 30 days’ notice.';
 
 export const PRICE_ON_APPLICATION = 'Quoted on application';
