@@ -94,10 +94,10 @@ export default function ShieldAlertDetail() {
 
               <TabsContent value="overview">
                 <Card className="p-5 bg-card/50 backdrop-blur border-border space-y-3">
-                  <div><div className="text-xs text-muted-foreground">Summary</div><div className="text-sm whitespace-pre-wrap">{alert.summary || '—'}</div></div>
+                  <div><div className="text-xs text-muted-foreground">Summary</div><div className="text-sm whitespace-pre-wrap">{alert.summary || '-'}</div></div>
                   <div className="grid grid-cols-2 gap-3 text-sm">
-                    <div><div className="text-xs text-muted-foreground">Source</div><div>{alert.source || '—'}</div></div>
-                    <div><div className="text-xs text-muted-foreground">Platform</div><div>{alert.source_platform || '—'}</div></div>
+                    <div><div className="text-xs text-muted-foreground">Source</div><div>{alert.source || '-'}</div></div>
+                    <div><div className="text-xs text-muted-foreground">Platform</div><div>{alert.source_platform || '-'}</div></div>
                   </div>
                   {alert.source_url && (
                     <div><div className="text-xs text-muted-foreground">URL</div>
@@ -182,7 +182,7 @@ export default function ShieldAlertDetail() {
             <Card className="p-5 bg-card/50 backdrop-blur border-border">
               <h3 className="font-semibold mb-3">Lifecycle</h3>
               {allowedNext.length === 0 ? (
-                <p className="text-sm text-muted-foreground">Terminal state — no transitions available.</p>
+                <p className="text-sm text-muted-foreground">Terminal state: no transitions available.</p>
               ) : (
                 <div className="space-y-3">
                   <Select value={nextStatus} onValueChange={setNextStatus}>
@@ -205,7 +205,7 @@ export default function ShieldAlertDetail() {
                 <Label htmlFor="cv" className="text-sm text-muted-foreground">Visible in client portal</Label>
                 <Switch id="cv" checked={!!alert.client_visible} onCheckedChange={toggleClientVisible} />
               </div>
-              <p className="text-xs text-muted-foreground mt-2">Evidence is never exposed to the client portal — only the alert summary.</p>
+              <p className="text-xs text-muted-foreground mt-2">Evidence is never exposed to the client portal, only the alert summary.</p>
             </Card>
           </div>
         </div>

@@ -16,7 +16,7 @@ export function organizationSchema() {
     name: ORG_NAME,
     url: SITE_URL,
     description:
-      "A.R.I.A™ — operational AI Reputation Intelligence. Threat detection, monitoring and narrative defence for high-profile entities.",
+      "A.R.I.A™, operational AI Reputation Intelligence. Threat detection, monitoring and narrative defence for high-profile entities.",
   };
 }
 

@@ -19,7 +19,7 @@ export const storeSecureKey = (
   keyName: string, 
   keyValue: string,
   expirationMinutes?: number,
-  _persistent: boolean = false // ignored — keys are never persisted
+  _persistent: boolean = false // ignored - keys are never persisted
 ): void => {
   if (!keyValue) {
     console.warn("Attempted to store empty key");

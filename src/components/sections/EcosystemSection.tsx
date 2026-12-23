@@ -4,7 +4,7 @@ import { Fingerprint, Scale, Eye, Siren, ArrowUpRight } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
 /*
-  The ARIA Ecosystem — one connected protection system.
+  The ARIA Ecosystem: one connected protection system.
   A central "Digital Protection" core with four orbiting domains, resting on
   the Intelligence Engine base. Pseudo-3D depth via layered transforms.
   Hover expands a node; click navigates to the matching page.
@@ -75,7 +75,7 @@ const EcosystemSection = () => {
             The ARIA ecosystem
           </h2>
           <p className="text-muted-foreground text-lg mt-5 leading-relaxed">
-            Not a list of services — a single intelligence engine powering four
+            Not a list of services, a single intelligence engine powering four
             domains of protection. Explore how each connects to the core.
           </p>
         </div>

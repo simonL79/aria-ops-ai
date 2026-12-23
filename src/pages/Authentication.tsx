@@ -121,7 +121,7 @@ const Authentication = () => {
 
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-background p-4">
-      <SEO title="Sign in — A.R.I.A™" description="Sign in to A.R.I.A™." path="/auth" noIndex />
+      <SEO title="Sign in: A.R.I.A™" description="Sign in to A.R.I.A™." path="/auth" noIndex />
 
       <div className="mb-8 flex flex-col items-center text-center">
         <div className="flex items-center gap-2 mb-3">
@@ -135,7 +135,7 @@ const Authentication = () => {
           </p>
         ) : (
           <p className="text-muted-foreground max-w-md">
-            Artificial Reputation Intelligence Agent — secure your brand's online reputation.
+            Artificial Reputation Intelligence Agent, secure your brand's online reputation.
           </p>
         )}
       </div>

@@ -60,7 +60,7 @@ async function streamChat({
 const ChatWidget = () => {
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState<Msg[]>([
-    { role: 'assistant', content: "Hello, I'm A.R.I.A™ — your reputation intelligence assistant. How can I help protect your digital reputation today?" },
+    { role: 'assistant', content: "Hello, I'm A.R.I.A™, your reputation intelligence assistant. How can I help protect your digital reputation today?" },
   ]);
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);

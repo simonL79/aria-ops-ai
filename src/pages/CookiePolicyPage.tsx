@@ -21,14 +21,14 @@ const CookiePolicyPage = () => {
   return (
     <LegalDocument
       title="Cookie Policy"
-      seoTitle="Cookie Policy — A.R.I.A™"
+      seoTitle="Cookie Policy: A.R.I.A™"
       seoDescription="How A.R.I.A™ (Artificial Reputation Intelligence Agent) uses cookies and similar technologies, and how you can manage your preferences."
       path="/cookie-policy"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'Cookie Policy — A.R.I.A™',
+        name: 'Cookie Policy: A.R.I.A™',
         description:
           'How A.R.I.A™ uses cookies and similar technologies, and how you can manage your preferences.',
         url: 'https://www.ariaops.co.uk/cookie-policy',
@@ -68,15 +68,15 @@ const CookiePolicyPage = () => {
       <LegalSectionBlock id="types" index={3} title="Types of Cookies We Use">
         <Bullet>
           <li>
-            <strong>Strictly necessary</strong> — required for core functionality such as security,
+            <strong>Strictly necessary</strong>: required for core functionality such as security,
             session management and load balancing. These cannot be switched off.
           </li>
           <li>
-            <strong>Performance &amp; analytics</strong> — help us understand traffic and usage so we
+            <strong>Performance &amp; analytics</strong>: help us understand traffic and usage so we
             can improve the platform. Set only with your consent where required.
           </li>
           <li>
-            <strong>Functional</strong> — remember choices you make to provide a more personalised
+            <strong>Functional</strong>: remember choices you make to provide a more personalised
             experience.
           </li>
         </Bullet>

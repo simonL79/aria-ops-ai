@@ -13,7 +13,7 @@ interface RelatedIntelProps {
   hrefFor?: (item: ContentItem) => string;
 }
 
-/** "Related intelligence" grid — the graph's onward links (no dead ends). */
+/** "Related intelligence" grid - the graph's onward links (no dead ends). */
 export function RelatedIntel({
   items,
   title = "Connected Intelligence",

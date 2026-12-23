@@ -15,9 +15,9 @@ import SEO from "@/components/seo/SEO";
 
 const SITE_URL = "https://www.ariaops.co.uk";
 const PATH = "/crisis-reputation-management";
-const TITLE = "Crisis PR & Reputation Management | 24/7 | A.R.I.A™";
+const TITLE = "Crisis PR & Reputation Management | A.R.I.A™";
 const DESCRIPTION =
-  "24/7 operator-led crisis PR & reputation management. Live response across press, Google, AI search, social & legal for founders, executives & brands.";
+  "Operator-led crisis PR & reputation management. Live response across press, Google, AI search, social & legal for founders, executives & brands.";
 const IMAGE = "/assets/og/crisis-reputation-management.png"; // root-relative -> absolutized by SEO
 
 afterEach(cleanup);

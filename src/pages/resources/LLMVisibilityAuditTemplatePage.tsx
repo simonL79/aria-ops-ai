@@ -85,7 +85,7 @@ const cfg: ResourceConfig = {
       <h2>Cycle cadence</h2>
       <p>
         Monthly is the minimum to detect drift. Weekly during active reputation work. Daily during a
-        live crisis. Always capture the raw verbatim output — diffs over time are the most valuable
+        live crisis. Always capture the raw verbatim output, diffs over time are the most valuable
         artefact this audit produces.
       </p>
 
@@ -99,7 +99,7 @@ const cfg: ResourceConfig = {
   ),
   ctaHeading: 'Want A.R.I.A to run it for you?',
   ctaBody:
-    'A.R.I.A runs this audit continuously, executes the source-correction loop and proves movement with weekly prompt-set diffs — for founders, athletes and brands.',
+    'A.R.I.A runs this audit continuously, executes the source-correction loop and proves movement with weekly prompt-set diffs, for founders, athletes and brands.',
   ctaLabel: 'Explore LLM reputation management',
   ctaTo: '/llm-reputation-management',
   schemaType: 'HowTo',

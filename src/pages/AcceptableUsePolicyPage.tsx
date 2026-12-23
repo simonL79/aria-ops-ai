@@ -21,14 +21,14 @@ const AcceptableUsePolicyPage = () => {
   return (
     <LegalDocument
       title="Acceptable Use Policy"
-      seoTitle="Acceptable Use Policy — A.R.I.A™"
+      seoTitle="Acceptable Use Policy: A.R.I.A™"
       seoDescription="Acceptable Use Policy for A.R.I.A™ (Artificial Reputation Intelligence Agent). Prohibits unlawful suppression, harassment, impersonation, misleading content and review manipulation."
       path="/acceptable-use"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'Acceptable Use Policy — A.R.I.A™',
+        name: 'Acceptable Use Policy: A.R.I.A™',
         description:
           'Acceptable Use Policy for A.R.I.A™. Prohibits unlawful suppression, harassment, impersonation, misleading content and review manipulation.',
         url: 'https://www.ariaops.co.uk/acceptable-use',

@@ -4,7 +4,7 @@ import { Eye, Scale, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
 /*
-  Two ways ARIA protects you — story-driven, card-light.
+  Two ways ARIA protects you, story-driven, card-light.
   Replaces the busy six-card grid with two clear narrative paths:
    1. AI Reputation Intelligence (monitoring)
    2. Legal Protection & Response (Legal Shield + Defence)
@@ -68,7 +68,7 @@ const ServicesSection = () => {
             Intelligence to see it. Power to act on it.
           </h2>
           <p className="text-muted-foreground text-lg mt-5 leading-relaxed">
-            ARIA pairs always-on AI monitoring with solicitor-ready legal response —
+            ARIA pairs always-on AI monitoring with solicitor-ready legal response
             so reputational and legal risk is handled inside one system.
           </p>
         </div>

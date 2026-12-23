@@ -226,7 +226,7 @@ export default function KeywordPerformancePage() {
           <SummaryCard
             icon={<Gauge className="h-4 w-4" />}
             label="Avg. position"
-            value={summary.avgPos ? summary.avgPos.toFixed(1) : "—"}
+            value={summary.avgPos ? summary.avgPos.toFixed(1) : "-"}
           />
         </div>
 
@@ -347,7 +347,7 @@ export default function KeywordPerformancePage() {
                           )}
                         </TableCell>
                         <TableCell className="text-right">
-                          {r.latest ? r.latest.position.toFixed(1) : "—"}
+                          {r.latest ? r.latest.position.toFixed(1) : "-"}
                         </TableCell>
                         <TableCell className="text-right">
                           {deltaBadge(r.latest?.position ?? 0, r.prev?.position, true)}
@@ -360,7 +360,7 @@ export default function KeywordPerformancePage() {
                           {(r.latest?.impressions ?? 0).toLocaleString()}
                         </TableCell>
                         <TableCell className="text-right">
-                          {r.latest ? `${(r.latest.ctr * 100).toFixed(1)}%` : "—"}
+                          {r.latest ? `${(r.latest.ctr * 100).toFixed(1)}%` : "-"}
                         </TableCell>
                       </TableRow>
                     ))}

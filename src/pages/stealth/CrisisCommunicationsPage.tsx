@@ -4,28 +4,28 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/crisis-communications',
-  title: 'Crisis Communications | 24/7 Response Team | A.R.I.A™',
+  title: 'Crisis Communications | Operator-Led Response | A.R.I.A™',
   metaDescription:
-    'Operator-led crisis communications across press, Google, AI search, social and stakeholders. A crisis communication plan and 24/7 response team for founders, executives and brands.',
+    'Operator-led crisis communications across press, Google, AI search, social and stakeholders. A crisis communication plan and operator-led response for founders, executives and brands.',
   h1: 'Crisis Communications',
   heroEyebrow: 'Say the right thing, in the right place, fast',
   heroSubhead:
-    'A live crisis communications team that manages your message across press, Google, ChatGPT, Gemini, social and stakeholder channels — with a pre-built plan, not an improvised statement.',
+    'A live crisis communications team that manages your message across press, Google, ChatGPT, Gemini, social and stakeholder channels, with a pre-built plan, not an improvised statement.',
   problem: {
     heading: 'Crisis communication is no longer just a press statement.',
     body: [
-      'The moment an incident breaks, your message has to land in several places at once: to journalists, to your own staff, to customers and partners, and — increasingly — inside the AI tools and search results that summarise the story for everyone else. A single holding statement to the press no longer controls the narrative.',
-      'A.R.I.A’s crisis communications practice builds and runs a coordinated message across every channel that shapes opinion: press and spokesperson strategy, Google and AI-search correction, social and platform escalation, and direct stakeholder briefing — all from one operator-led command line.',
+      'The moment an incident breaks, your message has to land in several places at once: to journalists, to your own staff, to customers and partners, and, increasingly, inside the AI tools and search results that summarise the story for everyone else. A single holding statement to the press no longer controls the narrative.',
+      'A.R.I.A’s crisis communications practice builds and runs a coordinated message across every channel that shapes opinion: press and spokesperson strategy, Google and AI-search correction, social and platform escalation, and direct stakeholder briefing, all from one operator-led command line.',
       'Every engagement gets a named lead, a defined crisis communication plan covering the first 72 hours, approved messaging templates, and quantified reporting to your board, investors, sponsors or governing body for as long as the incident is live.',
     ],
   },
   capabilities: [
-    { icon: AlarmClock, title: '24/7 activation', body: 'A single line reaches a named operator lead, on call until the incident is stabilised.' },
+    { icon: AlarmClock, title: 'Named operator lead', body: 'One point of contact and one named operator lead for the life of the incident. Availability is agreed with you at onboarding.' },
     { icon: MessageSquareWarning, title: 'Message architecture', body: 'Approved holding statements, spokesperson lines, Q&A and channel-specific messaging drafted before you speak.' },
     { icon: Megaphone, title: 'Press & spokesperson strategy', body: 'Media handling, spokesperson briefing and statement sequencing coordinated with any PR team you already use.' },
     { icon: ShieldAlert, title: 'Search & AI correction', body: 'Google results and AI-search summaries (ChatGPT, Gemini, Perplexity, AI Overviews) corrected so they stop repeating the wrong version.' },
     { icon: Users, title: 'Stakeholder briefing', body: 'Staff, customers, partners, sponsors, investors and board briefed directly so they hear it from you first, framed correctly.' },
-    { icon: PhoneCall, title: 'Live command line', body: 'One channel to run the incident — decisions, approvals and updates in one place instead of scattered threads.' },
+    { icon: PhoneCall, title: 'Live command line', body: 'One channel to run the incident, decisions, approvals and updates in one place instead of scattered threads.' },
   ],
   keywordClusters: [
     {
@@ -86,13 +86,13 @@ const cfg: StealthPageConfig = {
     ],
   },
   faqs: [
-    { q: 'What is crisis communication?', a: 'Crisis communication is the practice of managing what an organisation says — and where it says it — when an event threatens its reputation. It covers press statements, spokesperson messaging, internal and stakeholder communication, and today the correction of Google and AI-search results. A.R.I.A runs all of these in parallel from a single operator-led command line rather than issuing one press statement and hoping it holds.' },
+    { q: 'What is crisis communication?', a: 'Crisis communication is the practice of managing what an organisation says, and where it says it, when an event threatens its reputation. It covers press statements, spokesperson messaging, internal and stakeholder communication, and today the correction of Google and AI-search results. A.R.I.A runs all of these in parallel from a single operator-led command line rather than issuing one press statement and hoping it holds.' },
     { q: 'What is a crisis communication plan?', a: 'A crisis communication plan is a pre-built playbook that defines who speaks, what they say, which channels are used and in what order during the critical first hours of an incident. A.R.I.A’s plan covers hour 0 through hour 72 with approved holding statements, spokesperson lines, Q&A and stakeholder briefing packs, so nothing is improvised under pressure.' },
-    { q: 'How is crisis communications different from crisis PR?', a: 'Crisis PR focuses on press and media handling. Crisis communications is broader — it also covers internal staff messaging, stakeholder and customer communication, and the search and AI surfaces that now shape opinion. A.R.I.A treats them as one coordinated operation.' },
-    { q: 'How fast can you activate?', a: 'Crisis communications engagements activate within one hour of the first call, 24/7, with a named operator lead on the line and the crisis communication plan starting immediately.' },
+    { q: 'How is crisis communications different from crisis PR?', a: 'Crisis PR focuses on press and media handling. Crisis communications is broader, it also covers internal staff messaging, stakeholder and customer communication, and the search and AI surfaces that now shape opinion. A.R.I.A treats them as one coordinated operation.' },
+    { q: 'How fast can you activate?', a: 'Urgent matters are prioritised and a named operator lead is assigned at the start. Activation timing depends on the situation and is agreed with you at onboarding. We do not promise a fixed response time.' },
     { q: 'Do you replace my PR or comms team?', a: 'No. A.R.I.A coordinates with any existing PR or comms team and adds the search-surface, AI-search, platform and stakeholder lanes they typically do not cover.' },
     { q: 'Can you handle internal and stakeholder messaging too?', a: 'Yes. Staff, customers, partners, sponsors, investors and board are all briefed with consistent, approved messaging so the story is framed correctly everywhere at once.' },
-    { q: 'How is success measured?', a: 'Quantified telemetry: message consistency across channels, media coverage tone, SERP and AI-output composition, sentiment trajectory and resurfacing rates — reported daily during a live incident.' },
+    { q: 'How is success measured?', a: 'Quantified telemetry: message consistency across channels, media coverage tone, SERP and AI-output composition, sentiment trajectory and resurfacing rates, reported daily during a live incident.' },
   ],
   relatedLinks: [
     { to: '/crisis-reputation-management', label: 'Crisis Reputation Management' },

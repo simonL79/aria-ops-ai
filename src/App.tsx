@@ -14,7 +14,7 @@ import ScrollToTop from "@/components/layout/ScrollToTop";
 import CookieConsent from "@/components/legal/CookieConsent";
 import SectionErrorBoundary from "@/components/error/SectionErrorBoundary";
 
-// Lazy-loaded routes — every other page is split into its own chunk
+// Lazy-loaded routes - every other page is split into its own chunk
 const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
 const IntelPreviewPage = lazy(() => import("./pages/IntelPreviewPage"));
 const IntelligenceHubPage = lazy(() => import("./pages/intelligence/IntelligenceHubPage"));
@@ -188,7 +188,7 @@ function App() {
                       <Route path="/simon-lindsay/ksl-hair-complaints" element={<SimonLindsayKSLHairComplaintsPage />} />
                       <Route path="/simon-lindsay/ksl-hair-the-truth" element={<SimonLindsayKSLHairTheTruthPage />} />
 
-                      {/* Client Portal — read-only */}
+                      {/* Client Portal - read-only */}
                       <Route path="/portal/no-access" element={<PortalNoAccess />} />
                       <Route element={<ClientPortalRoute />}>
                         <Route path="/portal" element={<PortalDashboard />} />

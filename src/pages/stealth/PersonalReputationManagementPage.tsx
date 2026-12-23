@@ -4,7 +4,7 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/personal-reputation-management',
-  title: 'Personal Reputation Management — A.R.I.A™',
+  title: 'Personal Reputation Management: A.R.I.A™',
   metaDescription:
     'Personal reputation management for individuals whose name carries commercial weight. Google suppression, privacy, AI narrative control and human-led defence under NDA.',
   breadcrumbName: 'Personal Reputation Management',
@@ -12,24 +12,24 @@ const cfg: StealthPageConfig = {
   heroEyebrow: 'Personal Reputation Management',
   h1: (
     <>
-      <span className="text-primary">Personal reputation management</span> — engineered around one name: yours.
+      <span className="text-primary">Personal reputation management</span>: engineered around one name: yours.
     </>
   ),
   heroSubhead:
-    'Operator-delivered personal reputation management for professionals, founders and public individuals. We control what Google and AI assistants say about you — and keep it that way.',
+    'Operator-delivered personal reputation management for professionals, founders and public individuals. We control what Google and AI assistants say about you, and keep it that way.',
   problem: {
     heading: 'Your name is searched before every introduction.',
     body: [
-      'Clients, investors, hiring committees, partners and dates all run the same silent check: they type your name into Google — and, increasingly, into ChatGPT. Whatever surfaces first becomes the story, whether or not it is fair or current.',
+      'Clients, investors, hiring committees, partners and dates all run the same silent check: they type your name into Google, and, increasingly, into ChatGPT. Whatever surfaces first becomes the story, whether or not it is fair or current.',
       'Self-serve tools hand you a dashboard and leave the work to you. That does not help when a single hostile page, an outdated news story or an AI hallucination is shaping first impressions you never get to make in person.',
-      'A.R.I.A runs personal reputation management as a done-for-you engagement: we audit your entire personal search surface, suppress what is harming you, build authority that outranks it, and monitor it continuously — all NDA-bound.',
+      'A.R.I.A runs personal reputation management as a done-for-you engagement: we audit your entire personal search surface, suppress what is harming you, build authority that outranks it, and monitor it continuously, all NDA-bound.',
     ],
   },
   capabilities: [
     {
       icon: UserCheck,
       title: 'Built around the individual',
-      body: 'A programme scoped to you as a person — your name, aliases, roles and the queries that actually decide how people perceive you.',
+      body: 'A programme scoped to you as a person, your name, aliases, roles and the queries that actually decide how people perceive you.',
     },
     {
       icon: ShieldCheck,
@@ -79,9 +79,9 @@ const cfg: StealthPageConfig = {
     },
   ],
   methodology: [
-    { step: '01', title: 'Personal audit', body: 'Full review of your name across Google, LLMs, social, data brokers and news — mapped to the queries that matter.' },
+    { step: '01', title: 'Personal audit', body: 'Full review of your name across Google, LLMs, social, data brokers and news, mapped to the queries that matter.' },
     { step: '02', title: 'Risk scoring', body: 'Each finding scored 0–10 by reputational and commercial impact so effort goes where it counts.' },
-    { step: '03', title: 'Suppress & remove', body: 'Personal-data takedowns, data-broker delisting and outdated-content requests to clear harmful surfaces.' },
+    { step: '03', title: 'Suppress & remove', body: 'Personal-data removal requests, data-broker delisting and outdated-content requests to clear harmful surfaces.' },
     { step: '04', title: 'Authority build', body: 'Owned, structured content engineered to outrank hostile pages and to be cited correctly by AI assistants.' },
     { step: '05', title: 'Continuous watch', body: 'Ongoing monitoring with operator escalation on anything scored ≥7, plus a periodic personal briefing.' },
   ],
@@ -100,7 +100,7 @@ const cfg: StealthPageConfig = {
   faqs: [
     {
       q: 'What is personal reputation management?',
-      a: 'It is the ongoing practice of shaping what appears when someone searches your name — across Google and AI assistants — by removing or suppressing harmful content and building accurate, authoritative material that ranks in its place.',
+      a: 'It is the ongoing practice of shaping what appears when someone searches your name, across Google and AI assistants, by removing or suppressing harmful content and building accurate, authoritative material that ranks in its place.',
     },
     {
       q: 'How is this different from a self-serve tool?',
@@ -108,7 +108,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'Can you remove negative search results about me?',
-      a: 'Where content is removable, we pursue takedowns, data-broker delisting and outdated-content requests. Where it is not, we suppress it by ranking stronger, accurate material above it.',
+      a: 'Where content is removable, we pursue removal requests, data-broker delisting and outdated-content requests. Where it is not, we suppress it by ranking stronger, accurate material above it.',
     },
     {
       q: 'Do you control what AI assistants say about me?',
@@ -120,7 +120,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'How quickly do you start?',
-      a: 'A confidential personal audit is delivered within 48 hours of NDA execution, with active work beginning the same week for higher-severity cases.',
+      a: 'A confidential personal audit follows once an NDA is in place. Timing depends on the case and is agreed with you at the start, with higher-severity cases prioritised.',
     },
   ],
   relatedLinks: [

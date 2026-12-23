@@ -91,7 +91,7 @@ const PendingDispatchesPanel = () => {
             </div>
             {d.payload?.event && (
               <p className="text-xs text-muted-foreground line-clamp-2">
-                {d.payload.event.event_type} · {d.payload.event.narrative_category ?? '—'} · {d.payload.event.content_url ?? ''}
+                {d.payload.event.event_type} · {d.payload.event.narrative_category ?? '-'} · {d.payload.event.content_url ?? ''}
               </p>
             )}
             {d.error_message && <p className="text-xs text-red-500">{d.error_message}</p>}

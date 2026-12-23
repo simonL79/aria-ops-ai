@@ -85,7 +85,7 @@ export default function OutdatedContentRemovalPage() {
 
   const copyUrl = async () => {
     await navigator.clipboard.writeText(targetUrl);
-    toast.success("URL copied — paste it into Google's tool");
+    toast.success("URL copied: paste it into Google's tool");
   };
 
   const updateStatus = async (id: string, status: string, ticket?: string) => {
@@ -104,7 +104,7 @@ export default function OutdatedContentRemovalPage() {
           <h1 className="text-3xl font-bold">Google: Remove Outdated Content</h1>
           <p className="text-muted-foreground mt-1">
             Submit a request for Google to refresh or remove a stale page from its index.
-            Google's tool is browser-only — this page drafts the rationale, logs the request,
+            Google's tool is browser-only: this page drafts the rationale, logs the request,
             and opens the official tool with everything ready to paste.
           </p>
         </div>
@@ -138,7 +138,7 @@ export default function OutdatedContentRemovalPage() {
             <div className="rounded-md border border-border bg-muted/30 p-4 text-sm space-y-2">
               <p className="font-medium">How to submit</p>
               <ol className="list-decimal pl-5 space-y-1 text-muted-foreground">
-                <li>Click <span className="font-medium text-foreground">Open Google's tool</span> — a draft is saved here automatically.</li>
+                <li>Click <span className="font-medium text-foreground">Open Google's tool</span>: a draft is saved here automatically.</li>
                 <li>Sign in with the Google account you use for Search Console.</li>
                 <li>Choose <em>New request</em> → paste the URL → select <em>Page has changed</em> or <em>Page has been removed</em>.</li>
                 <li>Paste the words from <em>Why the page is outdated</em> as proof Google's snippet/cache is stale.</li>

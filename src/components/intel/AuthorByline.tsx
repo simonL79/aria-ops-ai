@@ -20,7 +20,7 @@ function initials(name: string) {
     .toUpperCase();
 }
 
-/** Analyst byline with credentials — reinforces authority signals. */
+/** Analyst byline with credentials - reinforces authority signals. */
 export function AuthorByline({ author, publishedAt, readingMinutes, className }: AuthorBylineProps) {
   return (
     <div className={cn("flex flex-wrap items-center gap-3", className)}>

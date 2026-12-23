@@ -101,7 +101,7 @@ export const callOpenAI = async (options: OpenAIRequestOptions): Promise<OpenAIR
 
 /**
  * Check whether the current user session can call the OpenAI proxy.
- * This no longer checks for a client-side key — it checks auth session.
+ * This no longer checks for a client-side key - it checks auth session.
  */
 export const hasOpenAIKey = (): boolean => {
   // The key lives server-side; we just need an active Supabase session

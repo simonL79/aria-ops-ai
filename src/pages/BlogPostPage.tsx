@@ -143,7 +143,7 @@ const BlogPostPage = () => {
             </Link>
 
             {/* Hero image (falls back to branded AVIF/WebP default when post
-                has no image or the external image fails to load — never the
+                has no image or the external image fails to load, never the
                 raw JPG) */}
             <div className="mb-8 rounded-lg overflow-hidden border border-border aspect-video">
               {(post.hero_image_url || post.image_url) && !heroFailed ? (

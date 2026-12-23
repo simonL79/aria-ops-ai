@@ -71,7 +71,7 @@ const UnsubscribePage = () => {
 
   return (
     <div className="min-h-screen bg-background text-foreground flex items-center justify-center px-6">
-      <SEO title="Unsubscribe — A.R.I.A™" description="Unsubscribe from A.R.I.A™ communications." path="/unsubscribe" noIndex />
+      <SEO title="Unsubscribe: A.R.I.A™" description="Unsubscribe from A.R.I.A™ communications." path="/unsubscribe" noIndex />
       <Card className="bg-card border-border p-8 max-w-md w-full text-center">
         {status === 'loading' && (
           <>

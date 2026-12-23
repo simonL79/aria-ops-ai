@@ -60,7 +60,7 @@ describe('Blog list loading stability', () => {
   it('does NOT mount the SoroEmbed block while loading (prevents layout shift)', () => {
     mockState = { ...baseState, loading: true };
     const { container } = renderPage();
-    // SoroEmbed renders a #soro-blog node — it must be absent during loading
+    // SoroEmbed renders a #soro-blog node - it must be absent during loading
     expect(container.querySelector('#soro-blog')).toBeNull();
   });
 

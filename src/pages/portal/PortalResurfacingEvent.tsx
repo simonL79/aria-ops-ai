@@ -25,10 +25,10 @@ const severityColor = (sev?: string) => {
 };
 
 const fmtPct = (n: number | null | undefined) =>
-  (n === null || n === undefined) ? '—' : `${(Number(n) * 100).toFixed(0)}%`;
+  (n === null || n === undefined) ? '-' : `${(Number(n) * 100).toFixed(0)}%`;
 
 const fmtDate = (v?: string | null) => {
-  if (!v) return '—';
+  if (!v) return '-';
   try { return format(new Date(v), 'PPpp'); } catch { return String(v); }
 };
 
@@ -43,7 +43,7 @@ type TimelineItem = {
 };
 
 const fmtPctT = (n: number | null | undefined) =>
-  (n === null || n === undefined) ? '—' : `${(Number(n) * 100).toFixed(0)}%`;
+  (n === null || n === undefined) ? '-' : `${(Number(n) * 100).toFixed(0)}%`;
 
 const buildTimeline = (event: any): TimelineItem[] => {
   const items: TimelineItem[] = [];
@@ -406,10 +406,10 @@ const PortalResurfacingEvent = () => {
             <CardContent className="p-5">
               <div className="text-xs uppercase tracking-wide text-white/40 mb-2">Details</div>
               {isAdmin && <Row label="Event ID">{event.id}</Row>}
-              <Row label="Event Type">{titleCase(event.event_type) || '—'}</Row>
-              <Row label="Severity">{event.severity || '—'}</Row>
-              <Row label="Narrative Category">{event.narrative_category || '—'}</Row>
-              <Row label="Status">{event.status || '—'}</Row>
+              <Row label="Event Type">{titleCase(event.event_type) || '-'}</Row>
+              <Row label="Severity">{event.severity || '-'}</Row>
+              <Row label="Narrative Category">{event.narrative_category || '-'}</Row>
+              <Row label="Status">{event.status || '-'}</Row>
               <Row label="Detected">
                 {fmtDate(event.created_at)}
                 {event.created_at && (
@@ -425,7 +425,7 @@ const PortalResurfacingEvent = () => {
               <Row label="Snoozed Until">{fmtDate(event.snoozed_until)}</Row>
               <Row label="Resolved">{fmtDate(event.resolved_at)}</Row>
               {event.resolution_notes && <Row label="Resolution Notes">{event.resolution_notes}</Row>}
-              {isAdmin && <Row label="Footprint ID">{event.footprint_id || '—'}</Row>}
+              {isAdmin && <Row label="Footprint ID">{event.footprint_id || '-'}</Row>}
             </CardContent>
           </Card>
 

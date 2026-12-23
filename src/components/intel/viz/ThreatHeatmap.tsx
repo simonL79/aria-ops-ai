@@ -16,7 +16,7 @@ interface ThreatHeatmapProps {
   className?: string;
 }
 
-const DEFAULT_COLUMNS = ["Search", "Social", "News", "AI", "Dark Web"];
+const DEFAULT_COLUMNS = ["Search", "Social", "News", "AI", "Data Leaks"];
 const DEFAULT_ROWS: HeatRow[] = [
   { label: "Defamation", cells: [72, 40, 55, 30, 18].map((v, i) => ({ label: DEFAULT_COLUMNS[i], value: v })) },
   { label: "Impersonation", cells: [35, 68, 22, 51, 44].map((v, i) => ({ label: DEFAULT_COLUMNS[i], value: v })) },

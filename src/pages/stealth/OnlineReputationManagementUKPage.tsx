@@ -4,7 +4,7 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/online-reputation-management-uk',
-  title: 'Online Reputation Management UK — A.R.I.A™',
+  title: 'Online Reputation Management UK: A.R.I.A™',
   metaDescription:
     'UK online reputation management with an AI defence layer. Reputation repair, suppression and monitoring for founders, executives and brands across England, Scotland and the UK.',
   breadcrumbName: 'Online Reputation Management UK',
@@ -12,7 +12,7 @@ const cfg: StealthPageConfig = {
   heroEyebrow: 'Online Reputation Management UK',
   h1: (
     <>
-      <span className="text-primary">Online reputation management</span> for the UK — built for the AI era.
+      <span className="text-primary">Online reputation management</span> for the UK: built for the AI era.
     </>
   ),
   heroSubhead:
@@ -20,9 +20,9 @@ const cfg: StealthPageConfig = {
   problem: {
     heading: 'Traditional UK ORM stops at Google. That\'s no longer enough.',
     body: [
-      'The legacy UK ORM market — Igniyte, ReputationDefender, BrandYourself — was built for an internet where Google was the only verdict that mattered. Build positive content, push the negative to page two, hold the line.',
+      'The legacy UK ORM market, Igniyte, ReputationDefender, BrandYourself, was built for an internet where Google was the only verdict that mattered. Build positive content, push the negative to page two, hold the line.',
       'That model is breaking. ChatGPT, Gemini, Perplexity and Google\'s own AI Overviews now answer the credibility question before a single search result is clicked. A reputation that looks clean on Google can still be lethal inside an LLM\'s answer.',
-      'A.R.I.A is a UK reputation specialist with an AI defence layer built in. The full ARIA Ops AI reputation toolkit — suppression, removal, monitoring, authority content — plus active defence across the LLM web.',
+      'A.R.I.A is a UK reputation specialist with an AI defence layer built in. The full ARIA Ops AI reputation toolkit, suppression, removal, monitoring, authority content, plus active defence across the LLM web.',
     ],
   },
   capabilities: [
@@ -39,7 +39,7 @@ const cfg: StealthPageConfig = {
     {
       icon: Sparkles,
       title: 'AI defence layer',
-      body: 'Every UK engagement includes LLM visibility tracking and AI narrative defence — so ChatGPT and Gemini describe you correctly too.',
+      body: 'Every UK engagement includes LLM visibility tracking and AI narrative defence, so ChatGPT and Gemini describe you correctly too.',
     },
   ],
   keywordClusters: [
@@ -96,7 +96,7 @@ const cfg: StealthPageConfig = {
     { step: '02', title: 'Risk scoring', body: 'Every threat scored 0–10 for severity, reach and commercial impact under UK context.' },
     { step: '03', title: 'Suppress & remove', body: 'Page-one suppression, ICO/GDPR removal requests, defamation routes where applicable.' },
     { step: '04', title: 'Authority content', body: 'On-brand assets engineered to outrank hostile pages and to be cited by AI systems.' },
-    { step: '05', title: 'Continuous defence', body: 'Monthly reporting on Google rank, AI answers and emerging threats — operator-led, not self-serve.' },
+    { step: '05', title: 'Continuous defence', body: 'Monthly reporting on Google rank, AI answers and emerging threats, operator-led, not self-serve.' },
   ],
   comparison: {
     competitorLabel: 'Traditional UK ORM agency',
@@ -126,11 +126,11 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'Can you remove negative Google results in the UK?',
-      a: 'Where lawful, yes — via GDPR right-to-be-forgotten requests, ICO escalation, defamation routes and outdated-content delisting. Where removal is not viable, we suppress through ranking and authority content.',
+      a: 'Where lawful, yes, via GDPR right-to-be-forgotten requests, ICO escalation, defamation routes and outdated-content delisting. Where removal is not viable, we suppress through ranking and authority content.',
     },
     {
       q: 'What\'s the difference between you and Igniyte or ReputationDefender?',
-      a: 'They are classical ORM agencies operating to a pre-AI playbook. A.R.I.A combines the same suppression and content toolkit with active defence across ChatGPT, Gemini and Perplexity — and we score every threat 0–10 instead of running an opaque retainer.',
+      a: 'They are classical ORM agencies operating to a pre-AI playbook. A.R.I.A combines the same suppression and content toolkit with active defence across ChatGPT, Gemini and Perplexity, and we score every threat 0–10 instead of running an opaque retainer.',
     },
     {
       q: 'Is the engagement confidential?',
@@ -140,12 +140,12 @@ const cfg: StealthPageConfig = {
   hub: {
     heading: 'Explore UK reputation management by discipline',
     intro:
-      'This page is the hub for A.R.I.A’s UK reputation practice. Each discipline below has its own dedicated playbook — start with the one that matches your situation, or talk to an operator if several apply.',
+      'This page is the hub for A.R.I.A’s UK reputation practice. Each discipline below has its own dedicated playbook, start with the one that matches your situation, or talk to an operator if several apply.',
     spokes: [
       {
         to: '/online-reputation-repair',
         label: 'Online Reputation Repair',
-        description: 'Rebuild a damaged reputation — remove or suppress harmful content and re-establish an accurate, authoritative first page.',
+        description: 'Rebuild a damaged reputation: remove or suppress harmful content and re-establish an accurate, authoritative first page.',
       },
       {
         to: '/suppress-negative-google-results',
@@ -160,7 +160,7 @@ const cfg: StealthPageConfig = {
       {
         to: '/corporate-reputation-management',
         label: 'Corporate Reputation Management',
-        description: 'Brand-level defence for companies — crisis exposure, review-bombing, Companies House signals and stakeholder trust.',
+        description: 'Brand-level defence for companies: crisis exposure, review-bombing, Companies House signals and stakeholder trust.',
       },
       {
         to: '/executive-reputation-protection',
@@ -170,7 +170,7 @@ const cfg: StealthPageConfig = {
       {
         to: '/personal-reputation-management',
         label: 'Personal Reputation Management',
-        description: 'Private-individual protection — remove, correct and control what Google and AI say about you personally.',
+        description: 'Private-individual protection: remove, correct and control what Google and AI say about you personally.',
       },
     ],
   },

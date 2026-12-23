@@ -113,7 +113,7 @@ const StickyPricingBar = ({ targetId, label, ctaText }: Props) => {
 
   return (
     <>
-      {/* Visually hidden polite announcer — lives outside the inert region so it
+      {/* Visually hidden polite announcer - lives outside the inert region so it
           is always available to assistive tech. */}
       <div className="sr-only" role="status" aria-live="polite" aria-atomic="true">
         {announcement}
@@ -142,7 +142,7 @@ const StickyPricingBar = ({ targetId, label, ctaText }: Props) => {
           type="button"
           onClick={handleClick}
           tabIndex={show ? 0 : -1}
-          aria-label={`${ctaText} — ${label}`}
+          aria-label={`${ctaText}: ${label}`}
           className="group flex-1 sm:flex-none inline-flex items-center justify-center gap-2 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground text-sm font-semibold px-5 py-2.5 transition-all duration-300 hover:shadow-[0_0_24px_hsl(var(--primary)/0.35)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-card"
         >
           {ctaText}

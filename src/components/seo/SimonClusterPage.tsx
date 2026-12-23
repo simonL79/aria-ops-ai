@@ -25,7 +25,7 @@ export interface SimonClusterPageProps {
   personJobTitle?: string;
   personKnowsAbout?: string[];
   /**
-   * Hero image — rendered above the H1 and emitted as og:image / twitter:image.
+   * Hero image - rendered above the H1 and emitted as og:image / twitter:image.
    * Pass a plain string, or an object with AVIF/WebP srcsets + JPEG fallback for
    * modern-format delivery via <picture>.
    */

@@ -72,7 +72,7 @@ const ClientExecutionPlan: React.FC<ClientExecutionPlanProps> = ({
       actions: [
         'Activate never-stop autonomous monitoring',
         'Deploy EIDETIC™ memory management across platforms',
-        'Scan social media, news, forums, darkweb',
+        'Scan social media, news, forums and public sources',
         'Build threat pattern recognition profiles',
         'Generate initial threat landscape report'
       ],
@@ -105,7 +105,7 @@ const ClientExecutionPlan: React.FC<ClientExecutionPlanProps> = ({
         'Activate ANUBIS™ auto-escalation protocols',
         'Deploy synthetic media detection and flagging',
         'Launch coordinated platform violation reports',
-        'Activate darkweb monitoring agents',
+        'Activate public-source monitoring agents',
         'Deploy disinformation decoys against bad actors'
       ],
       escalationTrigger: 'Threat persistence >72hrs or legal/financial impact detected'

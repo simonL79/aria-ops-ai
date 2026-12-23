@@ -207,7 +207,7 @@ const PortalRemoval = () => {
             <CardContent className="p-6 space-y-5">
               <div>
                 <div className="text-xs uppercase tracking-widest text-white/50 mb-2">
-                  Step 1 — Submit content
+                  Step 1: Submit content
                 </div>
                 <p className="text-sm text-white/70">
                   Share a URL or paste the content you want our analysts to assess. Our AI will scan
@@ -267,7 +267,7 @@ const PortalRemoval = () => {
         {step === 2 && (
           <div className="space-y-4">
             <div className="text-xs uppercase tracking-widest text-white/50">
-              Step 2 — Review flagged content
+              Step 2: Review flagged content
             </div>
             {items.length === 0 ? (
               <Card className="bg-white/5 border-white/10">
@@ -346,7 +346,7 @@ const PortalRemoval = () => {
         {step === 3 && (
           <div className="space-y-4">
             <div className="text-xs uppercase tracking-widest text-white/50">
-              Step 3 — Confirm removals
+              Step 3: Confirm removals
             </div>
             <p className="text-sm text-white/70">
               Tick the items you want to push to the Requiem pipeline for suppression and removal action.

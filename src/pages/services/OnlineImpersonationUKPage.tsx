@@ -18,15 +18,15 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'How do I prove someone is impersonating me online?',
-    a: 'Build an evidence file before reporting: full-page screenshots with visible URL and timestamp, archive copies via the Wayback Machine or archive.today, the impersonator\'s profile URL, dates of first appearance, and copies of any messages sent to your contacts. UK police and platforms both refuse cases with weak evidence — preparation is the difference between action and dismissal.',
+    a: 'Build an evidence file before reporting: full-page screenshots with visible URL and timestamp, archive copies via the Wayback Machine or archive.today, the impersonator\'s profile URL, dates of first appearance, and copies of any messages sent to your contacts. UK police and platforms both refuse cases with weak evidence, preparation is the difference between action and dismissal.',
   },
   {
     q: 'Will Meta, X, LinkedIn or TikTok actually remove an impersonation account?',
-    a: 'Yes, when the report is correctly framed. Each platform has a dedicated impersonation form (not the generic "report account" button) that requires government-issued ID matching the name being impersonated. Meta and LinkedIn typically act within 48 hours. X and TikTok are slower (5–10 days) and routinely require escalation.',
+    a: 'Yes, when the report is correctly framed. Each platform has a dedicated impersonation form (not the generic "report account" button) that requires government-issued ID matching the name being impersonated. Response times vary by platform and are outside our control, and removal is not guaranteed.',
   },
   {
     q: 'Should I report online impersonation to the police?',
-    a: 'Yes, if there is fraud, harassment, or financial loss involved. Report via Action Fraud (0300 123 2040) for fraud-led cases, or 101 for harassment. Get a crime reference number — platforms accelerate removal when one is provided. The ICO also accepts complaints where personal data has been misused.',
+    a: 'Yes, if there is fraud, harassment, or financial loss involved. Report via Action Fraud (0300 123 2040) for fraud-led cases, or 101 for harassment. Get a crime reference number, platforms accelerate removal when one is provided. The ICO also accepts complaints where personal data has been misused.',
   },
   {
     q: 'Can I sue an anonymous impersonator?',
@@ -58,7 +58,7 @@ const OnlineImpersonationUKPage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="Online Impersonation — UK Legal Guide & Removal Steps (2026)"
+        title="Online Impersonation: UK Legal Guide & Removal Steps (2026)"
         description="UK guide to online impersonation: what counts as a crime, how to gather evidence, platform reporting routes (Meta, X, LinkedIn, TikTok), and Action Fraud + ICO escalation."
         path="/services/online-impersonation-uk"
         jsonLd={[faqJsonLd, breadcrumbJsonLd]}
@@ -69,11 +69,11 @@ const OnlineImpersonationUKPage = () => {
         <section className="container mx-auto px-6 pt-20 pb-12 max-w-4xl">
           <p className="text-sm uppercase tracking-widest text-primary mb-4">UK Legal Guide</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-            Online impersonation — your UK legal options when someone steals your identity
+            Online impersonation: your UK legal options when someone steals your identity
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
             Fake LinkedIn profiles, cloned X accounts, deepfake CEO videos, WhatsApp message
-            scams in your name. UK law gives you more recourse than most people realise — but
+            scams in your name. UK law gives you more recourse than most people realise, but
             only if you act in the right order.
           </p>
         </section>
@@ -85,12 +85,12 @@ const OnlineImpersonationUKPage = () => {
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed mb-6">
             There is no single "impersonation offence" in England & Wales. Instead the conduct
-            usually triggers one or more of these statutes — pick the one that best fits the
+            usually triggers one or more of these statutes, pick the one that best fits the
             facts before approaching police or platforms:
           </p>
           <div className="space-y-4">
             <div className="bg-card border border-border rounded-lg p-5">
-              <h3 className="font-bold mb-1">Fraud Act 2006, s.2 — Fraud by false representation</h3>
+              <h3 className="font-bold mb-1">Fraud Act 2006, s.2, Fraud by false representation</h3>
               <p className="text-sm text-muted-foreground">Used where the impersonator gains money, services, or causes loss. Maximum penalty: 10 years.</p>
             </div>
             <div className="bg-card border border-border rounded-lg p-5">
@@ -115,7 +115,7 @@ const OnlineImpersonationUKPage = () => {
         {/* Evidence */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
           <h2 className="text-3xl font-bold mb-6 flex items-center gap-3">
-            <FileSearch className="h-7 w-7 text-primary" /> Step 1 — Build an evidence file
+            <FileSearch className="h-7 w-7 text-primary" /> Step 1: Build an evidence file
           </h2>
           <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
             Before reporting anything, capture:
@@ -133,7 +133,7 @@ const OnlineImpersonationUKPage = () => {
         {/* Platform routes */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
           <h2 className="text-3xl font-bold mb-6 flex items-center gap-3">
-            <ShieldAlert className="h-7 w-7 text-primary" /> Step 2 — Platform takedown routes
+            <ShieldAlert className="h-7 w-7 text-primary" /> Step 2: Platform removal request routes
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-card border border-border rounded-lg p-5">
@@ -142,7 +142,7 @@ const OnlineImpersonationUKPage = () => {
             </div>
             <div className="bg-card border border-border rounded-lg p-5">
               <h3 className="font-bold mb-2">LinkedIn</h3>
-              <p className="text-sm text-muted-foreground">Use the <em>"Report an impersonation profile"</em> Help Center form. LinkedIn cross-checks employment data — fastest of all platforms (often &lt;24h).</p>
+              <p className="text-sm text-muted-foreground">Use the <em>"Report an impersonation profile"</em> Help Center form. LinkedIn cross-checks employment data, fastest of all platforms (often &lt;24h).</p>
             </div>
             <div className="bg-card border border-border rounded-lg p-5">
               <h3 className="font-bold mb-2">X (Twitter)</h3>
@@ -157,12 +157,12 @@ const OnlineImpersonationUKPage = () => {
 
         {/* Authorities */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
-          <h2 className="text-3xl font-bold mb-6">Step 3 — UK authorities</h2>
+          <h2 className="text-3xl font-bold mb-6">Step 3: UK authorities</h2>
           <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
-            <p><strong className="text-foreground">Action Fraud (0300 123 2040)</strong> — first stop for any impersonation involving financial loss or attempted fraud. Get the crime reference number; platforms move faster with one attached.</p>
-            <p><strong className="text-foreground">101 (non-emergency police)</strong> — for harassment, stalking, or threats.</p>
-            <p><strong className="text-foreground">ICO (ico.org.uk)</strong> — where the impersonation involves misuse of your personal data. The ICO can fine the platform if takedown is unreasonably delayed.</p>
-            <p><strong className="text-foreground">National Cyber Security Centre</strong> — report deepfake content via report@phishing.gov.uk; the NCSC routes to platform threat-intel teams.</p>
+            <p><strong className="text-foreground">Action Fraud (0300 123 2040)</strong>: first stop for any impersonation involving financial loss or attempted fraud. Get the crime reference number; platforms move faster with one attached.</p>
+            <p><strong className="text-foreground">101 (non-emergency police)</strong>: for harassment, stalking, or threats.</p>
+            <p><strong className="text-foreground">ICO (ico.org.uk)</strong>: where the impersonation involves misuse of your personal data. The ICO can fine the platform if removal is unreasonably delayed.</p>
+            <p><strong className="text-foreground">National Cyber Security Centre</strong>: report deepfake content via report@phishing.gov.uk; the NCSC routes to platform threat-intel teams.</p>
           </div>
         </section>
 

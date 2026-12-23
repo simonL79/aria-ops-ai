@@ -14,7 +14,7 @@ const pillars = [
     icon: Brain,
     title: 'AI Reputation Intelligence',
     tag: 'Monitor',
-    body: 'Continuous monitoring across news, search engines, social platforms and large language models — surfacing emerging narrative risk before it escalates.',
+    body: 'Continuous monitoring across news, search engines, social platforms and large language models, surfacing emerging narrative risk before it escalates.',
   },
   {
     icon: Eye,
@@ -40,7 +40,7 @@ const values = [
   {
     icon: Shield,
     title: 'Protection first',
-    body: 'Every capability exists to defend reputation, identity and legal position — not to chase vanity metrics.',
+    body: 'Every capability exists to defend reputation, identity and legal position, not to chase vanity metrics.',
   },
   {
     icon: Lock,
@@ -76,7 +76,7 @@ const AboutPage = () => {
         />
       </Helmet>
       <SEO
-        title="About A.R.I.A™ — AI Reputation & Legal Intelligence Platform"
+        title="About A.R.I.A™, AI Reputation & Legal Intelligence Platform"
         description="A.R.I.A™ is an enterprise-grade AI platform that pairs real-time reputation monitoring with solicitor-ready legal response, protecting executives, public figures and organisations worldwide."
         path="/about"
         jsonLd={{
@@ -117,7 +117,7 @@ const AboutPage = () => {
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
                 A.R.I.A™ pairs advanced AI with strategic human expertise to monitor, protect and
-                defend reputation — and to prepare solicitor-ready legal responses when it matters
+                defend reputation: and to prepare solicitor-ready legal responses when it matters
                 most.
               </p>
               <p className="mt-6 text-base text-foreground/90 font-medium">

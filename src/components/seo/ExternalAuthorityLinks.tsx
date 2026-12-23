@@ -8,7 +8,7 @@ import React from 'react';
  * personal-brand domain and (b) give the partner domain reciprocal,
  * non-spammy anchors back to A.R.I.A (see public/external-link-spec.md).
  *
- * dofollow — these are deliberate authority links.
+ * dofollow - these are deliberate authority links.
  */
 const ANCHORS = [
   { href: 'https://simon-lindsay.com/', text: 'commercial reputation protection for athletes' },
@@ -25,7 +25,7 @@ const ExternalAuthorityLinks: React.FC = () => {
         </p>
         <p className="text-muted-foreground leading-relaxed mb-4">
           A.R.I.A’s athlete and founder engagements are frequently delivered
-          alongside Simon Lindsay’s commercial advisory practice — covering{' '}
+          alongside Simon Lindsay’s commercial advisory practice, covering{' '}
           {ANCHORS.map((a, i) => (
             <React.Fragment key={a.href}>
               <a

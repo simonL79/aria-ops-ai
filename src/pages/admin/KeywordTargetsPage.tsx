@@ -105,7 +105,7 @@ export default function KeywordTargetsPage() {
               Keyword Targets
             </h1>
             <p className="text-sm text-muted-foreground">
-              Master suppression & promotion map — every tracked keyword and the on-site page positioned to outrank it.
+              Master suppression & promotion map, every tracked keyword and the on-site page positioned to outrank it.
             </p>
           </div>
         </div>
@@ -205,7 +205,7 @@ export default function KeywordTargetsPage() {
                                 <ExternalLink className="h-3 w-3" />
                               </Link>
                             ) : (
-                              <span className="text-xs text-muted-foreground italic">— none —</span>
+                              <span className="text-xs text-muted-foreground italic">none</span>
                             )}
                           </td>
                           <td className="py-2 pr-4">

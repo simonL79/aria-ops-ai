@@ -1,4 +1,4 @@
-// Intelligence item renderer — /intelligence/:category/:slug
+// Intelligence item renderer - /intelligence/:category/:slug
 import { useEffect, useState } from "react";
 import DOMPurify from "dompurify";
 import { useParams, Link, useLocation } from "react-router-dom";
@@ -67,7 +67,7 @@ export default function IntelligenceItemPage() {
   if (!item) {
     return (
       <PublicLayout>
-        <SEO title="Not Found — A.R.I.A™" description="Intelligence brief not found." path={location.pathname} noIndex />
+        <SEO title="Not Found: A.R.I.A™" description="Intelligence brief not found." path={location.pathname} noIndex />
         <main className="container mx-auto px-4 py-16 text-center">
           <h1 className="text-2xl font-bold text-foreground mb-4">Intelligence Not Found</h1>
           <Link to="/intelligence" className="text-primary hover:underline">Return to Intelligence Centre</Link>
@@ -98,7 +98,7 @@ export default function IntelligenceItemPage() {
   return (
     <PublicLayout>
       <SEO
-        title={item.meta_title ?? `${item.title} — A.R.I.A™`}
+        title={item.meta_title ?? `${item.title}, A.R.I.A™`}
         description={item.meta_description ?? item.excerpt ?? "Intelligence from A.R.I.A"}
         path={path}
         ogType="article"

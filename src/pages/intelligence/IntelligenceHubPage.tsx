@@ -1,4 +1,4 @@
-// Intelligence Centre hub — /intelligence
+// Intelligence Centre hub - /intelligence
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import PublicLayout from "@/components/layout/PublicLayout";
@@ -54,7 +54,7 @@ export default function IntelligenceHubPage() {
   return (
     <PublicLayout>
       <SEO
-        title="Intelligence Centre — A.R.I.A™"
+        title="Intelligence Centre: A.R.I.A™"
         description="Operational intelligence on reputation threats, defence strategies and AI monitoring. Guides, reports, case files and research from the A.R.I.A analyst desk."
         path="/intelligence"
         jsonLd={[organizationSchema(), breadcrumbSchema(crumbs)]}
@@ -66,7 +66,7 @@ export default function IntelligenceHubPage() {
         <header className="mb-10 max-w-3xl">
           <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl intel-headline">Intelligence Centre</h1>
           <p className="mt-3 text-lg text-muted-foreground intel-summary">
-            Operational intelligence on reputation threats, defence strategies, and AI monitoring — curated by the A.R.I.A analyst desk.
+            Operational intelligence on reputation threats, defence strategies, and AI monitoring, curated by the A.R.I.A analyst desk.
           </p>
         </header>
 

@@ -7,7 +7,7 @@ const SimonLindsayPage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="Simon Lindsay — Founder, A.R.I.A™ Reputation Intelligence"
+        title="Simon Lindsay: Founder, A.R.I.A™ Reputation Intelligence"
         description="Simon Lindsay is the founder of A.R.I.A™. Background in reputation intelligence, commercial strategy, and crisis defence for high-profile clients."
         path="/simon-lindsay"
       />

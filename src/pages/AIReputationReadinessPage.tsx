@@ -7,9 +7,9 @@ import { Card } from '@/components/ui/card';
 import { ArrowRight, Search, Brain, Bot, CheckCircle2 } from 'lucide-react';
 
 const PATH = '/ai-reputation-readiness';
-const TITLE = 'AI Reputation Readiness — A.R.I.A™';
+const TITLE = 'AI Reputation Readiness: A.R.I.A™';
 const DESCRIPTION =
-  'AI reputation management, monitoring and repair for founders, executives, athletes and brands. A.R.I.A™ protects how Google, ChatGPT, Gemini and Perplexity understand you — across the human, LLM and agentic web.';
+  'AI reputation management, monitoring and repair for founders, executives, athletes and brands. A.R.I.A™ protects how Google, ChatGPT, Gemini and Perplexity understand you, across the human, LLM and agentic web.';
 
 const CAPABILITY_CLUSTERS: { title: string; items: string[] }[] = [
   {
@@ -229,7 +229,7 @@ const WEBS = [
     label: 'The Agentic Web',
     question: 'Would an AI choose me?',
     body:
-      'AI agents are starting to act — selecting partners, vendors and people on behalf of users. A.R.I.A prepares your digital footprint so agents recommend you, not filter you out, when the brief lands.',
+      'AI agents are starting to act, selecting partners, vendors and people on behalf of users. A.R.I.A prepares your digital footprint so agents recommend you, not filter you out, when the brief lands.',
   },
 ];
 
@@ -249,7 +249,7 @@ const FAQS = [
   },
   {
     q: 'Who is the audit for?',
-    a: 'Executives, founders, investors, athletes, public figures and brands whose reputation has commercial consequences — anyone whose name is being queried by humans and AI systems with real money or trust on the line.',
+    a: 'Executives, founders, investors, athletes, public figures and brands whose reputation has commercial consequences, anyone whose name is being queried by humans and AI systems with real money or trust on the line.',
   },
   {
     q: 'What do I receive?',
@@ -257,7 +257,7 @@ const FAQS = [
   },
   {
     q: 'Why now?',
-    a: 'The next web will not just be searched — it will be interpreted by AI. Once an LLM or agent forms a view of you, that view propagates. Getting in front of it is the work.',
+    a: 'The next web will not just be searched, it will be interpreted by AI. Once an LLM or agent forms a view of you, that view propagates. Getting in front of it is the work.',
   },
 ];
 
@@ -331,7 +331,7 @@ const AIReputationReadinessPage: React.FC = () => {
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">The three webs you now live on</h2>
             <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-              Your reputation is no longer one surface. It's three — and each one is being read by
+              Your reputation is no longer one surface. It's three: and each one is being read by
               a different kind of intelligence.
             </p>
           </div>
@@ -385,7 +385,7 @@ const AIReputationReadinessPage: React.FC = () => {
           <div className="mb-10">
             <p className="text-sm uppercase tracking-widest text-primary mb-3">What A.R.I.A covers</p>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              The full reputation surface — human, AI and agentic.
+              The full reputation surface, human, AI and agentic.
             </h2>
             <p className="text-muted-foreground text-lg max-w-3xl">
               A.R.I.A operates across every discipline modern reputation defence now touches:

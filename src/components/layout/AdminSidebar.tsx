@@ -61,7 +61,7 @@ const AdminSidebar = () => {
       isLive: true
     },
     {
-      title: 'A.R.I.A vX™ — Keyword-to-Article System',
+      title: 'A.R.I.A vX™, Keyword-to-Article System',
       href: '/admin/keyword-to-article',
       icon: Target,
       description: 'Real-time reputation reshaping engine',

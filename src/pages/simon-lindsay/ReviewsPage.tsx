@@ -7,12 +7,12 @@ import heroFallback from '@/assets/hero-simon-reviews.jpg?w=1280&quality=72';
 const SimonLindsayReviewsPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
-    heroAlt="Simon Lindsay — reviews, references and verification"
-    title="Simon Lindsay Reviews — Professional References & Client Feedback"
+    heroAlt="Simon Lindsay: reviews, references and verification"
+    title="Simon Lindsay Reviews: Professional References & Client Feedback"
     description="Professional references and client feedback for Simon Lindsay, founder of A.R.I.A™ reputation intelligence. How to verify, how to request a reference, how reviews are handled."
     path="/simon-lindsay/reviews"
     eyebrow="Simon Lindsay · Reviews"
-    h1="Simon Lindsay — reviews, references and how to verify them"
+    h1="Simon Lindsay: reviews, references and how to verify them"
     lede="Reputation work is a trust business. This page sets out how Simon Lindsay handles reviews and references for his current work at A.R.I.A™, and how prospective clients can verify him directly."
     personJobTitle="Founder, A.R.I.A™ Reputation Intelligence"
     personKnowsAbout={[
@@ -62,7 +62,7 @@ const SimonLindsayReviewsPage = () => (
             <p>
               Where third-party search results contain inaccurate, defamatory or impersonating content
               about Simon Lindsay, those items are addressed through the same legal and platform channels
-              the firm operates for its clients — UK Defamation Act 2013, UK GDPR Article 17, and
+              the firm operates for its clients, UK Defamation Act 2013, UK GDPR Article 17, and
               platform-specific reporting routes.
             </p>
           </>
@@ -84,8 +84,8 @@ const SimonLindsayReviewsPage = () => (
       },
     ]}
     related={[
-      { label: 'Simon Lindsay — KSL', href: '/simon-lindsay/ksl' },
-      { label: 'Simon Lindsay — Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
+      { label: 'Simon Lindsay: KSL', href: '/simon-lindsay/ksl' },
+      { label: 'Simon Lindsay: Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
       { label: 'Remove Google Reviews (UK)', href: '/services/remove-google-reviews' },
     ]}
   />

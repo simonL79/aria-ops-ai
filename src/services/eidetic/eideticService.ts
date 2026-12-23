@@ -107,7 +107,7 @@ export const triggerMemoryRecalibration = async (entityName?: string) => {
     }
 
     toast.success(
-      `Recalibration complete — ${data?.footprints_processed ?? 0} processed, ${data?.anomalies_detected ?? 0} anomalies`
+      `Recalibration complete: ${data?.footprints_processed ?? 0} processed, ${data?.anomalies_detected ?? 0} anomalies`
     );
     return data;
   } catch (err) {

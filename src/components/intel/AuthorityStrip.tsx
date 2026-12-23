@@ -31,7 +31,7 @@ function Cell({ icon: Icon, label, value }: CellProps) {
 }
 
 /**
- * Authority metadata strip — reinforces the "operational intelligence" framing.
+ * Authority metadata strip - reinforces the "operational intelligence" framing.
  * Threat Level · Executive Risk · Detection Confidence · Updated · Reviewed · Verified.
  */
 export function AuthorityStrip({
@@ -67,7 +67,7 @@ export function AuthorityStrip({
       <Cell
         icon={Gauge}
         label="Detection Confidence"
-        value={detectionConfidence != null ? `${detectionConfidence}%` : "—"}
+        value={detectionConfidence != null ? `${detectionConfidence}%` : "-"}
       />
       <Cell icon={CalendarClock} label="Updated" value={formatDate(updatedAt)} />
       <Cell icon={BadgeCheck} label="Reviewed" value={reviewed ? "Yes" : "Pending"} />

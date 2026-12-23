@@ -18,11 +18,11 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'How is brand protection different from PR or reputation management?',
-    a: 'PR builds reputation, reputation management responds to incidents, brand protection prevents them. The difference is monitoring depth, response speed, and whether the operator can actually take harmful content down — not just write a press release about it.',
+    a: 'PR builds reputation, reputation management responds to incidents, brand protection prevents them. The difference is monitoring depth, response speed, and whether the operator can actually take harmful content down, not just write a press release about it.',
   },
   {
     q: 'Do I need brand protection if I\'m not a public figure?',
-    a: 'Yes if your brand is the target of impersonation, fake reviews, deepfakes, or coordinated negative SEO — none of which require fame. Companies under £10M revenue are now the most common targets because their defence budgets are smaller and the attack tooling is cheap.',
+    a: 'Yes if your brand is the target of impersonation, fake reviews, deepfakes, or coordinated negative SEO, none of which require fame. Companies under £10M revenue are now the most common targets because their defence budgets are smaller and the attack tooling is cheap.',
   },
   {
     q: 'What\'s the cost of brand protection in the UK?',
@@ -49,7 +49,7 @@ const BrandProtectionPage = () => {
     provider: { '@type': 'Organization', name: 'A.R.I.A™', url: 'https://www.ariaops.co.uk/' },
     areaServed: { '@type': 'Country', name: 'United Kingdom' },
     description:
-      'AI-driven brand protection across six disciplines: threat detection, narrative defence, identity protection, search positioning, AI reputation readiness, and legal removal & compliance — for UK businesses, executives, and public figures.',
+      'AI-driven brand protection across six disciplines: threat detection, narrative defence, identity protection, search positioning, AI reputation readiness, and legal removal & compliance, for UK businesses, executives, and public figures.',
   };
 
   const breadcrumbJsonLd = {
@@ -76,12 +76,12 @@ const BrandProtectionPage = () => {
     {
       icon: ShieldCheck,
       title: 'Identity Protection',
-      body: 'Executive impersonation, deepfake voice/video monitoring, fake-account discovery across Meta, X, LinkedIn, TikTok, and Telegram. Takedown lifecycle handled end-to-end.',
+      body: 'Executive impersonation, deepfake voice/video monitoring, fake-account discovery across Meta, X, LinkedIn, TikTok, and Telegram. Removal requests are made through the reporting process of each platform. Removal is not guaranteed.',
     },
     {
       icon: Search,
       title: 'Search Positioning',
-      body: 'Defensive ranking strategy and authority content layering that keeps page one yours — the only durable way to suppress hostile search results long-term.',
+      body: 'Defensive ranking strategy and authority content layering that keeps page one yours, the only durable way to suppress hostile search results long-term.',
     },
     {
       icon: Sparkles,
@@ -91,14 +91,14 @@ const BrandProtectionPage = () => {
     {
       icon: Scale,
       title: 'Legal Removal & Compliance',
-      body: 'Defamation Act notices, DMCA takedowns, GDPR right-to-erasure, trademark enforcement, and Norwich Pharmacal Orders — backed by SOC II / ISO 27001-aligned audit trails.',
+      body: 'Evidence packs and draft requests for defamation, copyright, data erasure and trade mark matters, prepared for review by a qualified solicitor. General information only, not legal advice.',
     },
   ];
 
   return (
     <PublicLayout>
       <SEO
-        title="Brand Protection UK — AI Threat Detection & Reputation Defence"
+        title="Brand Protection UK: AI Threat Detection & Reputation Defence"
         description="UK brand protection across six disciplines: AI threat detection, narrative defence, identity protection, search positioning, AI reputation readiness, and legal removal & compliance."
         path="/services/brand-protection"
         jsonLd={[faqJsonLd, serviceJsonLd, breadcrumbJsonLd]}
@@ -109,13 +109,10 @@ const BrandProtectionPage = () => {
         <section className="container mx-auto px-6 pt-20 pb-12 max-w-4xl">
           <p className="text-sm uppercase tracking-widest text-primary mb-4">UK Brand Protection</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-            Brand protection — built for an AI-driven attack surface
+            Brand protection: built for an AI-driven attack surface
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            Most UK brand-protection services are dressed-up press monitoring with a takedown
-            form attached. A.R.I.A™ is different: autonomous AI threat detection, real-time
-            narrative defence, and a Legal Ops desk that actually files notices — all under one
-            operator-led roof.
+            A.R.I.A™ brings AI-assisted threat detection, narrative defence and evidence preparation for solicitor review together under one operator-led roof.
           </p>
         </section>
 
@@ -138,10 +135,7 @@ const BrandProtectionPage = () => {
           <h2 className="text-3xl font-bold mb-6">Why A.R.I.A™ vs the incumbents</h2>
           <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
             <p>
-              <strong className="text-foreground">Detection in hours, not weeks.</strong> The
-              average UK reputation-management firm reacts to incidents 9–14 days after they
-              surface. A.R.I.A™ alerts inside 6 hours — usually before the story leaves its
-              originating platform.
+              <strong className="text-foreground">Early detection.</strong> A.R.I.A™ aims to alert early, ideally before a story leaves its originating platform. Timing depends on the source and the monitoring plan agreed with you.
             </p>
             <p>
               <strong className="text-foreground">Operator-led, not template-led.</strong> Every
@@ -157,7 +151,7 @@ const BrandProtectionPage = () => {
             <p>
               <strong className="text-foreground">Legally grounded.</strong> Our removal pipeline
               is built around UK statute (Defamation Act 2013, Malicious Communications Act 1988,
-              Communications Act 2003 s.127, UK GDPR) — not "best practice" PR theatre.
+              Communications Act 2003 s.127, UK GDPR), not "best practice" PR theatre.
             </p>
           </div>
         </section>
@@ -192,7 +186,7 @@ const BrandProtectionPage = () => {
           <div className="bg-card border border-primary/40 rounded-lg p-10 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4">See your live threat surface in 2 minutes.</h2>
             <p className="text-muted-foreground text-lg mb-8 max-w-2xl mx-auto">
-              Free reputation scan — no credit card, no sales call. Get a graded view of the
+              Free reputation scan: no credit card, no sales call. Get a graded view of the
               public-facing threats targeting you or your brand right now.
             </p>
             <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
@@ -222,7 +216,7 @@ const BrandProtectionPage = () => {
         <section className="container mx-auto px-6 pb-20 max-w-4xl">
           <h2 className="text-xl font-bold mb-4">Related services</h2>
           <ul className="space-y-2 text-primary">
-            <li><Link to="/services/online-impersonation-uk" className="hover:underline">→ Online impersonation — UK legal guide</Link></li>
+            <li><Link to="/services/online-impersonation-uk" className="hover:underline">→ Online impersonation: UK legal guide</Link></li>
             <li><Link to="/services/remove-google-reviews" className="hover:underline">→ How to remove fake Google reviews</Link></li>
           </ul>
         </section>

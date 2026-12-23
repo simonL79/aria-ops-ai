@@ -243,7 +243,7 @@ const PortalThreats = () => {
                       <p className="text-white/60">No resurfacing events detected on your monitored footprints.</p>
                       <p className="text-xs text-white/40 max-w-md mx-auto">
                         Alerts are linked to your account via a client identifier. Events generated
-                        without this identifier — for example, legacy or test data — will not appear
+                        without this identifier, for example, legacy or test data, will not appear
                         here. New alerts from your monitored footprints will show up automatically once
                         they are attributed to your account.
                       </p>
@@ -348,7 +348,7 @@ const PortalThreats = () => {
                           {new Date(t.created_at).toLocaleDateString()}
                         </span>
                       </div>
-                      <div className="text-sm text-white/80 mb-2 line-clamp-3">{t.content || '—'}</div>
+                      <div className="text-sm text-white/80 mb-2 line-clamp-3">{t.content || '-'}</div>
                       {t.url && (
                         <a href={t.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-orange-400 hover:underline">
                           View source <ExternalLink className="h-3 w-3" />

@@ -26,14 +26,14 @@ const PrivacyPolicyPage = () => {
   return (
     <LegalDocument
       title="Privacy Policy"
-      seoTitle="Privacy Policy — A.R.I.A™"
+      seoTitle="Privacy Policy: A.R.I.A™"
       seoDescription="How A.R.I.A™ collects, processes and protects personal data in line with UK GDPR and ICO guidance."
       path="/privacy-policy"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Privacy Policy — A.R.I.A™",
+        "name": "Privacy Policy: A.R.I.A™",
         "description": "How A.R.I.A™ collects, processes and protects personal data in line with UK GDPR and ICO guidance.",
         "url": "https://www.ariaops.co.uk/privacy-policy",
         "publisher": {
@@ -72,10 +72,10 @@ const PrivacyPolicyPage = () => {
       <LegalSectionBlock id="lawful-basis" index={3} title="Lawful Basis for Processing">
         <p>We process personal data under the following bases:</p>
         <Bullet>
-          <li><strong>Contract</strong> — to deliver services you have engaged us for.</li>
-          <li><strong>Legitimate interests</strong> — to monitor publicly available information for reputation risk.</li>
-          <li><strong>Consent</strong> — where you opt in to communications or specific processing.</li>
-          <li><strong>Legal obligation</strong> — to meet tax, accounting and regulatory duties.</li>
+          <li><strong>Contract</strong>: to deliver services you have engaged us for.</li>
+          <li><strong>Legitimate interests</strong>: to monitor publicly available information for reputation risk.</li>
+          <li><strong>Consent</strong>: where you opt in to communications or specific processing.</li>
+          <li><strong>Legal obligation</strong>: to meet tax, accounting and regulatory duties.</li>
         </Bullet>
       </LegalSectionBlock>
 

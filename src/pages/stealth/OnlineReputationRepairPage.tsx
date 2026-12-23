@@ -4,7 +4,7 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/online-reputation-repair',
-  title: 'Online Reputation Repair — A.R.I.A™',
+  title: 'Online Reputation Repair: A.R.I.A™',
   metaDescription:
     'Online reputation repair for people and brands hit by negative search results, hostile articles and AI misinformation. Operator-delivered suppression, removal and rebuild under NDA.',
   breadcrumbName: 'Online Reputation Repair',
@@ -12,7 +12,7 @@ const cfg: StealthPageConfig = {
   heroEyebrow: 'Online Reputation Repair',
   h1: (
     <>
-      <span className="text-primary">Online reputation repair</span> — when the damage is already on page one.
+      <span className="text-primary">Online reputation repair</span>: when the damage is already on page one.
     </>
   ),
   heroSubhead:
@@ -20,21 +20,21 @@ const cfg: StealthPageConfig = {
   problem: {
     heading: 'A damaged first page costs you before you ever speak.',
     body: [
-      'A negative article, a review pile-on, an old court record or a viral post can dominate your search results for years — and every deal, application and introduction now starts with that page.',
+      'A negative article, a review pile-on, an old court record or a viral post can dominate your search results for years, and every deal, application and introduction now starts with that page.',
       'Most "repair" offers stop at posting a few profiles and hoping. That rarely moves a determined negative result, and it does nothing about what AI assistants now repeat about you.',
-      'A.R.I.A treats reputation repair as a measured recovery operation: audit the damage, remove what is removable, suppress the rest with authority content, and lock in the result with monitoring — all NDA-bound and operator-delivered.',
+      'A.R.I.A treats reputation repair as a measured recovery operation: audit the damage, remove what is removable, suppress the rest with authority content, and lock in the result with monitoring, all NDA-bound and operator-delivered.',
     ],
   },
   capabilities: [
     {
       icon: Search,
       title: 'Diagnose the damage',
-      body: 'A full map of every negative surface — search results, news, reviews, social and AI answers — scored by how much each one is actually hurting you.',
+      body: 'A full map of every negative surface, search results, news, reviews, social and AI answers, scored by how much each one is actually hurting you.',
     },
     {
       icon: Wrench,
       title: 'Remove & suppress',
-      body: 'Takedown requests, data-broker delisting and outdated-content removal where possible; ranking suppression where removal is not.',
+      body: 'Removal requests, data-broker delisting and outdated-content removal where possible; ranking suppression where removal is not.',
     },
     {
       icon: TrendingUp,
@@ -81,7 +81,7 @@ const cfg: StealthPageConfig = {
   methodology: [
     { step: '01', title: 'Damage audit', body: 'Every negative surface catalogued across Google, news, reviews, social and AI assistants.' },
     { step: '02', title: 'Impact scoring', body: 'Each item scored 0–10 so removal and suppression effort targets what is causing real harm.' },
-    { step: '03', title: 'Removal push', body: 'Takedowns, data-broker delisting and outdated-content requests pursued wherever content is removable.' },
+    { step: '03', title: 'Removal push', body: 'Removal requests, data-broker delisting and outdated-content requests pursued wherever content is removable.' },
     { step: '04', title: 'Suppress & rebuild', body: 'Authority content engineered to outrank the remaining negatives and re-frame the narrative.' },
     { step: '05', title: 'Hold the line', body: 'Continuous monitoring with operator escalation on resurfacing or new attacks scored ≥7.' },
   ],
@@ -89,7 +89,7 @@ const cfg: StealthPageConfig = {
     competitorLabel: 'Typical reputation repair package',
     rows: [
       { feature: 'Search-result audit', competitor: true, aria: true },
-      { feature: 'Content removal & takedown requests', competitor: 'Partial', aria: true },
+      { feature: 'Content removal requests', competitor: 'Partial', aria: true },
       { feature: 'Suppression via ranked authority content', competitor: 'Partial', aria: true },
       { feature: 'AI misinformation correction', competitor: false, aria: true },
       { feature: 'Threat scoring 0–10', competitor: false, aria: true },
@@ -100,7 +100,7 @@ const cfg: StealthPageConfig = {
   faqs: [
     {
       q: 'What does online reputation repair involve?',
-      a: 'It combines removing or suppressing harmful content with building accurate, authoritative material that ranks above it — so the first page of results, and what AI assistants say, reflects a fair picture.',
+      a: 'It combines removing or suppressing harmful content with building accurate, authoritative material that ranks above it, so the first page of results, and what AI assistants say, reflects a fair picture.',
     },
     {
       q: 'Can you actually remove negative content?',

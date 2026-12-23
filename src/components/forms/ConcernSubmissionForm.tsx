@@ -84,9 +84,9 @@ const contentTypes = [
 ];
 
 const reachLevels = [
-  'Isolated — only a few views',
-  'Spreading — gaining traction',
-  'Viral — widely seen',
+  'Isolated: only a few views',
+  'Spreading: gaining traction',
+  'Viral: widely seen',
   'Unknown'
 ];
 
@@ -102,20 +102,20 @@ const legalCategories = [
 ];
 
 const urgencyLevels = [
-  'Immediate — within 24 hours',
-  'Urgent — within a week',
-  'Standard — no immediate deadline',
+  'Immediate: within 24 hours',
+  'Urgent: within a week',
+  'Standard: no immediate deadline',
   'Unknown'
 ];
 
 const solicitorStatuses = [
   'Yes',
   'No',
-  'Not yet — exploring options'
+  'Not yet: exploring options'
 ];
 
 const desiredOutcomes = [
-  'Content removal / takedown',
+  'Content removal request',
   'Cease & desist letter',
   'Correction / retraction',
   'Compensation / damages',

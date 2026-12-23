@@ -64,10 +64,10 @@ Threat Summary:
 This situation requires immediate intervention to prevent further damage.
 
 We can provide:
-✓ Complete threat assessment within 2 hours
+✓ An initial threat assessment
 ✓ Emergency response strategy
 ✓ Content removal/suppression services
-✓ 24/7 monitoring and alerting
+✓ Continuous monitoring and alerting
 
 Please contact me immediately at [PHONE] or reply to this email.
 

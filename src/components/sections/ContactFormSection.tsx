@@ -174,7 +174,7 @@ const ContactFormSection = () => {
           </div>
 
           <div className="text-center mt-8">
-            <p className="text-muted-foreground text-sm">© {new Date().getFullYear()} A.R.I.A — All Reputation Rights Reserved</p>
+            <p className="text-muted-foreground text-sm">© {new Date().getFullYear()} A.R.I.A, All Reputation Rights Reserved</p>
           </div>
         </div>
       </div>

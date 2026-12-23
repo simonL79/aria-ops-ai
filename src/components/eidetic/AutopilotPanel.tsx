@@ -92,7 +92,7 @@ const AutopilotPanel = () => {
         last_seen: new Date().toISOString(),
       });
       if (error) throw error;
-      toast.success('Seeded test footprint — click "Run Autopilot Now" to process it');
+      toast.success('Seeded test footprint: click "Run Autopilot Now" to process it');
     } catch (e) {
       console.error(e);
       toast.error('Failed to seed test footprint');
@@ -112,7 +112,7 @@ const AutopilotPanel = () => {
         .limit(1);
       const target = fps?.[0];
       if (!target) {
-        toast.error('No active footprints — click "Seed Test Footprint" first');
+        toast.error('No active footprints: click "Seed Test Footprint" first');
         return;
       }
       await (supabase.from('memory_footprints') as any)
@@ -121,7 +121,7 @@ const AutopilotPanel = () => {
 
       const { data, error } = await supabase.functions.invoke('eidetic-autopilot', { body: {} });
       if (error) throw error;
-      toast.success(`Test resurfacing triggered — ${data?.eventsEmitted ?? 0} events emitted`);
+      toast.success(`Test resurfacing triggered: ${data?.eventsEmitted ?? 0} events emitted`);
       load();
     } catch (e) {
       console.error(e);
@@ -141,17 +141,17 @@ const AutopilotPanel = () => {
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
           <Bot className="h-5 w-5 text-orange-500" />
-          Autopilot — Self-Recalibrating Memory
+          Autopilot: Self-Recalibrating Memory
         </CardTitle>
       </CardHeader>
       <CardContent className="space-y-4">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-          <Stat label="Last Run" value={last ? formatDistanceToNow(new Date(last.started_at), { addSuffix: true }) : '—'} />
+          <Stat label="Last Run" value={last ? formatDistanceToNow(new Date(last.started_at), { addSuffix: true }) : '-'} />
           <Stat label="Next Run" value={next ? formatDistanceToNow(next, { addSuffix: true }) : 'pending'} />
-          <Stat label="Last Processed" value={last?.footprints_processed?.toString() ?? '—'} />
+          <Stat label="Last Processed" value={last?.footprints_processed?.toString() ?? '-'} />
           <Stat
             label="Anomalies"
-            value={last?.anomalies_detected?.toString() ?? '—'}
+            value={last?.anomalies_detected?.toString() ?? '-'}
             highlight={(last?.anomalies_detected ?? 0) > 0}
           />
         </div>

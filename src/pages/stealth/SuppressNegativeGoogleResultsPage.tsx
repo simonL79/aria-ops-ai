@@ -4,7 +4,7 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/suppress-negative-google-results',
-  title: 'Suppress Negative Google Results — A.R.I.A™',
+  title: 'Suppress Negative Google Results: A.R.I.A™',
   metaDescription:
     'Suppress, remove and bury negative Google search results. UK right-to-be-forgotten, outdated content removal, defamation pathways and authority suppression. Operator-delivered.',
   breadcrumbName: 'Suppress Negative Google Results',
@@ -12,16 +12,16 @@ const cfg: StealthPageConfig = {
   heroEyebrow: 'Search Suppression & Removal',
   h1: (
     <>
-      <span className="text-primary">Suppress negative Google results</span> — and remove them where the law allows.
+      <span className="text-primary">Suppress negative Google results</span>: and remove them where the law allows.
     </>
   ),
   heroSubhead:
-    'Negative search result suppression, harmful content removal, right-to-be-forgotten UK and outdated-content delisting. Two parallel pathways — legal and SEO — pursued together.',
+    'Negative search result suppression, harmful content removal, right-to-be-forgotten UK and outdated-content delisting. Two parallel pathways, legal and SEO, pursued together.',
   problem: {
     heading: 'A single negative result on page one can cost more than every marketing pound you spend.',
     body: [
       'When someone searches your name and a hostile article, fake review or stale controversy lands in the top three results, the deal is dead before the call. The harm is measurable, immediate and ongoing.',
-      'Most ORM agencies pick one lane — SEO suppression OR legal removal — and quietly hope the other doesn\'t become necessary. That\'s how cases drag for 18 months.',
+      'Most ORM agencies pick one lane, SEO suppression OR legal removal, and quietly hope the other doesn\'t become necessary. That\'s how cases drag for 18 months.',
       'A.R.I.A runs both pathways in parallel from day one: every viable removal route (GDPR, RTBF UK, ICO, defamation, outdated content, platform policy) plus active suppression through authority assets engineered to outrank the hostile page.',
     ],
   },
@@ -29,12 +29,12 @@ const cfg: StealthPageConfig = {
     {
       icon: Trash2,
       title: 'Remove where possible',
-      body: 'Right-to-be-forgotten UK, GDPR Article 17, outdated-content delisting, defamation removal, platform-policy takedowns. Documented, evidence-based, lawful routes only.',
+      body: 'Right-to-be-forgotten UK, GDPR Article 17, outdated-content delisting, defamation removal, platform-policy removal requests. Documented, evidence-based, lawful routes only.',
     },
     {
       icon: Search,
       title: 'Suppress where not',
-      body: 'When removal isn\'t viable, we deploy authority assets engineered for page-one displacement — owned domains, structured content, citation networks.',
+      body: 'When removal isn\'t viable, we deploy authority assets engineered for page-one displacement, owned domains, structured content, citation networks.',
     },
     {
       icon: ShieldAlert,
@@ -89,7 +89,7 @@ const cfg: StealthPageConfig = {
   ],
   methodology: [
     { step: '01', title: 'Triage', body: 'Every hostile result classified: removable, suppressible, monitor-only. Severity scored 0–10.' },
-    { step: '02', title: 'Legal track', body: 'Removal requests filed under every applicable pathway — GDPR, ICO, platform policy, defamation.' },
+    { step: '02', title: 'Legal track', body: 'Removal requests filed under every applicable pathway, GDPR, ICO, platform policy, defamation.' },
     { step: '03', title: 'SEO track', body: 'In parallel, authority assets and citation networks deployed to displace the hostile page from page one.' },
     { step: '04', title: 'Reinforce', body: 'Structured data and entity signals locked in so the suppression holds against re-emergence.' },
     { step: '05', title: 'Monitor', body: 'Weekly SERP re-checks. Any climb-back triggers immediate counter-action.' },
@@ -110,7 +110,7 @@ const cfg: StealthPageConfig = {
   faqs: [
     {
       q: 'Can you actually remove a negative Google result?',
-      a: 'Sometimes, yes — via GDPR right-to-be-forgotten, outdated-content delisting, defamation, ICO complaints or platform takedown. Where removal is not viable, we suppress the result off page one with authority content.',
+      a: 'Sometimes, yes, via GDPR right-to-be-forgotten, outdated-content delisting, defamation, ICO complaints or platform removal request. Where removal is not viable, we suppress the result off page one with authority content.',
     },
     {
       q: 'How long does suppression take?',
@@ -122,11 +122,11 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'Can I remove a Facebook page about me that\'s no longer active?',
-      a: 'Yes — stale Facebook pages are strong candidates for Google\'s outdated-content removal tool, especially when the underlying activity stopped years ago. We handle the submission and follow-up.',
+      a: 'Yes, stale Facebook pages are strong candidates for Google\'s outdated-content removal tool, especially when the underlying activity stopped years ago. We handle the submission and follow-up.',
     },
     {
       q: 'Do you suppress fake or malicious reviews?',
-      a: 'Yes — through platform-policy reporting where the review breaches terms, defamation routes where actionable, and SEO suppression where neither applies.',
+      a: 'Yes, through platform-policy reporting where the review breaches terms, defamation routes where actionable, and SEO suppression where neither applies.',
     },
     {
       q: 'Is the work guaranteed?',

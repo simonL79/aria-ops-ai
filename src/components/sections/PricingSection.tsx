@@ -92,12 +92,12 @@ const PricingSection = () => {
       name: "Creator Shield",
       price: "£97",
       period: "/month",
-      description: "For creators & public figures — reputation + defamation prep",
+      description: "For creators & public figures, reputation + defamation prep",
       features: [
         "Advanced reputation & social media monitoring",
         "Search engine tracking",
         "Legal Shield: defamation & harassment evidence prep",
-        "Takedown request preparation",
+        "Removal request preparation",
         "Unlimited solicitor-ready case packs",
         "OCR evidence extraction & malware scanning",
         "Priority email support",
@@ -114,7 +114,7 @@ const PricingSection = () => {
       features: [
         "Executive protection suite",
         "Advanced threat intelligence & real-time alerts",
-        "Dark web monitoring",
+        "Public data-leak monitoring",
         "Legal Shield: contracts, invoices & supplier disputes",
         "Crisis evidence packs & solicitor handover files",
         "Partner solicitor network access",
@@ -139,7 +139,7 @@ const PricingSection = () => {
       "Bespoke solicitor network arrangements",
       "API access & advanced analytics dashboard",
       "Daily reports",
-      "24/7 support",
+      "Priority support",
     ],
     buttonText: "Contact Sales"
   };

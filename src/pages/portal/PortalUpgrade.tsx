@@ -207,7 +207,7 @@ const PortalUpgrade = () => {
 
         <p className="text-xs text-white/40 max-w-2xl">
           Payments are processed securely via Stripe. Your portal access updates after our team confirms
-          the new subscription — usually within minutes. Need a custom Enterprise arrangement? Contact your
+          the new subscription: usually within minutes. Need a custom Enterprise arrangement? Contact your
           account manager.
         </p>
       </div>

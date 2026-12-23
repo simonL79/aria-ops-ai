@@ -11,7 +11,7 @@ const STEPS = [
   {
     n: '02',
     title: 'Analyse & Score',
-    body: 'Mentions and disputes are AI-scored for severity, category and urgency — instantly, with evidence-grade documentation behind every signal.',
+    body: 'Mentions and disputes are AI-scored for severity, category and urgency, instantly, with evidence-grade documentation behind every signal.',
   },
   {
     n: '03',

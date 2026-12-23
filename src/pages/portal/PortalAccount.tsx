@@ -64,8 +64,8 @@ const PortalAccount = () => {
         <Card className="bg-white/5 border-white/10">
           <CardContent className="p-6 space-y-3">
             <h2 className="text-sm uppercase tracking-widest text-white/50">Profile</h2>
-            <Row label="Email" value={user?.email ?? '—'} />
-            <Row label="User ID" value={user?.id ?? '—'} mono />
+            <Row label="Email" value={user?.email ?? '-'} />
+            <Row label="User ID" value={user?.id ?? '-'} mono />
           </CardContent>
         </Card>
 

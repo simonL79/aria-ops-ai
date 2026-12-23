@@ -34,7 +34,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-// reCAPTCHA v3 loader — used to obtain a token for the secure evidence upload gateway.
+// reCAPTCHA v3 loader - used to obtain a token for the secure evidence upload gateway.
 declare global {
   interface Window {
     grecaptcha?: {
@@ -116,10 +116,10 @@ const issueTypes = [
 ];
 
 const urgencyLevels = [
-  { value: 'low', label: 'Low — just gathering information' },
-  { value: 'normal', label: 'Normal — within the next few weeks' },
-  { value: 'high', label: 'High — within days' },
-  { value: 'urgent', label: 'Urgent — active deadline or escalation' },
+  { value: 'low', label: 'Low: just gathering information' },
+  { value: 'normal', label: 'Normal: within the next few weeks' },
+  { value: 'high', label: 'High: within days' },
+  { value: 'urgent', label: 'Urgent: active deadline or escalation' },
 ];
 
 type CourseOfAction = {
@@ -129,7 +129,7 @@ type CourseOfAction = {
 
 // Always-required acknowledgements, regardless of issue type.
 const BASE_DISCLAIMERS: string[] = [
-  'I understand the suggested course of action below is AI-generated legal information based only on what I have provided — not advice tailored to my full circumstances.',
+  'I understand the suggested course of action below is AI-generated legal information based only on what I have provided, not advice tailored to my full circumstances.',
   'I understand ARIA Legal Shield™ is not a law firm, does not provide regulated legal services, and is not a substitute for advice from a qualified solicitor.',
   'I understand the strength of any course of action depends on the accuracy and completeness of the evidence I have supplied.',
 ];
@@ -150,7 +150,7 @@ const courseOfActionByIssue: Record<string, CourseOfAction> = {
     steps: [
       'Collect your contract, payslips, written warnings, policies and any relevant messages.',
       'Raise the matter through your employer’s internal grievance procedure in writing first.',
-      'Be aware many employment claims have a short limitation period — early Acas Early Conciliation may be required.',
+      'Be aware many employment claims have a short limitation period, early Acas Early Conciliation may be required.',
     ],
     disclaimers: [
       'I understand employment claim deadlines can be as short as three months and that I am responsible for confirming my own time limits.',
@@ -178,9 +178,9 @@ const courseOfActionByIssue: Record<string, CourseOfAction> = {
   },
   'Online harassment': {
     steps: [
-      'Preserve evidence: dated screenshots, URLs, usernames and any threats — do not delete anything.',
+      'Preserve evidence: dated screenshots, URLs, usernames and any threats, do not delete anything.',
       'Report the content to the relevant platform and, where there is a risk to safety, to the police.',
-      'Keep a log of incidents to support any complaint, takedown or legal action.',
+      'Keep a log of incidents to support any complaint, removal request or legal action.',
     ],
     disclaimers: [
       'I understand that if I feel unsafe or threatened I should contact the police, and ARIA cannot provide emergency assistance.',
@@ -190,7 +190,7 @@ const courseOfActionByIssue: Record<string, CourseOfAction> = {
     steps: [
       'Capture the defamatory material with dated screenshots and full URLs before it is changed or removed.',
       'Record the impact (financial, professional, personal) the statements have caused.',
-      'Consider takedown requests and a formal complaint; defamation claims are time-sensitive and complex.',
+      'Consider removal requests and a formal complaint; defamation claims are time-sensitive and complex.',
     ],
     disclaimers: [
       'I understand defamation claims carry a short limitation period (generally one year) and high legal thresholds, and require specialist legal advice.',
@@ -419,7 +419,7 @@ const LegalShieldIntakePage = () => {
 
   const downloadCasePack = async () => {
     try {
-      // jsPDF is heavy — load it only when a user actually generates a pack.
+      // jsPDF is heavy - load it only when a user actually generates a pack.
       const { generateCasePack } = await import('@/lib/legalShieldCasePack');
       const { reference } = generateCasePack({
         issue_type: form.issue_type,
@@ -481,7 +481,7 @@ const LegalShieldIntakePage = () => {
             continue;
           }
           if (!scan?.safe) {
-            rejected.push(`${file.name}${scan?.reason ? ` — ${scan.reason}` : ''}`);
+            rejected.push(`${file.name}${scan?.reason ? `${scan.reason}` : ''}`);
           }
         }
 
@@ -542,7 +542,7 @@ const LegalShieldIntakePage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="Start Your Guided Intake — ARIA Legal Shield™"
+        title="Start Your Guided Intake: ARIA Legal Shield™"
         description="Begin your ARIA Legal Shield™ guided intake. Tell us about your legal issue and we will help you understand your options, organise evidence and prepare a solicitor-ready case pack."
         path="/services/legal-shield/intake"
       />
@@ -551,20 +551,20 @@ const LegalShieldIntakePage = () => {
         <section className="container mx-auto px-6 pt-16 pb-12 max-w-3xl">
           <div className="flex items-center gap-2 text-primary mb-4">
             <Shield className="h-5 w-5" />
-            <span className="text-sm uppercase tracking-widest">ARIA Legal Shield™ — Guided Intake</span>
+            <span className="text-sm uppercase tracking-widest">ARIA Legal Shield™: Guided Intake</span>
           </div>
 
           {submitted ? (
             <div className="bg-card border border-primary/40 rounded-lg p-10 text-center">
               <CheckCircle2 className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h1 className="text-3xl font-bold mb-4">Thank you — your intake is in.</h1>
+              <h1 className="text-3xl font-bold mb-4">Thank you: your intake is in.</h1>
               <p className="text-muted-foreground text-lg mb-6 max-w-xl mx-auto">
                 We have received your guided intake. Our team will review your situation and respond
                 with your next steps, an evidence checklist and how ARIA Legal Shield can help you
                 prepare. Remember: this is not legal advice and does not replace a solicitor.
               </p>
               <p className="text-sm text-muted-foreground mb-8 max-w-xl mx-auto">
-                Download your solicitor-ready case pack below — a structured PDF of your account and
+                Download your solicitor-ready case pack below, a structured PDF of your account and
                 evidence timeline you can take to any qualified legal professional.
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
@@ -584,7 +584,7 @@ const LegalShieldIntakePage = () => {
               <h1 className="text-3xl md:text-4xl font-bold mb-3">Let's understand your situation</h1>
               <p className="text-muted-foreground mb-8">
                 A few quick questions so we can point you to the right next step. Takes about two
-                minutes — no payment required to start.
+                minutes: no payment required to start.
               </p>
 
               {/* Progress */}
@@ -611,7 +611,7 @@ const LegalShieldIntakePage = () => {
               </div>
 
               <div className="bg-card border border-border rounded-lg p-6 md:p-8 space-y-6">
-                {/* Step 0 — issue type */}
+                {/* Step 0 - issue type */}
                 {step === 0 && (
                   <div className="space-y-4">
                     <div>
@@ -652,7 +652,7 @@ const LegalShieldIntakePage = () => {
                   </div>
                 )}
 
-                {/* Step 1 — details */}
+                {/* Step 1 - details */}
                 {step === 1 && (
                   <div className="space-y-4">
                     <div>
@@ -666,7 +666,7 @@ const LegalShieldIntakePage = () => {
                         maxLength={4000}
                       />
                       <p className="text-xs text-muted-foreground mt-1">
-                        {form.issue_description.trim().length}/4000 — at least 20 characters.
+                        {form.issue_description.trim().length}/4000, at least 20 characters.
                       </p>
                     </div>
                     <div>
@@ -748,7 +748,7 @@ const LegalShieldIntakePage = () => {
                             </Button>
                           </div>
                           <p className="text-xs text-muted-foreground mb-3">
-                            Read from your uploaded files. Review each one — add the accurate
+                            Read from your uploaded files. Review each one, add the accurate
                             ones to your timeline.
                           </p>
                           <ul className="space-y-2">
@@ -853,7 +853,7 @@ const LegalShieldIntakePage = () => {
                   </div>
                 )}
 
-                {/* Step 2 — contact */}
+                {/* Step 2 - contact */}
                 {step === 2 && (
                   <div className="space-y-4">
                     <div>
@@ -890,7 +890,7 @@ const LegalShieldIntakePage = () => {
                   </div>
                 )}
 
-                {/* Step 3 — review */}
+                {/* Step 3 - review */}
                 {step === 3 && (
                   <div className="space-y-5">
                     <h2 className="text-xl font-bold">Review your details</h2>
@@ -944,7 +944,7 @@ const LegalShieldIntakePage = () => {
                     {/* Required acknowledgements */}
                     <div className="space-y-3">
                       <h3 className="text-sm font-semibold text-foreground">
-                        Disclaimers — please confirm you agree to each
+                        Disclaimers: please confirm you agree to each
                       </h3>
                       {courseOfAction.disclaimers.map((text, i) => (
                         <label key={i} className="flex items-start gap-3 cursor-pointer">

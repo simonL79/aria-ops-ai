@@ -13,7 +13,7 @@ import SEO from '@/components/seo/SEO';
 import { homeFaqSchema } from '@/components/sections/FAQSection';
 import { FOUNDER_PERSON_SCHEMA } from '@/lib/brand';
 
-// Below-the-fold sections — lazy-loaded so they don't block FCP / LCP
+// Below-the-fold sections - lazy-loaded so they don't block FCP / LCP
 const HowItWorksSection = lazy(() => import('@/components/sections/HowItWorksSection'));
 const TrustSection = lazy(() => import('@/components/sections/TrustSection'));
 const PricingSection = lazy(() => import('@/components/sections/PricingSection'));
@@ -73,7 +73,7 @@ const HomePage = () => {
           <ChatWidget />
           <StickyPricingBar
             targetId="pricing"
-            label="Protect your reputation — plans from £29/mo"
+            label="Protect your reputation: plans from £29/mo"
             ctaText="View plans"
           />
         </Suspense>

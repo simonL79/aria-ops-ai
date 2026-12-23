@@ -48,7 +48,7 @@ const PortalFindings = () => {
                     {new Date(f.created_at).toLocaleString()}
                   </span>
                 </div>
-                <div className="text-sm text-white/80 mb-2 line-clamp-3">{f.content || '—'}</div>
+                <div className="text-sm text-white/80 mb-2 line-clamp-3">{f.content || '-'}</div>
                 {f.url && (
                   <a href={f.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs text-orange-400 hover:underline">
                     Source <ExternalLink className="h-3 w-3" />

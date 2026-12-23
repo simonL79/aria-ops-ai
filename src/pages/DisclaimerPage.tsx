@@ -22,14 +22,14 @@ const DisclaimerPage = () => {
   return (
     <LegalDocument
       title="Acceptable Use & Service Disclaimer"
-      seoTitle="Acceptable Use & Disclaimer — A.R.I.A™"
+      seoTitle="Acceptable Use & Disclaimer: A.R.I.A™"
       seoDescription="Acceptable use rules and service disclaimer for the A.R.I.A™ reputation intelligence platform."
       path="/disclaimer"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Acceptable Use & Disclaimer — A.R.I.A™",
+        "name": "Acceptable Use & Disclaimer: A.R.I.A™",
         "description": "Acceptable use rules and service disclaimer for the A.R.I.A™ reputation intelligence platform.",
         "url": "https://www.ariaops.co.uk/disclaimer",
         "publisher": {
@@ -116,9 +116,9 @@ const DisclaimerPage = () => {
 
       <LegalSectionBlock id="third-parties" index={7} title="Third-Party Platforms & Links">
         <p>
-          A.R.I.A™ has no control over third-party platforms — including Google, Meta, TikTok, X,
+          A.R.I.A™ has no control over third-party platforms, including Google, Meta, TikTok, X,
           YouTube, Reddit, news publishers, review sites and AI platforms such as ChatGPT, Gemini,
-          Perplexity and Copilot — and assumes no responsibility for their content, policies or
+          Perplexity and Copilot: and assumes no responsibility for their content, policies or
           decisions. Outbound links are provided for convenience only.
         </p>
       </LegalSectionBlock>

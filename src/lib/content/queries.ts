@@ -108,10 +108,10 @@ export async function getItemsByCategory(categorySlug: string, limit = 50): Prom
     .limit(limit);
 
   if (catDef?.kind === "format" && catDef.typeMatch) {
-    // Format bucket — filter by type
+    // Format bucket - filter by type
     query = query.eq("type", catDef.typeMatch);
   } else {
-    // Topic category — filter by category_id via join
+    // Topic category - filter by category_id via join
     const { data: cat } = await db.from("content_categories").select("id").eq("slug", categorySlug).single();
     if (cat?.id) {
       query = query.eq("category_id", cat.id);

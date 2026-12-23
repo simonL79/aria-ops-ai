@@ -2,7 +2,7 @@ import React, { useMemo } from 'react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 
 /*
-  Active Digital Footprint — a living constellation, not a dashboard.
+  Active Digital Footprint: a living constellation, not a dashboard.
   Central ARIA core, breathing source nodes, pulsing filaments, and
   intelligence packets travelling inward. Nothing numerical.
 */
@@ -62,7 +62,7 @@ const ActiveFootprintSection = () => {
             Your active digital footprint
           </h2>
           <p className="text-muted-foreground text-lg mt-5 leading-relaxed">
-            Everything written, searched, indexed and inferred about you — watched
+            Everything written, searched, indexed and inferred about you, watched
             in real time across every surface that shapes your reputation.
           </p>
         </div>

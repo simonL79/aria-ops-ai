@@ -56,7 +56,7 @@ const EnhancedCTASection = () => {
           </Button>
           
           <p className="text-sm text-foreground mt-4">
-            No credit card required. Get your initial report within 24 hours.
+            No credit card required.
           </p>
           
           <div className="flex flex-wrap items-center justify-center gap-6 mt-8">
@@ -70,7 +70,7 @@ const EnhancedCTASection = () => {
             </div>
             <div className="flex items-center gap-2 text-sm">
               <Check className="h-5 w-5 text-green-400" />
-              <span className="text-foreground">24/7 monitoring</span>
+              <span className="text-foreground">Continuous monitoring</span>
             </div>
             <div className="flex items-center gap-2 text-sm">
               <Check className="h-5 w-5 text-green-400" />

@@ -56,7 +56,7 @@ const complianceSteps = [
           <h4 className="font-semibold mb-1">Best Practice:</h4>
           <ul className="list-disc pl-6 space-y-1">
             <li>Avoid scanning private platforms (e.g., private groups, password-protected forums)</li>
-            <li>Avoid storing entire articles long-term — store summaries or URLs</li>
+            <li>Avoid storing entire articles long-term, store summaries or URLs</li>
           </ul>
         </div>
       </div>
@@ -268,7 +268,7 @@ const GDPRWalkthrough = () => {
             <div>
               <h3 className="text-lg font-bold mb-2">Bottom Line</h3>
               <p className="mb-4">
-                GDPR compliance won't restrict A.R.I.A™'s power — it protects your right to use it responsibly.
+                GDPR compliance won't restrict A.R.I.A™'s power: it protects your right to use it responsibly.
               </p>
               <div className="space-x-3">
                 <Button 

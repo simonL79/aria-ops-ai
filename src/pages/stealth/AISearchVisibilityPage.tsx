@@ -14,18 +14,18 @@ const cfg: StealthPageConfig = {
   problem: {
     heading: 'Ranking on Google is no longer the finish line.',
     body: [
-      'Buyers, journalists, investors and recruiters are increasingly starting with ChatGPT, Gemini or Perplexity — not Google. Whatever those models say about you in a single paragraph now shapes the meeting before anyone visits your site.',
-      'AI visibility tools like Otterly, Peec and Scrunch can tell you what the models say. They do not change it. A.R.I.A does — by combining entity engineering, structured-data reputation, source-influence pathways and operator-led correction loops so the models update.',
+      'Buyers, journalists, investors and recruiters are increasingly starting with ChatGPT, Gemini or Perplexity, not Google. Whatever those models say about you in a single paragraph now shapes the meeting before anyone visits your site.',
+      'AI visibility tools like Otterly, Peec and Scrunch can tell you what the models say. They do not change it. A.R.I.A does, by combining entity engineering, structured-data reputation, source-influence pathways and operator-led correction loops so the models update.',
       'The lane is called AI search visibility, generative engine optimisation (GEO), or answer engine optimisation (AEO). They describe the same shift: the question is no longer whether you rank, but whether you are correctly understood and selected.',
     ],
   },
   capabilities: [
-    { icon: Bot, title: 'Multi-model coverage', body: 'ChatGPT, Gemini, Perplexity, Copilot, Claude and Google AI Overviews tracked and shaped in parallel — not one surface at a time.' },
+    { icon: Bot, title: 'Multi-model coverage', body: 'ChatGPT, Gemini, Perplexity, Copilot, Claude and Google AI Overviews tracked and shaped in parallel, not one surface at a time.' },
     { icon: Eye, title: 'Citation analysis', body: 'Which sources do the models cite when describing you? We map them, then influence the high-leverage ones first.' },
     { icon: Database, title: 'Entity engineering', body: 'Schema.org, Wikipedia, Wikidata, Crunchbase and other entity sources are aligned so the models have one consistent, accurate version of you.' },
-    { icon: Sparkles, title: 'GEO content production', body: 'Long-form, structurally rich content engineered to be parseable, citable and quotable by LLMs — not just clickable for humans.' },
+    { icon: Sparkles, title: 'GEO content production', body: 'Long-form, structurally rich content engineered to be parseable, citable and quotable by LLMs, not just clickable for humans.' },
     { icon: Network, title: 'Source-influence pathways', body: 'High-authority sources that the models actually weight are prioritised, not the long-tail blogs that legacy SEO chases.' },
-    { icon: Compass, title: 'Selectability optimisation', body: 'Beyond being mentioned — being selected. Models are nudged via authority, recency and consistency signals to recommend you when relevant.' },
+    { icon: Compass, title: 'Selectability optimisation', body: 'Beyond being mentioned: being selected. Models are nudged via authority, recency and consistency signals to recommend you when relevant.' },
   ],
   keywordClusters: [
     {
@@ -91,12 +91,12 @@ const cfg: StealthPageConfig = {
     ],
   },
   faqs: [
-    { q: 'What is AI search visibility?', a: 'It is whether, how and how accurately you appear when someone asks an AI assistant — ChatGPT, Gemini, Perplexity, Copilot — about you, your company or your category. It has replaced Google-only visibility as the primary discoverability metric.' },
+    { q: 'What is AI search visibility?', a: 'It is whether, how and how accurately you appear when someone asks an AI assistant, ChatGPT, Gemini, Perplexity, Copilot, about you, your company or your category. It has replaced Google-only visibility as the primary discoverability metric.' },
     { q: 'How is this different from GEO or AEO?', a: 'They are overlapping terms. Generative engine optimisation (GEO) and answer engine optimisation (AEO) describe the optimisation discipline. AI search visibility is the measurable outcome.' },
     { q: 'Why not just use Otterly or Peec?', a: 'Monitoring tools show you the problem. They do not engineer your entity, produce GEO content, influence source authority or correct hallucinations. A.R.I.A is the operator layer that does.' },
     { q: 'How long does it take to move AI outputs?', a: 'Entity and schema changes are reflected within days on some models and within 4–10 weeks on others. Source-influence work typically takes 6–12 weeks to compound.' },
     { q: 'Does this work for individuals or only companies?', a: 'Both. Personal AI search visibility is a core engagement type for founders, athletes, executives and public figures.' },
-    { q: 'Will this work for new entities with no Wikipedia page?', a: 'Yes. Wikipedia is one signal among many. A.R.I.A engineers the full entity surface — schema, Wikidata, Crunchbase, LinkedIn, About pages and authoritative third-party content — even where Wikipedia is not in play.' },
+    { q: 'Will this work for new entities with no Wikipedia page?', a: 'Yes. Wikipedia is one signal among many. A.R.I.A engineers the full entity surface, schema, Wikidata, Crunchbase, LinkedIn, About pages and authoritative third-party content, even where Wikipedia is not in play.' },
   ],
   relatedLinks: [
     { to: '/generative-engine-optimisation', label: 'Generative Engine Optimisation' },

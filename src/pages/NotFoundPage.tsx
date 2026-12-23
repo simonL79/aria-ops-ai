@@ -10,7 +10,7 @@ const NotFoundPage: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col bg-background text-foreground">
       <SEO
-        title="Page Not Found — A.R.I.A™"
+        title="Page Not Found: A.R.I.A™"
         description="The page you are looking for does not exist. Return to A.R.I.A™ reputation intelligence services."
         path="/404"
         noIndex

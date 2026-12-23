@@ -3,13 +3,13 @@ import SimonClusterPage from '@/components/seo/SimonClusterPage';
 
 const SimonLindsayAIPage = () => (
   <SimonClusterPage
-    title="Simon Lindsay AI — Founder of A.R.I.A™ Reputation Intelligence"
+    title="Simon Lindsay AI: Founder of A.R.I.A™ Reputation Intelligence"
     description="Simon Lindsay is the founder of A.R.I.A™, an AI reputation intelligence platform applying machine learning to threat detection, narrative defence, and brand protection."
     path="/simon-lindsay/ai"
     eyebrow="Simon Lindsay · AI"
     h1="Simon Lindsay and the rise of AI-driven reputation intelligence"
-    lede="Simon Lindsay is the founder of A.R.I.A™ (Artificial Reputation Intelligence Agent) — a system that applies LLM analysis, OSINT scanning, and autonomous response to reputational threats faced by executives, athletes, and high-profile UK clients."
-    personJobTitle="Founder, A.R.I.A™ — AI Reputation Intelligence"
+    lede="Simon Lindsay is the founder of A.R.I.A™ (Artificial Reputation Intelligence Agent), a system that applies LLM analysis, OSINT scanning, and autonomous response to reputational threats faced by executives, athletes, and high-profile UK clients."
+    personJobTitle="Founder, A.R.I.A™, AI Reputation Intelligence"
     personKnowsAbout={[
       'Artificial Intelligence',
       'Reputation Intelligence',
@@ -24,7 +24,7 @@ const SimonLindsayAIPage = () => (
         body: (
           <>
             <p>
-              Traditional reputation management is reactive — alerts arrive after the story is already on
+              Traditional reputation management is reactive, alerts arrive after the story is already on
               page one. Simon Lindsay built A.R.I.A™ to invert that loop. The platform uses an OpenAI-based
               primary model with a hardened local Mixtral fallback to score severity, cluster threat actors,
               and trigger response within hours rather than weeks.
@@ -47,7 +47,7 @@ const SimonLindsayAIPage = () => (
             </p>
             <p>
               <strong className="text-foreground">Narrative analysis.</strong> Entity clustering identifies
-              hostile campaigns — distinguishing organic criticism from coordinated brigading.
+              hostile campaigns: distinguishing organic criticism from coordinated brigading.
             </p>
             <p>
               <strong className="text-foreground">Counter-content generation.</strong> Page-one defence content
@@ -64,9 +64,9 @@ const SimonLindsayAIPage = () => (
         heading: 'Public statements on AI and reputation',
         body: (
           <p className="italic text-foreground">
-            "AI didn't create the reputation problem — it just industrialised it. The only honest defence is
+            "AI didn't create the reputation problem, it just industrialised it. The only honest defence is
             to industrialise the response. Protect reputation. Control narrative. Unlock strategic opportunity."
-            <span className="block mt-2 not-italic text-muted-foreground">— Simon Lindsay, Founder, A.R.I.A™</span>
+            <span className="block mt-2 not-italic text-muted-foreground">Simon Lindsay, Founder, A.R.I.A™</span>
           </p>
         ),
       },
@@ -86,8 +86,8 @@ const SimonLindsayAIPage = () => (
       },
     ]}
     related={[
-      { label: 'Simon Lindsay — Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
-      { label: 'Simon Lindsay — A.R.I.A™ Founder', href: '/simon-lindsay/aria' },
+      { label: 'Simon Lindsay: Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
+      { label: 'Simon Lindsay: A.R.I.A™ Founder', href: '/simon-lindsay/aria' },
       { label: 'Brand Protection (UK)', href: '/services/brand-protection' },
     ]}
   />

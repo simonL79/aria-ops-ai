@@ -23,11 +23,11 @@ export function threatMeta(level?: ThreatLevel | string | null): ThreatMeta {
 }
 
 export function formatDate(value?: string | null): string {
-  if (!value) return "—";
+  if (!value) return "-";
   try {
     return new Date(value).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });
   } catch {
-    return "—";
+    return "-";
   }
 }
 

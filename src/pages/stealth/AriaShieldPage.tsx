@@ -31,26 +31,26 @@ const leadCapture: LeadCaptureConfig = {
     'Tell us about your profile, your concerns and the surfaces that matter to you. A Shield operator reviews every application and responds with a protection plan tailored to your risk.',
   urgencyNote: 'Facing an active attack now? Flag it as breaking below and we prioritise your application.',
   submitLabel: 'Apply for Shield',
-  sourceTag: 'A.R.I.A Shield lead — /aria-shield',
+  sourceTag: 'A.R.I.A Shield lead, /aria-shield',
 };
 
 const capabilities: { icon: LucideIcon; title: string; body: string }[] = [
-  { icon: Radar, title: '24/7 threat monitoring', body: 'Continuous monitoring across news, search, social media, forums and emerging narratives — so threats are found before they find you.' },
-  { icon: BellRing, title: 'Early-warning alerts', body: 'Alerts the moment harmful content, allegations or coordinated attacks begin gaining traction — not after they have already shaped the story.' },
-  { icon: Archive, title: 'Evidence Vault', body: 'Automatic capture of URLs, screenshots, timestamps, engagement data and publication history — preservation that holds up when it matters.' },
-  { icon: ClipboardCheck, title: 'Risk assessment', body: 'Every threat classified by credibility, reach, velocity and potential commercial damage — so response is proportionate and noise is filtered out.' },
-  { icon: FileEdit, title: 'Pre-publication protection', body: 'Review of sensitive statements, interviews, articles and campaigns before they go live — catching the line that becomes tomorrow\'s headline.' },
-  { icon: Zap, title: 'Rapid-response strategy', body: 'Holding statements, platform reports, publisher contact and stakeholder communications — activated in hours, not days.' },
-  { icon: Scale, title: 'Legal escalation', body: 'Access to an approved network of media, defamation, privacy and intellectual-property lawyers — retained directly by you to preserve privilege.' },
+  { icon: Radar, title: 'Continuous threat monitoring', body: 'Continuous monitoring across news, search, social media, forums and emerging narratives, so threats are found before they find you.' },
+  { icon: BellRing, title: 'Early-warning alerts', body: 'Alerts the moment harmful content, allegations or coordinated attacks begin gaining traction, not after they have already shaped the story.' },
+  { icon: Archive, title: 'Evidence Vault', body: 'Automatic capture of URLs, screenshots, timestamps, engagement data and publication history, preservation that holds up when it matters.' },
+  { icon: ClipboardCheck, title: 'Risk assessment', body: 'Every threat classified by credibility, reach, velocity and potential commercial damage, so response is proportionate and noise is filtered out.' },
+  { icon: FileEdit, title: 'Pre-publication protection', body: 'Review of sensitive statements, interviews, articles and campaigns before they go live, catching the line that becomes tomorrow\'s headline.' },
+  { icon: Zap, title: 'Rapid-response strategy', body: 'Holding statements, platform reports, publisher contact and stakeholder communications, activated in hours, not days.' },
+  { icon: Scale, title: 'Legal escalation', body: 'Access to an approved network of media, defamation, privacy and intellectual-property lawyers, retained directly by you to preserve privilege.' },
   { icon: TrendingUp, title: 'Search recovery', body: 'Authority-building and content infrastructure that prevents damaging narratives from dominating Google and AI search results.' },
   { icon: RefreshCw, title: 'Post-crisis rehabilitation', body: 'Rebuilding public confidence, commercial relationships and search visibility after the immediate threat has passed.' },
 ];
 
 const methodology: { step: string; title: string; body: string }[] = [
-  { step: '01', title: 'Shield Onboarding', body: 'A.R.I.A maps the client\'s identity, businesses, aliases, key relationships, historic risks and priority search terms — building a complete picture of what needs protecting.' },
+  { step: '01', title: 'Shield Onboarding', body: 'A.R.I.A maps the client\'s identity, businesses, aliases, key relationships, historic risks and priority search terms, building a complete picture of what needs protecting.' },
   { step: '02', title: 'Continuous Protection', body: 'The system monitors for unusual mentions, negative sentiment, misleading claims, impersonation and coordinated activity across every relevant surface.' },
-  { step: '03', title: 'Threat Verification', body: 'A.R.I.A distinguishes genuine reputational risks from low-value criticism that should not be amplified — protecting you from amplifying the wrong thing.' },
-  { step: '04', title: 'Shield Response', body: 'Evidence is preserved and the appropriate technical, communications, platform or legal response is activated — measured, evidence-backed, and fast.' },
+  { step: '03', title: 'Threat Verification', body: 'A.R.I.A distinguishes genuine reputational risks from low-value criticism that should not be amplified, protecting you from amplifying the wrong thing.' },
+  { step: '04', title: 'Shield Response', body: 'Evidence is preserved and the appropriate technical, communications, platform or legal response is activated, measured, evidence-backed, and fast.' },
   { step: '05', title: 'Recovery and Suppression', body: 'A.R.I.A strengthens authoritative content and trusted digital assets around the client, so damaging narratives lose their grip on search and AI surfaces.' },
 ];
 
@@ -60,9 +60,9 @@ const membershipTiers = [
     client: 'Emerging creators, athletes and professionals',
     price: '£299–£499/month',
     features: [
-      '24/7 threat monitoring across core surfaces',
+      'Continuous threat monitoring across core surfaces',
       'Early-warning alerts on mentions and sentiment shifts',
-      'Evidence Vault with automated capture',
+      'Evidence Vault with structured capture',
       'Risk assessment and monthly threat report',
       'Email and chat operator support',
     ],
@@ -109,13 +109,13 @@ const membershipTiers = [
 ];
 
 const faqs = [
-  { q: 'What is A.R.I.A Shield?', a: 'A.R.I.A Shield is a membership-based reputation-protection service that combines AI monitoring, reputation intelligence, crisis response and access to specialist legal support. Unlike services that only react after a lawsuit arrives, Shield protects public figures, athletes, creators, executives and brands across the entire threat cycle — before, during and after a reputational threat.' },
-  { q: 'How is Shield different from Substack Defender?', a: 'Substack Defender gives qualifying publishers pre-publication review, legal advice and financial support when facing defamation, copyright or trademark claims. A.R.I.A Shield takes the strongest parts of that model — early intervention, legal support, evidence preservation — and builds a far broader service around them, covering the full threat lifecycle for any public-facing individual or brand, not just platform publishers.' },
+  { q: 'What is A.R.I.A Shield?', a: 'A.R.I.A Shield is a membership-based reputation-protection service that combines AI monitoring, reputation intelligence, crisis response and access to specialist legal support. Unlike services that only react after a lawsuit arrives, Shield protects public figures, athletes, creators, executives and brands across the entire threat cycle, before, during and after a reputational threat.' },
+  { q: 'How is Shield different from Substack Defender?', a: 'Substack Defender gives qualifying publishers pre-publication review, legal advice and financial support when facing defamation, copyright or trademark claims. A.R.I.A Shield takes the strongest parts of that model, early intervention, legal support, evidence preservation, and builds a far broader service around them, covering the full threat lifecycle for any public-facing individual or brand, not just platform publishers.' },
   { q: 'Does Shield pay my legal fees?', a: 'No. Legal fees are initially separate or subject to a clearly defined discretionary contribution. Guaranteeing to pay legal defence costs in return for membership fees could be treated as insurance activity, which is regulated in the UK by the FCA. Once Shield has sufficient membership volume and claims data, A.R.I.A could introduce formal legal-expenses insurance through an FCA-authorised insurance partner.' },
-  { q: 'Do I get my own lawyer through Shield?', a: 'Lawyers are retained directly by you, the client, when legal advice is needed — not by A.R.I.A. This preserves legal professional privilege and avoids A.R.I.A presenting itself as a law firm. A.R.I.A coordinates with your lawyer and can introduce specialist UK media, defamation, privacy and IP solicitors from its approved network if you do not already have representation.' },
-  { q: 'What does the Evidence Vault capture?', a: 'The Evidence Vault automatically captures URLs, screenshots, timestamps, engagement data and publication history for every flagged threat. This preservation is critical for platform escalations, legal pre-action, and demonstrating the trajectory of a coordinated campaign — and it happens automatically, before content is edited or deleted.' },
-  { q: 'How quickly can Shield respond to a live threat?', a: 'Shield Event activations and Shield Elite members receive immediate crisis response. A named operator lead is on the line within hours, the first-72-hours response playbook is activated, evidence preservation begins immediately, and the appropriate communications, platform and legal responses are deployed in parallel.' },
-  { q: 'Can Shield help before anything goes wrong?', a: 'Yes — pre-publication protection is a core Shield capability. Sensitive statements, interviews, articles and campaigns are reviewed before they go live, catching the line that could become tomorrow\'s headline. Combined with continuous monitoring, Shield is designed to intervene before damage is done.' },
+  { q: 'Do I get my own lawyer through Shield?', a: 'Lawyers are retained directly by you, the client, when legal advice is needed, not by A.R.I.A. This preserves legal professional privilege and avoids A.R.I.A presenting itself as a law firm. A.R.I.A coordinates with your lawyer and can introduce specialist UK media, defamation, privacy and IP solicitors from its approved network if you do not already have representation.' },
+  { q: 'What does the Evidence Vault capture?', a: 'The Evidence Vault records URLs, screenshots, timestamps, engagement data and publication history for every flagged threat. This preservation is critical for platform escalations, legal pre-action, and demonstrating the trajectory of a coordinated campaign, and it happens automatically, before content is edited or deleted.' },
+  { q: 'How quickly can Shield respond to a live threat?', a: 'Shield Event activations and Shield Elite members are prioritised. A named operator lead is assigned, the first-72-hours response playbook is opened, evidence is preserved, and the appropriate communications and platform steps are planned with you. Response timing depends on the situation and is agreed at onboarding. Legal steps are for a qualified solicitor.' },
+  { q: 'Can Shield help before anything goes wrong?', a: 'Yes, pre-publication protection is a core Shield capability. Sensitive statements, interviews, articles and campaigns are reviewed before they go live, catching the line that could become tomorrow\'s headline. Combined with continuous monitoring, Shield is designed to intervene before damage is done.' },
   { q: 'What happens after a crisis is contained?', a: 'Shield moves into post-crisis rehabilitation: rebuilding public confidence, commercial relationships and search visibility. A.R.I.A strengthens authoritative content and trusted digital assets around you so damaging narratives lose their grip on Google and AI search results, and monitors for resurfacing so the same story cannot return through a different door.' },
 ];
 
@@ -132,7 +132,7 @@ const AriaShieldPage: React.FC = () => {
         areaServed: 'Worldwide',
         serviceType: 'Reputation protection membership',
         description:
-          'A membership-based protection service combining AI monitoring, reputation intelligence, crisis response and access to specialist legal support — protecting public figures, athletes, creators, executives and brands across the entire threat cycle.',
+          'A membership-based protection service combining AI monitoring, reputation intelligence, crisis response and access to specialist legal support, protecting public figures, athletes, creators, executives and brands across the entire threat cycle.',
         url: `${SITE}/aria-shield`,
       },
       {
@@ -180,7 +180,7 @@ const AriaShieldPage: React.FC = () => {
     <PublicLayout>
       <SEO
         title="A.R.I.A Shield: Reputation Protection Membership | A.R.I.A™"
-        description="Membership-based reputation protection: AI monitoring, evidence vault, crisis response and specialist legal support — before, during and after a threat."
+        description="Membership-based reputation protection: AI monitoring, evidence vault, crisis response and specialist legal support, before, during and after a threat."
         path="/aria-shield"
         ogType="website"
         image={ogImage}
@@ -210,7 +210,7 @@ const AriaShieldPage: React.FC = () => {
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto">
               A membership-based protection service combining AI monitoring, reputation
-              intelligence, crisis response and access to specialist legal support — protecting
+              intelligence, crisis response and access to specialist legal support, protecting
               you before, during and after a reputational threat.
             </p>
             <div className="flex flex-wrap gap-3 justify-center mt-10">
@@ -250,19 +250,19 @@ const AriaShieldPage: React.FC = () => {
             <p className="text-lg text-muted-foreground leading-relaxed">
               Services like Substack Defender give qualifying publishers pre-publication review,
               legal advice and financial support when facing defamation, copyright or trademark
-              claims. That model works — but only for a narrow group, and only once a legal threat
+              claims. That model works, but only for a narrow group, and only once a legal threat
               has already materialised.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              A.R.I.A Shield takes the strongest parts of that approach — early intervention,
-              evidence preservation, access to specialist legal support — and builds a far broader
+              A.R.I.A Shield takes the strongest parts of that approach, early intervention,
+              evidence preservation, access to specialist legal support, and builds a far broader
               reputation-protection service around them. It protects public figures, athletes,
               creators, executives and brands across the entire threat cycle: monitoring before
               anything breaks, responding when it does, and rebuilding after it passes.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Most reputational damage is preventable. The problem is that protection typically
-              begins too late — after a story has spread, after AI search has summarised it as
+              begins too late: after a story has spread, after AI search has summarised it as
               fact, and after the narrative has hardened. Shield is built to close that gap.
             </p>
           </div>
@@ -276,7 +276,7 @@ const AriaShieldPage: React.FC = () => {
             <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">Protection</span>
             <h2 className="font-display text-3xl md:text-5xl font-semibold mt-4 leading-tight">What Shield provides</h2>
             <p className="text-muted-foreground text-lg mt-5 leading-relaxed">
-              Nine protection layers covering the full threat cycle — from continuous monitoring
+              Nine protection layers covering the full threat cycle, from continuous monitoring
               to post-crisis recovery.
             </p>
           </div>
@@ -381,7 +381,7 @@ const AriaShieldPage: React.FC = () => {
             Three connected entities
           </h2>
           <p className="text-muted-foreground text-lg mb-10 max-w-3xl leading-relaxed">
-            Shield is delivered through a deliberate separation of roles — keeping intelligence,
+            Shield is delivered through a deliberate separation of roles, keeping intelligence,
             legal advice and insurance distinct so privilege and regulatory boundaries are
             preserved.
           </p>
@@ -432,7 +432,7 @@ const AriaShieldPage: React.FC = () => {
             A.R.I.A Shield vs traditional reputation management
           </h2>
           <p className="text-muted-foreground text-lg mb-8 max-w-3xl leading-relaxed">
-            Most reputation services start after the damage is done. Shield starts before — and
+            Most reputation services start after the damage is done. Shield starts before, and
             stays through recovery.
           </p>
           <div className="overflow-x-auto glass-card p-0">
@@ -446,7 +446,7 @@ const AriaShieldPage: React.FC = () => {
               </thead>
               <tbody>
                 {[
-                  { feature: 'Continuous 24/7 threat monitoring', competitor: false, aria: true },
+                  { feature: 'Continuous threat monitoring', competitor: false, aria: true },
                   { feature: 'Early-warning alerts before damage spreads', competitor: 'Rare', aria: true },
                   { feature: 'Automated evidence preservation (Evidence Vault)', competitor: false, aria: true },
                   { feature: 'Risk assessment with credibility/velocity scoring', competitor: 'Limited', aria: true },
@@ -497,7 +497,7 @@ const AriaShieldPage: React.FC = () => {
         <section id="faq" data-scrollspy-section tabIndex={-1} className="container mx-auto px-6 py-20 max-w-4xl scroll-mt-24">
           <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">FAQ</span>
           <h2 className="font-display text-3xl md:text-5xl font-semibold mt-4 mb-10 leading-tight">
-            A.R.I.A Shield — frequently asked questions
+            A.R.I.A Shield, frequently asked questions
           </h2>
           <div className="space-y-4">
             {faqs.map((f) => (

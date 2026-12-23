@@ -6,17 +6,17 @@ const cfg: StealthPageConfig = {
   path: '/reputation-threat-score',
   title: 'Reputation Threat Score | AI Risk Scoring | A.R.I.A™',
   metaDescription:
-    'A live reputation threat score that quantifies how exposed a person, founder or brand is across Google, AI search and social — with the operator-led response built in.',
+    'A live reputation threat score that quantifies how exposed a person, founder or brand is across Google, AI search and social, with the operator-led response built in.',
   h1: 'Reputation Threat Score',
   heroEyebrow: 'Quantified reputation risk',
   heroSubhead:
-    'A single, defensible number that tells you how exposed you are right now — across Google, ChatGPT, Gemini, Perplexity, social platforms and the open web — and exactly what to do about it.',
+    'A single, defensible number that tells you how exposed you are right now, across Google, ChatGPT, Gemini, Perplexity, social platforms and the open web, and exactly what to do about it.',
   problem: {
     heading: 'Most "reputation scores" are vanity metrics.',
     body: [
       'BrandYourself gives you a number. ReputationDefender gives you a scan. Neither tells you whether ChatGPT will recommend you to a client tomorrow, whether Google AI Overviews will surface a six-year-old story above your bio, or whether a coordinated review-bomb is about to land. They score what is easy to score, not what actually decides outcomes.',
-      'A.R.I.A’s reputation threat score is engineered the other way around. It starts from the decisions that actually matter — investor due diligence, sponsorship sign-off, hiring, journalist research, AI-agent recommendations — and works backwards into the signals that move them. Each score is built from live OSINT, AI-search citations, sentiment trajectory, entity-graph integrity and active-campaign detection, and is recalculated continuously.',
-      'The result is a number you can defend in a boardroom, hand to a lawyer, or use to brief a sponsor — not a marketing badge.',
+      'A.R.I.A’s reputation threat score is engineered the other way around. It starts from the decisions that actually matter, investor due diligence, sponsorship sign-off, hiring, journalist research, AI-agent recommendations, and works backwards into the signals that move them. Each score is built from live OSINT, AI-search citations, sentiment trajectory, entity-graph integrity and active-campaign detection, and is recalculated continuously.',
+      'The result is a number you can defend in a boardroom, hand to a lawyer, or use to brief a sponsor, not a marketing badge.',
     ],
   },
   capabilities: [
@@ -48,7 +48,7 @@ const cfg: StealthPageConfig = {
     {
       icon: Activity,
       title: 'Recovery trajectory',
-      body: 'Tracks score velocity over time so you can prove improvement to investors, sponsors and boards — not just a snapshot.',
+      body: 'Tracks score velocity over time so you can prove improvement to investors, sponsors and boards, not just a snapshot.',
     },
   ],
   keywordClusters: [
@@ -95,9 +95,9 @@ const cfg: StealthPageConfig = {
     { step: '01', title: 'Baseline scan', body: 'Full surface scan of Google, AI search, social, news and other publicly accessible sources. Every signal logged, graded and timestamped.' },
     { step: '02', title: 'Entity graph build', body: 'Disambiguate the subject from namesakes and merge all aliases, handles, registered entities and historical mentions into a single graph.' },
     { step: '03', title: 'Threat clustering', body: 'Detect whether negative signals are organic, coordinated, or a single bad actor amplified by AI surfaces.' },
-    { step: '04', title: 'Score computation', body: 'Composite 0–100 score with full breakdown by contributing dimension — published to a private dashboard you can share with stakeholders.' },
+    { step: '04', title: 'Score computation', body: 'Composite 0–100 score with full breakdown by contributing dimension, published to a private dashboard you can share with stakeholders.' },
     { step: '05', title: 'Continuous recalculation', body: 'Score updates on every scan cycle. Velocity, deltas and root-cause attribution are tracked so you can prove direction of travel.' },
-    { step: '06', title: 'Operator response', body: 'High-severity items are escalated to a human operator for legal, SEO, GEO and narrative response — not just left on a dashboard.' },
+    { step: '06', title: 'Operator response', body: 'High-severity items are escalated to a human operator for legal, SEO, GEO and narrative response, not just left on a dashboard.' },
   ],
   comparison: {
     competitorLabel: 'BrandYourself / ReputationDefender scans',
@@ -114,11 +114,11 @@ const cfg: StealthPageConfig = {
   },
   faqs: [
     { q: 'How is the reputation threat score calculated?', a: 'It is a weighted composite of search-surface exposure, AI-search misalignment, sentiment trajectory, threat-actor activity, recovery velocity and entity-graph integrity. Each dimension is individually scored and the methodology is documented so the result is defensible.' },
-    { q: 'How is this different from a BrandYourself score?', a: 'BrandYourself and similar tools score what is visible on Google. A.R.I.A scores what is visible — and influential — across Google, AI search, social, news and other publicly accessible sources, and includes active-campaign detection that consumer tools do not perform.' },
+    { q: 'How is this different from a BrandYourself score?', a: 'BrandYourself and similar tools score what is visible on Google. A.R.I.A scores what is visible, and influential, across Google, AI search, social, news and other publicly accessible sources, and includes active-campaign detection that consumer tools do not perform.' },
     { q: 'Can the score be shared with investors or sponsors?', a: 'Yes. Each score comes with a methodology brief and signal breakdown that is intentionally built to be shared with investors, sponsors, lenders, insurers and boards.' },
     { q: 'How often is the score updated?', a: 'Continuously. Standard subscriptions refresh on a daily cycle; crisis engagements run continuous scanning.' },
-    { q: 'Does a high score guarantee suppression?', a: 'No score is a guarantee. The score quantifies risk and pinpoints what to act on — A.R.I.A’s operator team then executes legal, SEO, GEO and narrative response on the items flagged.' },
-    { q: 'Is the score affected by AI hallucinations?', a: 'Yes — AI-search misalignment is a core dimension. If ChatGPT or Gemini confidently misrepresent you, the score reflects that risk and the response engine corrects the underlying entity data.' },
+    { q: 'Does a high score guarantee suppression?', a: 'No score is a guarantee. The score quantifies risk and pinpoints what to act on, A.R.I.A’s operator team then executes legal, SEO, GEO and narrative response on the items flagged.' },
+    { q: 'Is the score affected by AI hallucinations?', a: 'Yes, AI-search misalignment is a core dimension. If ChatGPT or Gemini confidently misrepresent you, the score reflects that risk and the response engine corrects the underlying entity data.' },
     { q: 'Can I get a free indicative score?', a: 'Yes. The free Reputation Threat Score on /scan returns a public-grade indicative score. The full operator-grade score is delivered as part of the AI Reputation Readiness Audit.' },
   ],
   relatedLinks: [

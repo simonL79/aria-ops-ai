@@ -47,7 +47,7 @@ const BranchLabel = ({ children, className = '' }: { children: React.ReactNode; 
 const LegalShieldEscalationWorkflow = () => {
   return (
     <div className="flex flex-col items-center w-full">
-      {/* Phase 1 — Intake */}
+      {/* Phase 1 - Intake */}
       <StepNode
         icon={Shield}
         label="1. Guided Legal Shield Intake"
@@ -55,7 +55,7 @@ const LegalShieldEscalationWorkflow = () => {
       />
       <Connector />
 
-      {/* Phase 2 — Preparation */}
+      {/* Phase 2 - Preparation */}
       <StepNode
         icon={FileCheck}
         label="2. AI Case Preparation"
@@ -68,7 +68,7 @@ const LegalShieldEscalationWorkflow = () => {
         <div className="rotate-45 w-24 h-24 sm:w-28 sm:h-28 border-2 border-amber-500/40 bg-amber-500/10 rounded-lg flex items-center justify-center">
           <div className="-rotate-45 text-center px-2">
             <div className="text-xs uppercase tracking-wider text-amber-500 font-semibold mb-1">Triage</div>
-            <div className="text-xs font-medium text-foreground leading-tight">Takedown or regulatory action needed?</div>
+            <div className="text-xs font-medium text-foreground leading-tight">Is a solicitor likely to be needed?</div>
           </div>
         </div>
       </div>
@@ -77,7 +77,7 @@ const LegalShieldEscalationWorkflow = () => {
       <div className="w-full max-w-4xl mt-6 grid md:grid-cols-2 gap-8 md:gap-4">
         {/* Standard path */}
         <div className="flex flex-col items-center">
-          <BranchLabel className="mb-4">No — standard legal matter</BranchLabel>
+          <BranchLabel className="mb-4">No, standard legal matter</BranchLabel>
           <StepNode
             icon={Scale}
             label="Solicitor-Ready Case Pack"
@@ -95,11 +95,11 @@ const LegalShieldEscalationWorkflow = () => {
 
         {/* Escalation path */}
         <div className="flex flex-col items-center">
-          <BranchLabel className="mb-4">Yes — hostile content or data breach</BranchLabel>
+          <BranchLabel className="mb-4">Yes, legal advice is likely to be needed</BranchLabel>
           <StepNode
             icon={AlertTriangle}
-            label="Escalate to Legal Defence & Compliance"
-            sub="The statutory layer of reputation protection takes over."
+            label="Referral to a qualified solicitor"
+            sub="You receive the organised case pack. The solicitor advises and acts."
             tone="amber"
           />
           <Connector className="from-amber-500/60 to-amber-500/20" />
@@ -110,7 +110,7 @@ const LegalShieldEscalationWorkflow = () => {
             </div>
             <div className="bg-card border border-border rounded-lg px-3 py-3 text-center text-xs text-muted-foreground">
               <Shield className="h-4 w-4 text-primary mx-auto mb-1" />
-              GDPR / RTBF takedown
+              Data erasure request
             </div>
             <div className="bg-card border border-border rounded-lg px-3 py-3 text-center text-xs text-muted-foreground">
               <FileCheck className="h-4 w-4 text-primary mx-auto mb-1" />
@@ -118,14 +118,14 @@ const LegalShieldEscalationWorkflow = () => {
             </div>
             <div className="bg-card border border-border rounded-lg px-3 py-3 text-center text-xs text-muted-foreground">
               <Scale className="h-4 w-4 text-primary mx-auto mb-1" />
-              ICO / regulator escalation
+              ICO or regulator complaint
             </div>
           </div>
           <Connector className="from-amber-500/60 to-amber-500/20" />
           <StepNode
             icon={CheckCircle}
-            label="Removal, suppression or litigation handoff"
-            sub="Outcome logged to a compliance audit trail."
+            label="Outcome decided by the platform, regulator or court"
+            sub="No outcome is guaranteed. Each step is recorded."
             tone="green"
           />
         </div>
@@ -133,8 +133,7 @@ const LegalShieldEscalationWorkflow = () => {
 
       {/* Bottom bridge */}
       <div className="mt-8 max-w-2xl text-center text-sm text-muted-foreground">
-        Both paths feed back into the same A.R.I.A™ record. If a standard matter later becomes a
-        takedown or regulatory issue, it can be escalated at any time.
+        Both paths feed back into the same A.R.I.A™ record. If a standard matter later needs legal advice, you can be referred to a solicitor at any time.
       </div>
     </div>
   );

@@ -61,7 +61,7 @@ const BlogPage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="Blog — A.R.I.A™ Reputation Intelligence Insights"
+        title="Blog: A.R.I.A™ Reputation Intelligence Insights"
         description="Articles and insights on digital reputation management, online security, brand protection, and AI threat defence from the A.R.I.A™ team."
         path="/blog"
       />

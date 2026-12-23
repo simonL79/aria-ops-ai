@@ -108,7 +108,7 @@ const BlogPostsList = ({ onEditPost, filter = 'all' }: BlogPostListProps) => {
     return 0;
   });
 
-  const formatDate = (d: string | null) => d ? new Date(d).toLocaleDateString() : '—';
+  const formatDate = (d: string | null) => d ? new Date(d).toLocaleDateString() : '-';
   
   return (
     <div>

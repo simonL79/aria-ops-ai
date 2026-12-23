@@ -8,7 +8,7 @@ const dsn = import.meta.env.VITE_SENTRY_DSN as string | undefined;
 
 export const isSentryEnabled = Boolean(dsn);
 
-/** Release identifier — set VITE_SENTRY_RELEASE in CI (e.g. the git SHA). */
+/** Release identifier - set VITE_SENTRY_RELEASE in CI (e.g. the git SHA). */
 export const sentryRelease =
   (import.meta.env.VITE_SENTRY_RELEASE as string | undefined) || 'aria-web@dev';
 
@@ -18,7 +18,7 @@ export const sentryEnvironment =
 
 export function initSentry() {
   if (!dsn) {
-    console.info('[sentry] VITE_SENTRY_DSN not set — error reporting disabled');
+    console.info('[sentry] VITE_SENTRY_DSN not set: error reporting disabled');
     return;
   }
 
@@ -39,7 +39,7 @@ export function initSentry() {
   });
 }
 
-/** Attach the signed-in user (id only — no PII) to subsequent events. */
+/** Attach the signed-in user (id only - no PII) to subsequent events. */
 export function setSentryUser(userId: string | null) {
   if (!isSentryEnabled) return;
   Sentry.setUser(userId ? { id: userId } : null);

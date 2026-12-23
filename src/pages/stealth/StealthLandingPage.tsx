@@ -9,11 +9,12 @@ import ScrollSpy from '@/components/sections/ScrollSpy';
 import SectionDivider from '@/components/ui/SectionDivider';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import CinematicImage from '@/components/ui/CinematicImage';
+import { LAWFUL_COMMITMENTS } from '@/lib/brand';
 import LeadCaptureSection, { type LeadCaptureConfig } from '@/components/sections/LeadCaptureSection';
 
 export interface StealthPageConfig {
   path: string;
-  title: string; // <60 chars — full <title>
+  title: string; // <60 chars - full <title>
   metaDescription: string; // <160 chars
   h1: React.ReactNode;
   heroEyebrow: string;
@@ -55,7 +56,7 @@ export interface StealthPageConfig {
 
 const SITE = 'https://www.ariaops.co.uk';
 const POSITIONING_DEFAULT =
-  'AI-era reputation intelligence for founders, athletes, public figures and brands — combining online reputation protection, AI search visibility, threat scoring and human-led crisis response.';
+  'AI-era reputation intelligence for founders, athletes, public figures and brands, combining online reputation protection, AI search visibility, threat scoring and human-led crisis response.';
 
 const renderCell = (v: string | boolean) => {
   if (typeof v === 'boolean') {
@@ -257,7 +258,7 @@ const StealthLandingPage: React.FC<{ cfg: StealthPageConfig }> = ({ cfg }) => {
             <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">Approach</span>
             <h2 className="font-display text-3xl md:text-5xl font-semibold mt-4 leading-tight">The A.R.I.A approach</h2>
             <p className="text-muted-foreground text-lg mt-5 leading-relaxed">
-              Three operating layers working together — detection, defence and authority.
+              Three operating layers working together, detection, defence and authority.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
@@ -437,6 +438,19 @@ const StealthLandingPage: React.FC<{ cfg: StealthPageConfig }> = ({ cfg }) => {
                 <p className="text-muted-foreground leading-relaxed">{f.a}</p>
               </div>
             ))}
+          </div>
+        </section>
+
+        <section data-testid="lawful-commitments" className="container mx-auto px-6 pb-12 max-w-4xl">
+          <div className="glass-card p-6">
+            <h2 className="font-display text-lg font-semibold text-foreground mb-3">Our commitments</h2>
+            <ul className="space-y-2 text-sm text-muted-foreground leading-relaxed">
+              {LAWFUL_COMMITMENTS.map((c) => (
+                <li key={c.title}>
+                  <span className="text-foreground font-medium">{c.title}.</span> {c.body}
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 

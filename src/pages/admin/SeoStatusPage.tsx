@@ -89,7 +89,7 @@ export default function SeoStatusPage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
-        title="SEO status — A.R.I.A"
+        title="SEO status: A.R.I.A"
         description="Internal SEO automation status: sitemap audit, OG/JSON-LD CI, Google Images tracker history."
         path="/admin/seo-status"
         noIndex
@@ -150,8 +150,8 @@ export default function SeoStatusPage() {
                   {sitemap.map((r) => (
                     <tr key={r.loc} className="border-t border-border/40">
                       <td className="py-2 font-mono text-xs">{new URL(r.loc).pathname}</td>
-                      <td>{r.status ?? "—"}</td>
-                      <td className="font-mono text-xs">{r.contentType || "—"}</td>
+                      <td>{r.status ?? "-"}</td>
+                      <td className="font-mono text-xs">{r.contentType || "-"}</td>
                       <td>{r.ok ? <span className="text-accent">✓ OK</span> : <span className="text-destructive">✗ {r.error ?? "fail"}</span>}</td>
                     </tr>
                   ))}
@@ -189,7 +189,7 @@ export default function SeoStatusPage() {
 
         {/* TRACKER HISTORY */}
         <Section
-          title="Google Images tracker — heroLive over time"
+          title="Google Images tracker: heroLive over time"
           subtitle={
             history
               ? `Generated ${new Date(history.generatedAt).toLocaleString()} · ${history.runs.length} snapshots`
@@ -222,7 +222,7 @@ export default function SeoStatusPage() {
                       </td>
                       {history.queries.map((q) => {
                         const cell = run.results[q];
-                        if (!cell) return <td key={q} className="px-2 text-muted-foreground">—</td>;
+                        if (!cell) return <td key={q} className="px-2 text-muted-foreground">-</td>;
                         return (
                           <td key={q} className="px-2">
                             {cell.heroLive ? (

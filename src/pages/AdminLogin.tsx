@@ -39,7 +39,7 @@ const AdminLogin = () => {
 
   return (
     <>
-      <SEO title="Admin sign in — A.R.I.A™" description="Administrator sign in." path="/admin/login" noIndex />
+      <SEO title="Admin sign in: A.R.I.A™" description="Administrator sign in." path="/admin/login" noIndex />
       <AdminLoginGateway onComplete={handleLoginComplete} />
     </>
   );

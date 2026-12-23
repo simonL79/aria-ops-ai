@@ -10,7 +10,7 @@ const HowItWorksPage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="How A.R.I.A™ Works — AI Reputation Defence Process"
+        title="How A.R.I.A™ Works, AI Reputation Defence Process"
         description="See how A.R.I.A™ detects threats, defends narratives, and protects identity using AI-driven monitoring and autonomous response."
         path="/how-it-works"
       />

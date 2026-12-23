@@ -25,7 +25,7 @@ const sections: Section[] = [
     number: '01',
     title: 'Governance',
     icon: Shield,
-    intro: 'Control model aligned to ISO 27001, NCSC Cyber Assessment Framework, Cyber Essentials Plus, and UK GDPR.',
+    intro: 'Our control model draws on recognised security guidance and UK GDPR. We do not currently claim any security certification.',
     groups: [
       {
         heading: 'Core Policies',
@@ -57,14 +57,14 @@ const sections: Section[] = [
     number: '02',
     title: 'Data Classification',
     icon: Database,
-    intro: 'A.R.I.A™ handles sensitive client reputation, executive, family, social, threat, and dark-web intelligence data. A four-tier model governs handling.',
+    intro: 'A.R.I.A™ handles sensitive client reputation, executive, family, social, threat, and public-source intelligence data. A four-tier model governs handling.',
     groups: [
       {
         items: [
-          'Public — marketing material and public reports',
-          'Internal — operational procedures and playbooks',
-          'Confidential — client names, monitoring reports, risk assessments',
-          'Restricted — executive/family data, legal matters, crisis files, credentials, dark-web findings, identity documents, private communications',
+          'Public: marketing material and public reports',
+          'Internal: operational procedures and playbooks',
+          'Confidential: client names, monitoring reports, risk assessments',
+          'Restricted: executive/family data, legal matters, crisis files, credentials, data-exposure findings, identity documents, private communications',
         ],
       },
       {
@@ -103,7 +103,7 @@ const sections: Section[] = [
         items: [
           'Client case files',
           'Monitoring dashboards',
-          'Dark-web alerts',
+          'Data-exposure alerts',
           'AI prompt and history logs',
         ],
       },
@@ -122,8 +122,8 @@ const sections: Section[] = [
           'Audit logs for all client data access',
           'Secure cloud configuration baselines',
           'Monthly vulnerability scans',
-          'Critical vulnerabilities patched within 72 hours',
-          'High vulnerabilities patched within 14 days',
+          'Vulnerabilities prioritised and patched by severity',
+          
           'Separate development, test, and production environments',
           'Secure secrets management',
           'Annual penetration testing',
@@ -147,7 +147,7 @@ const sections: Section[] = [
           'Prompt-injection prevention via input filtering and context boundaries',
           'Red-teaming for data leakage, hallucination, and unsafe recommendations',
           'Approved prompt and response template library',
-          'AI output labelled as assisted analysis — never final truth',
+          'AI output labelled as assisted analysis, never final truth',
         ],
       },
     ],
@@ -163,11 +163,11 @@ const sections: Section[] = [
         items: [
           'Centralised logging across all systems',
           'Security alerting for unusual access patterns',
-          'Dark-web monitoring for A.R.I.A™ domains, staff emails, API keys, and client exposure',
+          'Monitoring of publicly reported data leaks for A.R.I.A™ domains, staff emails and API keys',
           'Brand and domain spoofing detection',
           'Phishing detection and reporting workflows',
           'Defined alert escalation process',
-          '24/7 critical incident route for client crisis operations',
+          'Critical incident route for client crisis operations',
         ],
       },
     ],
@@ -202,12 +202,12 @@ const sections: Section[] = [
     intro: 'A documented incident response plan covers data breach, platform compromise, leaked client report, harmful AI recommendation, credential compromise, supplier breach, impersonation, and coordinated attacks.',
     groups: [
       {
-        heading: 'Severity Levels & Response Targets',
+        heading: 'Severity Levels',
         items: [
-          'P1 Critical — Restricted client data exposed, active compromise, regulatory impact. Triage within 15 minutes; executive notification within 1 hour.',
-          'P2 High — Unauthorised access attempt, malware, supplier issue. Response within 4 hours.',
-          'P3 Medium — Suspicious activity requiring investigation. Response within 1 business day.',
-          'P4 Low — Policy breach or minor operational issue. Response within 5 business days.',
+          'P1 Critical: Restricted client data exposed, active compromise, regulatory impact. Handled first, with executive notification.',
+          'P2 High: Unauthorised access attempt, malware, supplier issue. Handled as a priority.',
+          'P3 Medium: Suspicious activity requiring investigation.',
+          'P4 Low: Policy breach or minor operational issue.',
         ],
       },
     ],
@@ -224,7 +224,7 @@ const sections: Section[] = [
           'Supplier security review prior to onboarding',
           'Data Processing Agreements in place',
           'Confirmed data residency',
-          'SOC 2 / ISO 27001 evidence where available',
+          'Supplier security evidence reviewed where available',
           'Breach notification clauses',
           'Annual supplier reassessment',
           'No client data uploaded to unapproved AI tools',
@@ -237,12 +237,12 @@ const sections: Section[] = [
     number: '10',
     title: 'Compliance Baseline',
     icon: Award,
-    intro: 'Recommended certifications and evidence held or pursued.',
+    intro: 'Reference standards and working documents. Naming a standard here is not a claim that A.R.I.A™ is certified to it.',
     groups: [
       {
         items: [
-          'Cyber Essentials Plus — minimum UK trust signal',
-          'ISO 27001 — enterprise credibility',
+          'Cyber Essentials Plus (reference standard, not held)',
+          'ISO 27001 (reference standard, not held)',
           'UK GDPR compliance pack',
           'DPIA templates',
           'Incident response runbooks',
@@ -258,7 +258,7 @@ const sections: Section[] = [
 const nextSteps = [
   'Build the policy pack',
   'Create a data map for client, monitoring, AI, and supplier flows',
-  'Complete a DPIA for reputation and dark-web monitoring',
+  'Complete a DPIA for reputation and public-source monitoring',
   'Implement MFA, SSO, logging, encryption, and access reviews',
   'Prepare a client-facing security statement for due diligence',
 ];
@@ -270,7 +270,7 @@ const CybersecurityFrameworkPage = () => {
         <title>Cybersecurity Framework | A.R.I.A™</title>
         <meta
           name="description"
-          content="A.R.I.A™ Cybersecurity Framework — governance, AI security, client data protection, and incident response aligned to ISO 27001, NCSC CAF, Cyber Essentials Plus, and UK GDPR."
+          content="A.R.I.A™ Cybersecurity Framework, governance, AI security, client data protection, and incident response, drawing on recognised security guidance and UK GDPR."
         />
         <link rel="canonical" href="https://www.ariaops.co.uk/cybersecurity-framework" />
       </Helmet>
@@ -298,8 +298,7 @@ const CybersecurityFrameworkPage = () => {
             </h1>
             <p className="text-lg md:text-xl text-foreground/70 max-w-3xl leading-relaxed">
               The control model governing how A.R.I.A™ protects client intelligence,
-              executive data, and platform integrity — aligned to ISO 27001, NCSC CAF,
-              Cyber Essentials Plus, and UK GDPR.
+              executive data, and platform integrity. It draws on recognised security guidance and UK GDPR. A.R.I.A™ does not currently claim any security certification.
             </p>
           </div>
         </div>
@@ -393,22 +392,6 @@ const CybersecurityFrameworkPage = () => {
             </div>
           </section>
 
-          {/* Compliance badges */}
-          <section className="text-center pt-8 border-t border-border">
-            <p className="text-sm text-foreground/50 mb-6">
-              Aligned to internationally recognised standards
-            </p>
-            <div className="flex flex-wrap justify-center gap-3">
-              {['ISO 27001', 'NCSC CAF', 'Cyber Essentials Plus', 'UK GDPR', 'SOC II'].map((b) => (
-                <div
-                  key={b}
-                  className="px-4 py-2 rounded-full border border-border bg-white/[0.02] text-sm text-foreground/80"
-                >
-                  {b}
-                </div>
-              ))}
-            </div>
-          </section>
         </div>
 
         <Footer />

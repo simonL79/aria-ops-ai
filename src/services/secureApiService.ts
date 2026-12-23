@@ -17,7 +17,7 @@ export const contentSafetyCheck = (content: string): boolean => {
   return true;
 };
 
-// Secure API request wrapper — routes OpenAI calls through server-side proxy
+// Secure API request wrapper - routes OpenAI calls through server-side proxy
 export const makeSecuredApiRequest = async (
   endpoint: string, 
   messages: any[], 
@@ -28,7 +28,7 @@ export const makeSecuredApiRequest = async (
     const isOpenAiEndpoint = endpoint.includes('openai') || endpoint.includes('chat/completions');
     
     if (isOpenAiEndpoint) {
-      // Route through server-side proxy — never call OpenAI directly from browser
+      // Route through server-side proxy - never call OpenAI directly from browser
       const { data, error } = await supabase.functions.invoke('openai-proxy', {
         body: { messages, temperature, model }
       });
@@ -39,7 +39,7 @@ export const makeSecuredApiRequest = async (
       
       return data;
     } else {
-      // For internal APIs — use Supabase functions.invoke
+      // For internal APIs - use Supabase functions.invoke
       const functionName = endpoint.startsWith("http") 
         ? endpoint 
         : endpoint;

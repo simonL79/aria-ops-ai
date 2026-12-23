@@ -7,14 +7,14 @@ import heroFallback from '@/assets/hero-simon-bankruptcy.jpg?w=1280&quality=72';
 const SimonLindsayBankruptcyPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
-    heroAlt="Simon Lindsay — corporate insolvency, the on-record account"
-    title="Simon Lindsay — Corporate Insolvency: The On-Record Account"
+    heroAlt="Simon Lindsay: corporate insolvency, the on-record account"
+    title="Simon Lindsay: Corporate Insolvency: The On-Record Account"
     description="The on-record account of the KSL Hair corporate insolvency, what UK insolvency law actually means, and what Simon Lindsay built afterwards."
     path="/simon-lindsay/bankruptcy"
     eyebrow="Simon Lindsay · The record"
-    h1="Simon Lindsay — corporate insolvency, in plain language"
+    h1="Simon Lindsay: corporate insolvency, in plain language"
     lede="When people search this term they want a clear, factual answer. This is it: what happened to KSL Hair, what UK insolvency procedure actually is, and what Simon Lindsay is doing now."
-    personJobTitle="Founder, A.R.I.A™ — formerly founder of KSL Hair Clinics"
+    personJobTitle="Founder, A.R.I.A™, formerly founder of KSL Hair Clinics"
     personKnowsAbout={[
       'UK corporate insolvency',
       'Company restructuring',
@@ -41,7 +41,7 @@ const SimonLindsayBankruptcyPage = () => (
         ),
       },
       {
-        heading: 'What corporate insolvency is — and is not',
+        heading: 'What corporate insolvency is: and is not',
         body: (
           <>
             <p>
@@ -63,7 +63,7 @@ const SimonLindsayBankruptcyPage = () => (
           <>
             <p>
               After the KSL chapter Simon founded A.R.I.A™, a UK reputation intelligence platform. The
-              work is informed directly by what he learned during the KSL period — how online narratives
+              work is informed directly by what he learned during the KSL period, how online narratives
               form, how they harden, and how UK law and platform processes can be used to defend against
               defamation, impersonation and hostile-campaign clusters.
             </p>
@@ -90,9 +90,9 @@ const SimonLindsayBankruptcyPage = () => (
       },
     ]}
     related={[
-      { label: 'Simon Lindsay — KSL Hair (full history)', href: '/simon-lindsay/ksl-hair' },
-      { label: 'Simon Lindsay — Entrepreneur', href: '/simon-lindsay/entrepreneur' },
-      { label: 'Simon Lindsay — Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
+      { label: 'Simon Lindsay: KSL Hair (full history)', href: '/simon-lindsay/ksl-hair' },
+      { label: 'Simon Lindsay: Entrepreneur', href: '/simon-lindsay/entrepreneur' },
+      { label: 'Simon Lindsay: Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
     ]}
   />
 );

@@ -56,7 +56,7 @@ const RequestDataAccessPage = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
-        title="Request Data Access — A.R.I.A™ Subject Access Request"
+        title="Request Data Access: A.R.I.A™ Subject Access Request"
         description="Submit a UK GDPR data subject access request to A.R.I.A™. We respond within statutory timeframes."
         path="/request-data-access"
       />

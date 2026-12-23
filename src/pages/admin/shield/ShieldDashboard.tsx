@@ -70,7 +70,7 @@ export default function ShieldDashboard() {
           <p className="text-sm text-muted-foreground leading-relaxed">
             Shield converts raw threats into structured, evidenced, scored, routed and reportable cyber-reputation incidents.
             Promote any existing threat into a Shield alert to begin the defensive workflow.
-            Shield never auto-submits takedowns, public warnings, or law enforcement reports — every action requires human approval.
+            Shield never auto-submits takedowns, public warnings, or law enforcement reports, every action requires human approval.
           </p>
         </Card>
       </div>

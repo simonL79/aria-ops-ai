@@ -1,4 +1,4 @@
-// Intelligence category listing — /intelligence/:category
+// Intelligence category listing - /intelligence/:category
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import PublicLayout from "@/components/layout/PublicLayout";
@@ -36,7 +36,7 @@ export default function IntelligenceCategoryPage() {
   return (
     <PublicLayout>
       <SEO
-        title={`${catName} — A.R.I.A™`}
+        title={`${catName}: A.R.I.A™`}
         description={catDesc}
         path={`/intelligence/${category}`}
         jsonLd={[organizationSchema(), breadcrumbSchema(crumbs)]}

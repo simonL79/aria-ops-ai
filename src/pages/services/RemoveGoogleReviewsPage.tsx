@@ -15,11 +15,11 @@ import StatDisclaimer from '@/components/legal/StatDisclaimer';
 const faqs: { q: string; a: string }[] = [
   {
     q: 'Can Google remove fake reviews?',
-    a: 'Yes — but only when the review breaches Google\'s prohibited & restricted content policies. The most common qualifying breaches are: fake engagement (a review left by someone with no genuine experience), conflict of interest (left by a competitor or ex-employee), harassment, hate speech, off-topic content, or impersonation. Reviews you simply disagree with do not qualify.',
+    a: 'Yes, but only when the review breaches Google\'s prohibited & restricted content policies. The most common qualifying breaches are: fake engagement (a review left by someone with no genuine experience), conflict of interest (left by a competitor or ex-employee), harassment, hate speech, off-topic content, or impersonation. Reviews you simply disagree with do not qualify.',
   },
   {
     q: 'How long does Google take to remove a flagged review?',
-    a: 'Initial automated triage usually happens within 24–72 hours. If Google sides with the reviewer, you can request a manual escalation through Google Business Profile support, which typically takes a further 5–10 working days. In our experience around 35–40% of policy-valid flags succeed on first attempt; most successful removals come after escalation with documented evidence.',
+    a: 'Timing varies and is decided by Google. If Google sides with the reviewer, you can request a manual review through Google Business Profile support. Documented evidence helps, but removal is not guaranteed.',
   },
   {
     q: 'Does Google remove reviews after I report them?',
@@ -59,7 +59,7 @@ const RemoveGoogleReviewsPage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="How to Remove Fake Google Reviews — UK 2026 Guide"
+        title="How to Remove Fake Google Reviews, UK 2026 Guide"
         description="Step-by-step UK guide to removing fake or defamatory Google reviews: policy flagging, escalation, and when to bring in legal action under UK defamation law."
         path="/services/remove-google-reviews"
         jsonLd={[faqJsonLd, breadcrumbJsonLd]}
@@ -70,11 +70,11 @@ const RemoveGoogleReviewsPage = () => {
         <section className="container mx-auto px-6 pt-20 pb-12 max-w-4xl">
           <p className="text-sm uppercase tracking-widest text-primary mb-4">UK Reputation Guide</p>
           <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-            How to remove a fake Google review — the UK 2026 playbook
+            How to remove a fake Google review, the UK 2026 playbook
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
             Fake, malicious, or off-topic Google reviews can cost a UK business 30%+ of new
-            enquiries. Here's exactly how to get them removed — the official Google route first,
+            enquiries. Here's exactly how to get them removed, the official Google route first,
             UK legal escalation second, and what to do when both fail.
           </p>
         </section>
@@ -82,7 +82,7 @@ const RemoveGoogleReviewsPage = () => {
         {/* Step-by-step */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
           <h2 className="text-3xl font-bold mb-8 flex items-center gap-3">
-            <Search className="h-7 w-7 text-primary" /> Step 1 — Flag the review through Google
+            <Search className="h-7 w-7 text-primary" /> Step 1: Flag the review through Google
           </h2>
           <ol className="space-y-4 text-muted-foreground text-lg leading-relaxed list-decimal pl-6">
             <li>Sign in to <strong>Google Business Profile</strong> at business.google.com.</li>
@@ -91,10 +91,10 @@ const RemoveGoogleReviewsPage = () => {
               Pick the most accurate category. The categories Google actually acts on are:
               <em>off-topic</em>, <em>spam</em>, <em>conflict of interest</em>, <em>profanity</em>,
               <em>harassment or hate speech</em>, and <em>personal information</em>. "Inaccurate"
-              is not a category — Google does not arbitrate truthfulness.
+              is not a category: Google does not arbitrate truthfulness.
             </li>
             <li>
-              Submit. Initial automated triage takes 24–72 hours. If nothing happens, move to
+              Submit. Review timing is decided by Google and varies. If nothing happens, move to
               Step 2.
             </li>
           </ol>
@@ -103,7 +103,7 @@ const RemoveGoogleReviewsPage = () => {
         {/* Escalation */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
           <h2 className="text-3xl font-bold mb-8 flex items-center gap-3">
-            <ShieldAlert className="h-7 w-7 text-primary" /> Step 2 — Escalate inside Google
+            <ShieldAlert className="h-7 w-7 text-primary" /> Step 2: Escalate inside Google
           </h2>
           <p className="text-muted-foreground text-lg mb-4 leading-relaxed">
             From your Business Profile, open <strong>Support → Contact us → Reviews and photos →
@@ -121,7 +121,7 @@ const RemoveGoogleReviewsPage = () => {
         {/* Legal route */}
         <section className="container mx-auto px-6 py-12 max-w-4xl">
           <h2 className="text-3xl font-bold mb-8 flex items-center gap-3">
-            <Scale className="h-7 w-7 text-primary" /> Step 3 — UK legal escalation
+            <Scale className="h-7 w-7 text-primary" /> Step 3: UK legal escalation
           </h2>
           <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
             If Google refuses and the review is genuinely false or harassing, UK law gives you
@@ -132,7 +132,7 @@ const RemoveGoogleReviewsPage = () => {
               <h3 className="text-lg font-bold mb-2">Defamation Act 2013, s.5</h3>
               <p className="text-sm text-muted-foreground">
                 Serve a <em>notice of complaint</em> on Google as the operator. Google must either
-                remove the content or pass your complaint to the author within 48 hours — or lose
+                remove the content or pass your complaint to the author within 48 hours, or lose
                 its statutory defence.
               </p>
             </div>
@@ -148,7 +148,7 @@ const RemoveGoogleReviewsPage = () => {
               <h3 className="text-lg font-bold mb-2">Communications Act 2003, s.127</h3>
               <p className="text-sm text-muted-foreground">
                 Covers grossly offensive or menacing electronic messages. Lower threshold than
-                defamation — useful when the harm is reputational but the content sits in a grey
+                defamation: useful when the harm is reputational but the content sits in a grey
                 area.
               </p>
             </div>
@@ -190,7 +190,7 @@ const RemoveGoogleReviewsPage = () => {
         <section className="container mx-auto px-6 pb-20 max-w-4xl">
           <h2 className="text-xl font-bold mb-4">Related services</h2>
           <ul className="space-y-2 text-primary">
-            <li><Link to="/services/online-impersonation-uk" className="hover:underline">→ Online impersonation — UK legal guide</Link></li>
+            <li><Link to="/services/online-impersonation-uk" className="hover:underline">→ Online impersonation: UK legal guide</Link></li>
             <li><Link to="/services/brand-protection" className="hover:underline">→ Brand protection</Link></li>
           </ul>
         </section>

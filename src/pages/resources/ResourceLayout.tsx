@@ -12,9 +12,9 @@ export interface ResourceConfig {
   h1: string;
   eyebrow: string;
   tldr: string;
-  /** Renderable body — already structured with semantic H2s and content */
+  /** Renderable body - already structured with semantic H2s and content */
   body: React.ReactNode;
-  /** Primary CTA — usually to a matching target page with rotated anchor */
+  /** Primary CTA - usually to a matching target page with rotated anchor */
   ctaHeading: string;
   ctaBody: string;
   ctaLabel: string;
@@ -68,7 +68,7 @@ const ResourceLayout: React.FC<{ cfg: ResourceConfig }> = ({ cfg }) => {
           <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">{cfg.h1}</h1>
           <div className="border-l-4 border-primary pl-6 py-2 mb-2">
             <p className="text-lg text-muted-foreground leading-relaxed">
-              <span className="text-primary font-semibold">TL;DR — </span>
+              <span className="text-primary font-semibold">TL;DR</span>
               {cfg.tldr}
             </p>
           </div>

@@ -5,11 +5,11 @@ const cfg: ResourceConfig = {
   path: '/resources/athlete-reputation-protection-guide',
   title: 'Athlete Reputation Protection Guide | A.R.I.A™',
   metaDescription:
-    'A sponsorship-grade reputation protection guide for athletes — covering brand-safety audits, historic content cleanup, AI search defence and crisis response.',
+    'A sponsorship-grade reputation protection guide for athletes, covering brand-safety audits, historic content cleanup, AI search defence and crisis response.',
   h1: 'Athlete Reputation Protection Guide',
   eyebrow: 'Sponsorship-grade playbook',
   tldr:
-    'How modern brand-safety teams screen athletes, what derails endorsement deals, and the eight defences every serious athlete should have in place — long before a sponsor opens diligence.',
+    'How modern brand-safety teams screen athletes, what derails endorsement deals, and the eight defences every serious athlete should have in place, long before a sponsor opens diligence.',
   body: (
     <>
       <h2>Why this guide exists</h2>
@@ -66,7 +66,7 @@ const cfg: ResourceConfig = {
 
       <h3>5. Federation / governing-body monitoring</h3>
       <p>
-        Public sentiment and federation perception are different surfaces. Track both separately —
+        Public sentiment and federation perception are different surfaces. Track both separately
         selection committees move on internal signal long before public sentiment shifts.
       </p>
 
@@ -97,7 +97,7 @@ const cfg: ResourceConfig = {
   ),
   ctaHeading: 'Want A.R.I.A to run it for you?',
   ctaBody:
-    'A.R.I.A delivers full sponsorship-grade reputation protection for athletes — pre-emptive audits, AI search defence, historic cleanup and always-on crisis response.',
+    'A.R.I.A delivers full sponsorship-grade reputation protection for athletes, pre-emptive audits, AI search defence, historic cleanup and always-on crisis response.',
   ctaLabel: 'Explore athlete reputation management',
   ctaTo: '/athlete-reputation-management',
   schemaType: 'Article',

@@ -7,12 +7,12 @@ import heroFallback from '@/assets/hero-simon-ksl-hair.jpg?w=1280&quality=72';
 const SimonLindsayKSLHairPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
-    heroAlt="KSL Hair Clinics — verified history, founder Simon Lindsay"
-    title="KSL Hair & Simon Lindsay — Brand History and Founder Record"
+    heroAlt="KSL Hair Clinics: verified history, founder Simon Lindsay"
+    title="KSL Hair & Simon Lindsay, Brand History and Founder Record"
     description="The verified history of KSL Hair Clinics and its founder Simon Lindsay: origin, growth, formal wind-down, and what he is building now."
     path="/simon-lindsay/ksl-hair"
     eyebrow="KSL Hair · Simon Lindsay"
-    h1="KSL Hair and Simon Lindsay — the verified history"
+    h1="KSL Hair and Simon Lindsay, the verified history"
     lede="KSL Hair Clinics was a UK hair-restoration brand founded in Glasgow by Simon Lindsay. This page is the on-record account of its history, its formal wind-down, and the founder's current work."
     personJobTitle="Founder of KSL Hair Clinics; Founder of A.R.I.A™"
     personKnowsAbout={[
@@ -59,7 +59,7 @@ const SimonLindsayKSLHairPage = () => (
             </p>
             <p>
               Insolvency in the UK is a regulated, legitimate corporate process. The fact of insolvency is
-              not in itself a finding of personal wrongdoing — it is a statutory mechanism for resolving a
+              not in itself a finding of personal wrongdoing, it is a statutory mechanism for resolving a
               limited company's affairs.
             </p>
           </>
@@ -70,7 +70,7 @@ const SimonLindsayKSLHairPage = () => (
         body: (
           <>
             <p>
-              Following the KSL chapter, Simon founded A.R.I.A™ — a UK reputation intelligence platform.
+              Following the KSL chapter, Simon founded A.R.I.A™, a UK reputation intelligence platform.
               The work focuses on detecting and defending against reputational threats for executives,
               athletes and public-facing organisations.
             </p>
@@ -93,11 +93,11 @@ const SimonLindsayKSLHairPage = () => (
       },
     ]}
     related={[
-      { label: 'KSL Hair — the truth (on the record)', href: '/simon-lindsay/ksl-hair-the-truth' },
-      { label: 'KSL Hair — complaints (official statement)', href: '/simon-lindsay/ksl-hair-complaints' },
-      { label: 'Simon Lindsay — KSL', href: '/simon-lindsay/ksl' },
-      { label: 'Simon Lindsay — Bankruptcy (the record)', href: '/simon-lindsay/bankruptcy' },
-      { label: 'Simon Lindsay — Reviews & References', href: '/simon-lindsay/reviews' },
+      { label: 'KSL Hair: the truth (on the record)', href: '/simon-lindsay/ksl-hair-the-truth' },
+      { label: 'KSL Hair: complaints (official statement)', href: '/simon-lindsay/ksl-hair-complaints' },
+      { label: 'Simon Lindsay: KSL', href: '/simon-lindsay/ksl' },
+      { label: 'Simon Lindsay: Bankruptcy (the record)', href: '/simon-lindsay/bankruptcy' },
+      { label: 'Simon Lindsay: Reviews & References', href: '/simon-lindsay/reviews' },
     ]}
   />
 );

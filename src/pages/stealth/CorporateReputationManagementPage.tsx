@@ -4,15 +4,15 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/corporate-reputation-management',
-  title: 'Corporate Reputation Management — A.R.I.A™',
+  title: 'Corporate Reputation Management: A.R.I.A™',
   metaDescription:
-    'Corporate reputation management for companies, boards and brands. Threat detection, crisis defence, search suppression and AI narrative control — operator-delivered under NDA.',
+    'Corporate reputation management for companies, boards and brands. Threat detection, crisis defence, search suppression and AI narrative control, operator-delivered under NDA.',
   breadcrumbName: 'Corporate Reputation Management',
   serviceType: 'Corporate and brand reputation management',
   heroEyebrow: 'Corporate Reputation Management',
   h1: (
     <>
-      <span className="text-primary">Corporate reputation management</span> — protecting enterprise value at search speed.
+      <span className="text-primary">Corporate reputation management</span>: protecting enterprise value at search speed.
     </>
   ),
   heroSubhead:
@@ -20,16 +20,16 @@ const cfg: StealthPageConfig = {
   problem: {
     heading: 'For a company, reputation is balance-sheet risk.',
     body: [
-      'A hostile article, a Glassdoor pile-on, a regulatory headline or a viral customer complaint can move procurement decisions, partnerships, hiring and valuation — often faster than PR can respond.',
+      'A hostile article, a Glassdoor pile-on, a regulatory headline or a viral customer complaint can move procurement decisions, partnerships, hiring and valuation, often faster than PR can respond.',
       'Enterprise ORM platforms are built for review aggregation across locations; they were not designed for coordinated attacks, activist campaigns, or the AI answers buyers now trust before they ever visit your site.',
-      'A.R.I.A runs corporate reputation management as an intelligence operation: continuous threat detection, board-level risk scoring, search suppression, authority building and operator-led crisis response — all under NDA.',
+      'A.R.I.A runs corporate reputation management as an intelligence operation: continuous threat detection, board-level risk scoring, search suppression, authority building and operator-led crisis response, all under NDA.',
     ],
   },
   capabilities: [
     {
       icon: LineChart,
       title: 'Threat intelligence',
-      body: 'Continuous monitoring across Google, news, social, review platforms and other publicly accessible sources — with threats clustered to detect coordinated campaigns.',
+      body: 'Continuous monitoring across Google, news, social, review platforms and other publicly accessible sources, with threats clustered to detect coordinated campaigns.',
     },
     {
       icon: Building2,
@@ -39,7 +39,7 @@ const cfg: StealthPageConfig = {
     {
       icon: ShieldAlert,
       title: 'Crisis containment',
-      body: 'Operator-led response for live incidents — takedowns, escalation and message control to stop a story compounding.',
+      body: 'Operator-led response for live incidents, removal requests, escalation and message control to stop a story compounding.',
     },
   ],
   keywordClusters: [
@@ -81,7 +81,7 @@ const cfg: StealthPageConfig = {
   methodology: [
     { step: '01', title: 'Corporate audit', body: 'Full surface review across Google, news, review platforms, social and public-source mentions of the company and its leadership.' },
     { step: '02', title: 'Risk modelling', body: 'Threats scored 0–10 and clustered to distinguish noise from coordinated, board-level risk.' },
-    { step: '03', title: 'Defend the surface', body: 'Search suppression, takedowns and outdated-content requests to clear and control the corporate first page.' },
+    { step: '03', title: 'Defend the surface', body: 'Search suppression, removal requests and outdated-content requests to clear and control the corporate first page.' },
     { step: '04', title: 'Authority build', body: 'Structured brand and leadership content engineered to outrank threats and be cited correctly by AI assistants.' },
     { step: '05', title: 'Standing watch', body: 'Continuous monitoring with operator escalation on anything scored ≥7 and a scheduled board briefing.' },
   ],
@@ -90,7 +90,7 @@ const cfg: StealthPageConfig = {
     rows: [
       { feature: 'Review monitoring dashboard', competitor: true, aria: true },
       { feature: 'Coordinated-attack detection', competitor: false, aria: true },
-      { feature: 'Search suppression & takedowns', competitor: 'Partial', aria: true },
+      { feature: 'Search suppression & removal requests', competitor: 'Partial', aria: true },
       { feature: 'AI / LLM narrative control', competitor: false, aria: true },
       { feature: 'Operator-led crisis response', competitor: false, aria: true },
       { feature: 'Board-level threat scoring 0–10', competitor: false, aria: true },
@@ -100,7 +100,7 @@ const cfg: StealthPageConfig = {
   faqs: [
     {
       q: 'What is corporate reputation management?',
-      a: 'It is the ongoing protection of how a company, its brands and its leadership are perceived across search and AI — combining threat detection, search suppression, authority content and crisis response.',
+      a: 'It is the ongoing protection of how a company, its brands and its leadership are perceived across search and AI, combining threat detection, search suppression, authority content and crisis response.',
     },
     {
       q: 'How is A.R.I.A different from an enterprise ORM platform?',
@@ -108,7 +108,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'Can you handle a live corporate crisis?',
-      a: 'Yes. Our operators run live incident response — takedowns, escalation, message control and search containment — to stop a story compounding across channels.',
+      a: 'Yes. Our operators run live incident response, removal requests, escalation, message control and search containment, to stop a story compounding across channels.',
     },
     {
       q: 'Do you protect executives as well as the brand?',

@@ -14,7 +14,7 @@ const CHECKLIST = [
     'A documented prompt set tested across ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews.',
     'Citation map showing the top 20 sources the models actually use.',
     'Long-form, structurally rich GEO content on at least three high-priority topics.',
-    'Hallucination log — known false claims by model, with assigned source-correction owner.',
+    'Hallucination log: known false claims by model, with assigned source-correction owner.',
   ]},
   { group: 'Search-surface hygiene', items: [
     'Top 20 Google results audited and graded for sentiment, accuracy and removal viability.',
@@ -40,7 +40,7 @@ const cfg: ResourceConfig = {
   h1: 'AI Reputation Readiness Checklist',
   eyebrow: '20-point checklist',
   tldr:
-    'Twenty checks across four domains — entity, AI search, search-surface hygiene and defence. If you can confidently tick every item, you are AI-reputation ready. If not, each gap is the next thing to fix.',
+    'Twenty checks across four domains, entity, AI search, search-surface hygiene and defence. If you can confidently tick every item, you are AI-reputation ready. If not, each gap is the next thing to fix.',
   body: (
     <>
       <h2>Who this checklist is for</h2>
@@ -63,7 +63,7 @@ const cfg: ResourceConfig = {
       <h2>How to use it</h2>
       <p>
         Score honestly. Anything you can’t evidence with a screenshot, file or live URL counts as a
-        miss. Then sequence the misses by leverage — entity and AI-search items typically unlock the
+        miss. Then sequence the misses by leverage, entity and AI-search items typically unlock the
         most downstream protection, followed by search-surface hygiene and finally defence
         infrastructure.
       </p>
@@ -75,7 +75,7 @@ const cfg: ResourceConfig = {
   ),
   ctaHeading: 'Want this run for you?',
   ctaBody:
-    'The A.R.I.A audit runs all 20 checks against live data, grades the evidence and delivers a prioritised plan — typically inside 10 working days.',
+    'The A.R.I.A audit runs all 20 checks against live data, grades the evidence and delivers a prioritised plan, typically inside 10 working days.',
   ctaLabel: 'Request AI reputation management',
   ctaTo: '/ai-reputation-management',
   schemaType: 'HowTo',

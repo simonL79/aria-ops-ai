@@ -9,8 +9,8 @@ const TERMS: { term: string; slug: string; definition: string }[] = [
   { term: 'Citation', slug: 'citation', definition: 'The underlying source URL an LLM references when constructing an answer; influences both inclusion and ranking inside AI surfaces.' },
   { term: 'Citation Map', slug: 'citation-map', definition: 'A documented inventory of the sources most weighted by AI surfaces when describing a given entity or topic.' },
   { term: 'Coordinated Inauthentic Behaviour', slug: 'coordinated-inauthentic-behaviour', definition: 'A pattern of coordinated activity (review-bombing, sockpuppets, brigading) designed to manipulate sentiment signals.' },
-  { term: 'Defamation Pre-Action', slug: 'defamation-pre-action', definition: 'Formal legal correspondence (typically under UK pre-action protocols) issued before defamation proceedings; often resolves takedown without court action.' },
-  { term: 'Entity', slug: 'entity', definition: 'A resolvable real-world subject — person, organisation, brand — represented across schema, Wikipedia, Wikidata and search engines as a single canonical record.' },
+  { term: 'Defamation Pre-Action', slug: 'defamation-pre-action', definition: 'Formal legal correspondence (typically under UK pre-action protocols) issued before defamation proceedings; sometimes resolves a dispute without court action.' },
+  { term: 'Entity', slug: 'entity', definition: 'A resolvable real-world subject: person, organisation, brand, represented across schema, Wikipedia, Wikidata and search engines as a single canonical record.' },
   { term: 'Entity Engineering', slug: 'entity-engineering', definition: 'The deliberate alignment of schema, Wikidata, Crunchbase, LinkedIn and official surfaces so an entity is recognised consistently across AI and search.' },
   { term: 'Generative Engine Optimisation (GEO)', slug: 'geo', definition: 'Optimisation of content and entity signals so generative AI surfaces describe, cite and select the subject correctly.' },
   { term: 'Grounding', slug: 'grounding', definition: 'The practice (especially in Gemini) of tying an LLM answer to verifiable web sources, exposing those sources alongside the answer.' },
@@ -18,10 +18,10 @@ const TERMS: { term: string; slug: string; definition: string }[] = [
   { term: 'Hallucination Log', slug: 'hallucination-log', definition: 'A maintained record of known false claims made by LLMs about an entity, with assigned source-correction owners.' },
   { term: 'Knowledge Graph', slug: 'knowledge-graph', definition: 'A search engine’s internal structured representation of entities and their relationships; powers knowledge panels and AI grounding.' },
   { term: 'Knowledge Panel', slug: 'knowledge-panel', definition: 'The structured entity card Google shows alongside results; verifiable, claimable and a critical AI-search input.' },
-  { term: 'LLM', slug: 'llm', definition: 'Large Language Model — generative AI systems like GPT, Gemini, Claude, Llama that produce conversational answers.' },
+  { term: 'LLM', slug: 'llm', definition: 'Large Language Model: generative AI systems like GPT, Gemini, Claude, Llama that produce conversational answers.' },
   { term: 'LLM Reputation Management', slug: 'llm-reputation-management', definition: 'Operator-led practice of measuring, correcting and influencing how LLMs describe a given entity.' },
   { term: 'llms.txt', slug: 'llms-txt', definition: 'A site-root file describing canonical content, entities and structure to crawling LLMs; analogue of robots.txt for AI surfaces.' },
-  { term: 'Negative SEO', slug: 'negative-seo', definition: 'Deliberate techniques used by adversaries to damage a target’s search visibility — increasingly extended to AI-surface manipulation.' },
+  { term: 'Negative SEO', slug: 'negative-seo', definition: 'Deliberate techniques used by adversaries to damage a target’s search visibility, increasingly extended to AI-surface manipulation.' },
   { term: 'Outdated Content Tool', slug: 'outdated-content-tool', definition: 'Google’s self-serve tool for requesting refresh or removal of stale cached pages and snippets.' },
   { term: 'Prompt Set', slug: 'prompt-set', definition: 'A fixed list of standardised questions used to benchmark LLM outputs about an entity over time and across surfaces.' },
   { term: 'Push-Down', slug: 'push-down', definition: 'SEO suppression technique that displaces negative URLs from page one through engineered authoritative content.' },
@@ -33,7 +33,7 @@ const TERMS: { term: string; slug: string; definition: string }[] = [
   { term: 'Sentiment Trajectory', slug: 'sentiment-trajectory', definition: 'The direction-of-travel of sentiment about an entity over time across measured surfaces; more useful than a snapshot score.' },
   { term: 'Source-Correction', slug: 'source-correction', definition: 'Operator-led intervention to correct or replace the underlying source an LLM is using to generate a false or damaging output.' },
   { term: 'Stealth Page', slug: 'stealth-page', definition: 'Search- and LLM-discoverable page intentionally kept out of primary navigation to target a specific keyword cluster without diluting headline positioning.' },
-  { term: 'Structured Data Reputation', slug: 'structured-data-reputation', definition: 'The reputational signal carried by machine-readable schema and structured data — increasingly the primary input to AI search.' },
+  { term: 'Structured Data Reputation', slug: 'structured-data-reputation', definition: 'The reputational signal carried by machine-readable schema and structured data, increasingly the primary input to AI search.' },
   { term: 'Suppression', slug: 'suppression', definition: 'The combined legal, platform, SEO and AI-search work that reduces or eliminates the visibility of a damaging result.' },
   { term: 'Threat Actor', slug: 'threat-actor', definition: 'An identified individual or group running coordinated reputation-damaging activity against an entity.' },
   { term: 'Threat Cluster', slug: 'threat-cluster', definition: 'A graph of accounts, sources and URLs identified as operating coordinately against an entity.' },
@@ -50,7 +50,7 @@ const cfg: ResourceConfig = {
   h1: 'AI Search Visibility Glossary',
   eyebrow: 'Working glossary',
   tldr:
-    'A working glossary of the AI-era reputation vocabulary — AI search, GEO, AEO, entity engineering, LLM reputation, source-correction and more. Definitions used by A.R.I.A operators.',
+    'A working glossary of the AI-era reputation vocabulary, AI search, GEO, AEO, entity engineering, LLM reputation, source-correction and more. Definitions used by A.R.I.A operators.',
   body: (
     <>
       <h2>How to use this glossary</h2>
@@ -72,7 +72,7 @@ const cfg: ResourceConfig = {
   ),
   ctaHeading: 'Want A.R.I.A to engineer this for you?',
   ctaBody:
-    'A.R.I.A runs full AI search visibility programmes — entity engineering, GEO content, source-influence and LLM-output correction — for founders, athletes and brands.',
+    'A.R.I.A runs full AI search visibility programmes, entity engineering, GEO content, source-influence and LLM-output correction, for founders, athletes and brands.',
   ctaLabel: 'Explore AI search visibility',
   ctaTo: '/ai-search-visibility',
   schemaType: 'DefinedTermSet',

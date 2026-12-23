@@ -5,7 +5,7 @@ import searchBlogTool from "./tools/search-blog";
 
 // The OAuth issuer must be the direct Supabase host, built from the project ref
 // (inlined at build time, so this stays import-safe). Never derive it from
-// SUPABASE_URL — a proxied host fails RFC 8414 issuer matching.
+// SUPABASE_URL - a proxied host fails RFC 8414 issuer matching.
 const projectRef = import.meta.env.VITE_SUPABASE_PROJECT_ID ?? "project-ref-unset";
 
 export default defineMcp({

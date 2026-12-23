@@ -5,7 +5,7 @@ const cfg: ResourceConfig = {
   path: '/resources/founder-reputation-risk-report',
   title: 'Founder Reputation Risk Report Template | A.R.I.A™',
   metaDescription:
-    'A founder reputation risk report template — the exact framework VC and M&A diligence teams use to surface founder reputation risk. Free framework.',
+    'A founder reputation risk report template, the exact framework VC and M&A diligence teams use to surface founder reputation risk. Free framework.',
   h1: 'Founder Reputation Risk Report',
   eyebrow: 'Investor-grade framework',
   tldr:
@@ -16,7 +16,7 @@ const cfg: ResourceConfig = {
       <p>
         Founder reputation now decides whether a round closes, a deal completes, or an enterprise
         procurement clears. Diligence teams across VC, PE and M&A increasingly start with an
-        AI-assisted reputation screen — and the founder is the first thing they screen. This report
+        AI-assisted reputation screen: and the founder is the first thing they screen. This report
         gives founders the same framework so they can run it on themselves before someone else does.
       </p>
 
@@ -26,7 +26,7 @@ const cfg: ResourceConfig = {
       <p>
         Every prior company, dissolved entity, prior trading name, director history and registered
         address mapped. Anything an automated entity-graph would surface in a diligence run is here
-        — confirmed, contextualised, or scheduled for cleanup.
+confirmed, contextualised, or scheduled for cleanup.
       </p>
 
       <h3>2. Search-surface exposure</h3>
@@ -65,7 +65,7 @@ const cfg: ResourceConfig = {
 
       <h2>The expensive failure mode</h2>
       <p>
-        The most common — and most expensive — failure mode is finding a problem during diligence
+        The most common: and most expensive, failure mode is finding a problem during diligence
         rather than before it. Cleanup inside a live deal is reactive, time-pressured and 5–10×
         the cost of pre-emptive work. The point of this report is to make that scenario impossible.
       </p>
@@ -73,7 +73,7 @@ const cfg: ResourceConfig = {
   ),
   ctaHeading: 'Want A.R.I.A to run it for you?',
   ctaBody:
-    'A.R.I.A delivers a full investor-grade founder reputation risk report as part of the founder reputation protection engagement — and updates it monthly so it stays current.',
+    'A.R.I.A delivers a full investor-grade founder reputation risk report as part of the founder reputation protection engagement, and updates it monthly so it stays current.',
   ctaLabel: 'Explore founder reputation protection',
   ctaTo: '/founder-reputation-protection',
   schemaType: 'Article',

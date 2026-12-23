@@ -38,7 +38,7 @@ export function NewsletterSignup({
       const { error } = await db.from("content_leads").insert(parsed.data);
       if (error) throw error;
       setEmail("");
-      toast.success("Subscribed — briefings inbound.");
+      toast.success("Subscribed: briefings inbound.");
     } catch {
       toast.error("Could not subscribe. Please try again.");
     } finally {

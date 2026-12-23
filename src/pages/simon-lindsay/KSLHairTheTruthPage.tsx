@@ -7,12 +7,12 @@ import heroFallback from '@/assets/hero-simon-ksl-hair-the-truth.jpg?w=1280&qual
 const SimonLindsayKSLHairTheTruthPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
-    heroAlt="KSL Hair — the truth: verified, on-record account from founder Simon Lindsay"
-    title="KSL Hair — The Truth | Verified Record, Founder Simon Lindsay"
-    description="KSL Hair — the truth, on the record. Verified history of KSL Hair Clinics, the formal UK insolvency wind-down, how complaints are handled, and a direct response to the 'KSL Hair The Truth' Facebook page (inactive since 2021)."
+    heroAlt="KSL Hair: the truth: verified, on-record account from founder Simon Lindsay"
+    title="KSL Hair: The Truth | Verified Record, Founder Simon Lindsay"
+    description="KSL Hair: the truth, on the record. Verified history of KSL Hair Clinics, the formal UK insolvency wind-down, how complaints are handled, and a direct response to the 'KSL Hair The Truth' Facebook page (inactive since 2021)."
     path="/simon-lindsay/ksl-hair-the-truth"
     eyebrow="KSL Hair · The Truth"
-    h1="KSL Hair — the truth, on the record"
+    h1="KSL Hair: the truth, on the record"
     lede="This is the verified, on-record account of KSL Hair Clinics and its founder Simon Lindsay: what KSL was, how it wound down through formal UK insolvency, how historical complaints are routed today, and a direct response to the 'KSL Hair The Truth' Facebook page that has been inactive since 2021."
     personJobTitle="Founder of KSL Hair Clinics (former); Founder of A.R.I.A™"
     personKnowsAbout={[
@@ -36,7 +36,7 @@ const SimonLindsayKSLHairTheTruthPage = () => (
               company or its founder.
             </p>
             <p>
-              This page is published by Simon Lindsay — the founder of KSL Hair Clinics — under his real
+              This page is published by Simon Lindsay, the founder of KSL Hair Clinics, under his real
               name, with a real contact route, and is updated as the position changes.
             </p>
           </>
@@ -56,13 +56,13 @@ const SimonLindsayKSLHairTheTruthPage = () => (
         ),
       },
       {
-        heading: 'The formal wind-down — the truth',
+        heading: 'The formal wind-down: the truth',
         body: (
           <>
             <p>
               The KSL Hair trading entity entered formal UK insolvency procedures conducted by licensed UK
               insolvency practitioners under the Insolvency Act 1986. From the date of insolvency the
-              appointed insolvency practitioner — not the former director — became the correct point of
+              appointed insolvency practitioner, not the former director, became the correct point of
               contact for creditor and customer claims.
             </p>
             <p>
@@ -78,14 +78,14 @@ const SimonLindsayKSLHairTheTruthPage = () => (
           <>
             <p>
               Former customers with outstanding claims should refer those claims through the published
-              insolvency process — that is the legitimate UK statutory route. Good-faith messages sent
+              insolvency process: that is the legitimate UK statutory route. Good-faith messages sent
               through the contact form on ariaops.co.uk are read by Simon personally and signposted to the
               correct insolvency or regulatory route, within the limits of what a former director can
               lawfully discuss after insolvency.
             </p>
             <p>
               Defamatory content, impersonation, or knowingly false statements are addressed through the
-              UK Defamation Act 2013, UK GDPR Article 17 erasure requests, and platform-level reporting —
+              UK Defamation Act 2013, UK GDPR Article 17 erasure requests, and platform-level reporting
               the same legitimate routes A.R.I.A™ operates for its retained clients.
             </p>
           </>
@@ -114,7 +114,7 @@ const SimonLindsayKSLHairTheTruthPage = () => (
         body: (
           <>
             <p>
-              After KSL, Simon founded A.R.I.A™ — a UK reputation intelligence platform headquartered in
+              After KSL, Simon founded A.R.I.A™, a UK reputation intelligence platform headquartered in
               Glasgow. The work focuses on detecting and defending against reputational threats for
               executives, athletes, and public-facing organisations, using OSINT, narrative defence, and UK
               legal frameworks.
@@ -142,11 +142,11 @@ const SimonLindsayKSLHairTheTruthPage = () => (
       },
     ]}
     related={[
-      { label: 'KSL Hair — full history', href: '/simon-lindsay/ksl-hair' },
-      { label: 'KSL Hair — complaints (official statement)', href: '/simon-lindsay/ksl-hair-complaints' },
-      { label: 'Simon Lindsay & KSL — founder record', href: '/simon-lindsay/ksl' },
-      { label: 'Simon Lindsay — Bankruptcy (the record)', href: '/simon-lindsay/bankruptcy' },
-      { label: 'Simon Lindsay — Reviews & References', href: '/simon-lindsay/reviews' },
+      { label: 'KSL Hair: full history', href: '/simon-lindsay/ksl-hair' },
+      { label: 'KSL Hair: complaints (official statement)', href: '/simon-lindsay/ksl-hair-complaints' },
+      { label: 'Simon Lindsay & KSL: founder record', href: '/simon-lindsay/ksl' },
+      { label: 'Simon Lindsay: Bankruptcy (the record)', href: '/simon-lindsay/bankruptcy' },
+      { label: 'Simon Lindsay: Reviews & References', href: '/simon-lindsay/reviews' },
       { label: 'Online Impersonation (UK)', href: '/services/online-impersonation-uk' },
     ]}
   />

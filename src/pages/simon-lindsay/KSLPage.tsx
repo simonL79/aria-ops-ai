@@ -7,14 +7,14 @@ import heroFallback from '@/assets/hero-simon-ksl.jpg?w=1280&quality=72';
 const SimonLindsayKSLPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
-    heroAlt="Simon Lindsay — KSL founder profile, Glasgow"
-    title="Simon Lindsay & KSL — Founder Profile, Trading History, Current Work"
+    heroAlt="Simon Lindsay: KSL founder profile, Glasgow"
+    title="Simon Lindsay & KSL: Founder Profile, Trading History, Current Work"
     description="Authoritative profile of Simon Lindsay and his association with KSL: founder background, trading history of KSL Hair Clinics, and his current work building A.R.I.A™ reputation intelligence."
     path="/simon-lindsay/ksl"
     eyebrow="Simon Lindsay · KSL"
-    h1="Simon Lindsay and KSL — the official record"
+    h1="Simon Lindsay and KSL: the official record"
     lede="Simon Lindsay is the entrepreneur who founded KSL Hair Clinics in Glasgow and now leads A.R.I.A™, a UK reputation intelligence platform. This page sets out the verified record: who he is, what KSL was, and what he does today."
-    personJobTitle="Founder, A.R.I.A™ — formerly founder of KSL Hair Clinics"
+    personJobTitle="Founder, A.R.I.A™, formerly founder of KSL Hair Clinics"
     personKnowsAbout={[
       'KSL Hair Clinics',
       'Hair restoration industry',
@@ -64,7 +64,7 @@ const SimonLindsayKSLPage = () => (
           <>
             <p>
               Today Simon leads A.R.I.A™ from Glasgow. The work focuses on detecting and defending against
-              reputational threats — defamation, impersonation, hostile-campaign clusters — at machine speed,
+              reputational threats: defamation, impersonation, hostile-campaign clusters, at machine speed,
               using a combination of OSINT, narrative defence, and UK legal frameworks.
             </p>
             <p>
@@ -86,15 +86,15 @@ const SimonLindsayKSLPage = () => (
       },
       {
         q: 'How can I contact Simon Lindsay directly?',
-        a: 'Use the contact form on ariaops.co.uk. Briefs are reviewed personally and responded to within one business day.',
+        a: 'Use the contact form on ariaops.co.uk. Briefs are reviewed personally.',
       },
     ]}
     related={[
-      { label: 'KSL Hair — the truth (on the record)', href: '/simon-lindsay/ksl-hair-the-truth' },
-      { label: 'Simon Lindsay — Glasgow', href: '/simon-lindsay/glasgow' },
-      { label: 'Simon Lindsay — KSL Hair (history)', href: '/simon-lindsay/ksl-hair' },
-      { label: 'Simon Lindsay — Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
-      { label: 'Simon Lindsay — Entrepreneur', href: '/simon-lindsay/entrepreneur' },
+      { label: 'KSL Hair: the truth (on the record)', href: '/simon-lindsay/ksl-hair-the-truth' },
+      { label: 'Simon Lindsay: Glasgow', href: '/simon-lindsay/glasgow' },
+      { label: 'Simon Lindsay: KSL Hair (history)', href: '/simon-lindsay/ksl-hair' },
+      { label: 'Simon Lindsay: Reputation Intelligence', href: '/simon-lindsay/reputation-intelligence' },
+      { label: 'Simon Lindsay: Entrepreneur', href: '/simon-lindsay/entrepreneur' },
     ]}
   />
 );

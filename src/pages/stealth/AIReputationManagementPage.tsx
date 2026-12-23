@@ -4,9 +4,9 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/ai-reputation-management',
-  title: 'AI Reputation Management — A.R.I.A™',
+  title: 'AI Reputation Management: A.R.I.A™',
   metaDescription:
-    'AI reputation management, monitoring, defence and repair. A.R.I.A protects how Google, ChatGPT, Gemini and Perplexity describe you — and changes the answer when needed.',
+    'AI reputation management, monitoring, defence and repair. A.R.I.A protects how Google, ChatGPT, Gemini and Perplexity describe you, and changes the answer when needed.',
   breadcrumbName: 'AI Reputation Management',
   serviceType: 'AI-native reputation management and defence',
   heroEyebrow: 'AI Reputation Management',
@@ -16,13 +16,13 @@ const cfg: StealthPageConfig = {
     </>
   ),
   heroSubhead:
-    'AI reputation intelligence, monitoring and repair across the human web and the LLM web. A.R.I.A doesn\'t just track what AI says about you — we change it.',
+    'AI reputation intelligence, monitoring and repair across the human web and the LLM web. A.R.I.A doesn\'t just track what AI says about you, we change it.',
   problem: {
     heading: 'Monitoring is not defence.',
     body: [
-      'A new wave of AI visibility platforms can now tell you what ChatGPT, Gemini and Perplexity are saying about you. That\'s useful — but it\'s the equivalent of a smoke alarm. It does not put the fire out.',
+      'A new wave of AI visibility platforms can now tell you what ChatGPT, Gemini and Perplexity are saying about you. That\'s useful: but it\'s the equivalent of a smoke alarm. It does not put the fire out.',
       'When a hostile narrative is being repeated inside an LLM\'s answer, the cost is no longer "lost SEO traffic". It\'s lost deals, lost partnerships, lost trust before a human ever clicks a link. The window between detection and damage is collapsing.',
-      'A.R.I.A is built for the next layer: AI-powered reputation management that operates as defence — detecting threats, classifying them, suppressing them, and reshaping the open-web context AI systems learn from.',
+      'A.R.I.A is built for the next layer: AI-powered reputation management that operates as defence, detecting threats, classifying them, suppressing them, and reshaping the open-web context AI systems learn from.',
     ],
   },
   capabilities: [
@@ -39,7 +39,7 @@ const cfg: StealthPageConfig = {
     {
       icon: Brain,
       title: 'Reshape',
-      body: 'AI narrative control — publishing structured, machine-readable authority content so LLMs ingest accurate context and answer the credibility question in your favour.',
+      body: 'AI narrative control: publishing structured, machine-readable authority content so LLMs ingest accurate context and answer the credibility question in your favour.',
     },
   ],
   keywordClusters: [
@@ -108,7 +108,7 @@ const cfg: StealthPageConfig = {
   faqs: [
     {
       q: 'What is AI reputation management?',
-      a: 'AI reputation management is the discipline of monitoring, defending and reshaping how AI systems — Google AI Overviews, ChatGPT, Gemini, Perplexity, Copilot — describe a person, brand or business. It extends classical online reputation management into the LLM and agentic web.',
+      a: 'AI reputation management is the discipline of monitoring, defending and reshaping how AI systems, Google AI Overviews, ChatGPT, Gemini, Perplexity, Copilot, describe a person, brand or business. It extends classical online reputation management into the LLM and agentic web.',
     },
     {
       q: 'How is this different from an AI visibility tool like Otterly, Peec or Scrunch?',
@@ -116,11 +116,11 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'How fast does AI reputation repair take?',
-      a: 'Initial detection and suppression actions start within 48 hours. LLM-visible change typically lands within 30–90 days as authority assets are crawled and indexed by the models\' training and retrieval layers.',
+      a: 'Initial detection work begins once the engagement is agreed. Changes in AI answers depend on when each model re-crawls or retrains, which is outside our control, so we do not promise a timescale.',
     },
     {
       q: 'Do you guarantee removal of negative content?',
-      a: 'No reputable provider can guarantee removal — anyone who does is misleading you. We pursue every viable legal, platform and SEO pathway and operate to evidence-based suppression standards.',
+      a: 'No reputable provider can guarantee removal, anyone who does is misleading you. We pursue every viable legal, platform and SEO pathway and operate to evidence-based suppression standards.',
     },
     {
       q: 'Who is this for?',

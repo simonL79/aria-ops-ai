@@ -4,7 +4,7 @@ import StealthLandingPage, { type StealthPageConfig } from './StealthLandingPage
 
 const cfg: StealthPageConfig = {
   path: '/executive-reputation-protection',
-  title: 'Executive Reputation Protection — A.R.I.A™',
+  title: 'Executive Reputation Protection: A.R.I.A™',
   metaDescription:
     'Reputation protection for founders, executives, athletes, public figures and their families. Privacy, doxxing defence, AI narrative control. Operator-delivered under NDA.',
   breadcrumbName: 'Executive Reputation Protection',
@@ -12,11 +12,11 @@ const cfg: StealthPageConfig = {
   heroEyebrow: 'Executive & Public-Figure Protection',
   h1: (
     <>
-      <span className="text-primary">Executive reputation protection</span> — for the people whose name is the asset.
+      <span className="text-primary">Executive reputation protection</span>: for the people whose name is the asset.
     </>
   ),
   heroSubhead:
-    'Personal reputation management for founders, executives, athletes, celebrities and public figures. Online protection, privacy, doxxing defence and AI narrative control — including family scope.',
+    'Personal reputation management for founders, executives, athletes, celebrities and public figures. Online protection, privacy, doxxing defence and AI narrative control, including family scope.',
   problem: {
     heading: 'When your name is the asset, every attack is commercial.',
     body: [
@@ -29,7 +29,7 @@ const cfg: StealthPageConfig = {
     {
       icon: UserCheck,
       title: 'Individual-first',
-      body: 'Engagement scoped to the person — founder, executive, athlete, public figure — not a brand template. Family members brought into scope where required.',
+      body: 'Engagement scoped to the person, founder, executive, athlete, public figure, not a brand template. Family members brought into scope where required.',
     },
     {
       icon: Lock,
@@ -39,7 +39,7 @@ const cfg: StealthPageConfig = {
     {
       icon: Users,
       title: 'AI narrative defence',
-      body: 'Active control of how ChatGPT, Gemini and Perplexity describe you and your work — critical when the next investor, board or buyer asks AI first.',
+      body: 'Active control of how ChatGPT, Gemini and Perplexity describe you and your work, critical when the next investor, board or buyer asks AI first.',
     },
   ],
   keywordClusters: [
@@ -85,7 +85,7 @@ const cfg: StealthPageConfig = {
   methodology: [
     { step: '01', title: 'Confidential audit', body: 'Full surface review across Google, LLMs, social, data brokers and public-source mentions of the principal and immediate family.' },
     { step: '02', title: 'Risk modelling', body: 'Threats scored 0–10 against personal, commercial and physical-safety dimensions.' },
-    { step: '03', title: 'Privacy lockdown', body: 'Data-broker removal, doxxing-vector closure, account hardening and personal-information takedown sweeps.' },
+    { step: '03', title: 'Privacy lockdown', body: 'Data-broker removal, doxxing-vector closure, account hardening and personal-information removal requests.' },
     { step: '04', title: 'Narrative defence', body: 'Authority content engineered to outrank hostile pages and to be cited correctly by AI assistants.' },
     { step: '05', title: 'Ongoing watch', body: 'Continuous monitoring with operator escalation on anything scored ≥7. Quarterly principal briefing.' },
   ],
@@ -105,11 +105,11 @@ const cfg: StealthPageConfig = {
   faqs: [
     {
       q: 'Who is executive reputation protection for?',
-      a: 'Founders pre-raise or pre-exit, executives in high-visibility roles, professional athletes, public figures, board members and family offices — anyone whose individual reputation carries direct commercial weight.',
+      a: 'Founders pre-raise or pre-exit, executives in high-visibility roles, professional athletes, public figures, board members and family offices, anyone whose individual reputation carries direct commercial weight.',
     },
     {
       q: 'Do you include family members?',
-      a: 'Yes. Where the principal\'s exposure extends to spouses, children or close relatives — common in athlete, public-figure and high-net-worth cases — scope is extended under the same NDA.',
+      a: 'Yes. Where the principal\'s exposure extends to spouses, children or close relatives, common in athlete, public-figure and high-net-worth cases, scope is extended under the same NDA.',
     },
     {
       q: 'How is this different from BrandYourself or ReputationDefender?',
@@ -117,7 +117,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'Can you protect against doxxing and online harassment?',
-      a: 'Yes. We close doxxing vectors (data brokers, exposed PII, account leakage), escalate platform takedowns, coordinate with law-enforcement where appropriate, and harden personal digital identity.',
+      a: 'Yes. We close doxxing vectors (data brokers, exposed PII, account leakage), escalate platform removal requests, coordinate with law-enforcement where appropriate, and harden personal digital identity.',
     },
     {
       q: 'Is engagement confidential?',
@@ -125,7 +125,7 @@ const cfg: StealthPageConfig = {
     },
     {
       q: 'How fast can you start?',
-      a: 'Confidential audit within 48 hours of NDA execution. Active defence engaged within the same week for ≥7 severity cases.',
+      a: 'A confidential audit follows once an NDA is in place. Timing depends on the case and is agreed with you at the start, with higher-severity cases prioritised.',
     },
   ],
   relatedLinks: [

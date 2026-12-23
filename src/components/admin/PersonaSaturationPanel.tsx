@@ -177,7 +177,7 @@ const PersonaSaturationPanel = () => {
         <div>
           <h2 className="text-3xl font-bold text-white flex items-center gap-3">
             <Radar className="h-8 w-8 text-corporate-accent" />
-            A.R.I.A vX™ — Perception Intelligence & Saturation Engine
+            A.R.I.A vX™, Perception Intelligence & Saturation Engine
           </h2>
           <p className="text-gray-300 mt-1">
             Advanced perception intelligence deployment with live data integration

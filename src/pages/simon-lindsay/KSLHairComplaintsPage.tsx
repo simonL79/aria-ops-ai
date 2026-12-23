@@ -7,12 +7,12 @@ import heroFallback from '@/assets/hero-simon-ksl-hair-complaints.jpg?w=1280&qua
 const SimonLindsayKSLHairComplaintsPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
-    heroAlt="KSL Hair complaints — official statement and resolution routes"
-    title="KSL Hair Complaints — Official Statement & Resolution Routes"
+    heroAlt="KSL Hair complaints: official statement and resolution routes"
+    title="KSL Hair Complaints: Official Statement & Resolution Routes"
     description="Official statement on historical KSL Hair complaints, the formal UK insolvency wind-down, and the routes available to former customers seeking resolution."
     path="/simon-lindsay/ksl-hair-complaints"
     eyebrow="KSL Hair · Complaints"
-    h1="KSL Hair complaints — the official statement"
+    h1="KSL Hair complaints: the official statement"
     lede="KSL Hair Clinics ceased trading through formal UK insolvency procedures. This page is the on-record account of how complaints were handled, what routes remain open to former customers, and how Simon Lindsay engages with people who reach out today."
     personJobTitle="Founder of KSL Hair Clinics (former); Founder of A.R.I.A™"
     personKnowsAbout={[
@@ -43,7 +43,7 @@ const SimonLindsayKSLHairComplaintsPage = () => (
             <p>
               KSL Hair entered formal UK insolvency procedures conducted by licensed UK insolvency
               practitioners under the Insolvency Act 1986. From the date of insolvency, the appointed
-              insolvency practitioner — not the former director — became the correct point of contact for
+              insolvency practitioner: not the former director, became the correct point of contact for
               creditor and customer claims.
             </p>
             <p>
@@ -65,7 +65,7 @@ const SimonLindsayKSLHairComplaintsPage = () => (
             </p>
             <p>
               Where third-party content is defamatory, impersonating Simon, or knowingly false, it is
-              addressed through the UK Defamation Act 2013, UK GDPR Article 17 and platform reporting —
+              addressed through the UK Defamation Act 2013, UK GDPR Article 17 and platform reporting
               the same legitimate routes A.R.I.A™ operates for its clients.
             </p>
           </>
@@ -83,13 +83,13 @@ const SimonLindsayKSLHairComplaintsPage = () => (
       },
       {
         q: 'How is defamatory or impersonating content handled?',
-        a: 'Through UK Defamation Act 2013, UK GDPR Article 17 erasure requests, and platform-level reporting — the same legitimate routes A.R.I.A™ operates for its clients.',
+        a: 'Through UK Defamation Act 2013, UK GDPR Article 17 erasure requests, and platform-level reporting, the same legitimate routes A.R.I.A™ operates for its clients.',
       },
     ]}
     related={[
-      { label: 'KSL Hair — the truth (on the record)', href: '/simon-lindsay/ksl-hair-the-truth' },
-      { label: 'KSL Hair — full history', href: '/simon-lindsay/ksl-hair' },
-      { label: 'Simon Lindsay — Reviews & References', href: '/simon-lindsay/reviews' },
+      { label: 'KSL Hair: the truth (on the record)', href: '/simon-lindsay/ksl-hair-the-truth' },
+      { label: 'KSL Hair: full history', href: '/simon-lindsay/ksl-hair' },
+      { label: 'Simon Lindsay: Reviews & References', href: '/simon-lindsay/reviews' },
       { label: 'Online Impersonation (UK)', href: '/services/online-impersonation-uk' },
       { label: 'Remove Google Reviews (UK)', href: '/services/remove-google-reviews' },
     ]}

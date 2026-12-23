@@ -26,7 +26,7 @@ const leadSchema = z.object({
 });
 
 const URGENCY_OPTIONS = [
-  'Live now — story is breaking',
+  'Live now: story is breaking',
   'Escalating within 24–48h',
   'Anticipated / preparing',
   'Ongoing issue',

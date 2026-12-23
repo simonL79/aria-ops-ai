@@ -53,7 +53,7 @@ const AINewsFeedSection = () => {
             AI intelligence feed
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Real-time coverage from AI Business — informing, educating & connecting the global AI community.
+            Real-time coverage from AI Business, informing, educating & connecting the global AI community.
           </p>
         </div>
 
@@ -110,7 +110,7 @@ const AINewsFeedSection = () => {
         )}
 
         <p className="text-center text-[11px] text-muted-foreground/50 mt-10">
-          Powered by AI Business — aibusiness.com
+          Powered by AI Business: aibusiness.com
         </p>
       </div>
     </section>

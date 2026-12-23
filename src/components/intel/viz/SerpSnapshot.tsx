@@ -17,7 +17,7 @@ interface SerpSnapshotProps {
 }
 
 const DEFAULT: SerpResult[] = [
-  { position: 1, title: "Official profile — verified", url: "example.com/profile", sentiment: "positive", snippet: "Authoritative owned property ranking first." },
+  { position: 1, title: "Official profile: verified", url: "example.com/profile", sentiment: "positive", snippet: "Authoritative owned property ranking first." },
   { position: 2, title: "Industry interview", url: "press.example.com/interview", sentiment: "positive" },
   { position: 3, title: "Forum discussion thread", url: "forum.example.com/thread", sentiment: "negative", snippet: "Unverified allegations circulating." },
   { position: 4, title: "News coverage", url: "news.example.com/story", sentiment: "neutral" },

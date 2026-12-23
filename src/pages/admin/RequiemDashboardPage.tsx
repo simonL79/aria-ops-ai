@@ -167,7 +167,7 @@ export default function RequiemDashboardPage() {
                 <Select value={clientId} onValueChange={setClientId}>
                   <SelectTrigger><SelectValue /></SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="none">— None —</SelectItem>
+                    <SelectItem value="none">None</SelectItem>
                     {clientsQ.data?.map((c: any) => (
                       <SelectItem key={c.id} value={c.id}>{c.name}</SelectItem>
                     ))}
@@ -222,10 +222,10 @@ export default function RequiemDashboardPage() {
                           <Badge variant={statusVariant(j.status)}>{j.status}</Badge>
                         </td>
                         <td className="py-2 pr-4">
-                          {j.result_summary?.total_results ?? "—"}
+                          {j.result_summary?.total_results ?? "-"}
                         </td>
                         <td className="py-2 pr-4 text-muted-foreground">
-                          {j.completed_at ? new Date(j.completed_at).toLocaleString() : "—"}
+                          {j.completed_at ? new Date(j.completed_at).toLocaleString() : "-"}
                         </td>
                         <td className="py-2 pr-4 text-right space-x-2">
                           <Button size="sm" variant="ghost" onClick={() => setSelectedJob(j)}>

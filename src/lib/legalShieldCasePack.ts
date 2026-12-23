@@ -81,7 +81,7 @@ export function generateCasePack(data: CasePackData): { reference: string } {
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(11);
     doc.setTextColor(...NAVY);
-    const lines = doc.splitTextToSize(value || '—', contentWidth) as string[];
+    const lines = doc.splitTextToSize(value || '-', contentWidth) as string[];
     lines.forEach((line) => {
       ensureSpace(16);
       doc.text(line, MARGIN, y);
@@ -159,14 +159,14 @@ export function generateCasePack(data: CasePackData): { reference: string } {
 
     data.evidence_timeline.forEach((entry) => {
       const eventLines = doc.splitTextToSize(
-        entry.event || '—',
+        entry.event || '-',
         contentWidth - dateCol,
       ) as string[];
       ensureSpace(eventLines.length * 14 + 8);
       doc.setFont('helvetica', 'bold');
       doc.setFontSize(10);
       doc.setTextColor(...NAVY);
-      doc.text(entry.date || '—', MARGIN, y);
+      doc.text(entry.date || '-', MARGIN, y);
       doc.setFont('helvetica', 'normal');
       doc.setTextColor(...SLATE);
       eventLines.forEach((line, i) => {

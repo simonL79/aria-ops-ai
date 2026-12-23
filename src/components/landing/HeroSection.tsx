@@ -38,16 +38,16 @@ const HeroSection = ({ onScrollToForm }: HeroSectionProps) => {
         </h2>
         
         <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-[#D8DEE9] mb-8 md:mb-12 lg:mb-16 font-['Inter'] max-w-4xl mx-auto text-center leading-relaxed px-2">
-          Real-time protection for your name, your business, and your future.
+          Protection for your name, your business, and your future.
         </p>
         
         <div className="mb-8 md:mb-12 lg:mb-16">
           <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-black text-white mb-4 md:mb-6 lg:mb-8 font-['Space_Grotesk'] text-center leading-tight px-2 max-w-4xl mx-auto">
-            PROTECT WHAT MATTERS — BEFORE IT BREAKS
+            PROTECT WHAT MATTERS: BEFORE IT BREAKS
           </h3>
           <p className="text-sm sm:text-base md:text-lg lg:text-xl text-[#D8DEE9] max-w-3xl mx-auto font-['Inter'] text-center px-2 leading-relaxed">
             You don't need to be famous to be at risk.<br className="hidden sm:block" />
-            You just need someone to say the wrong thing — in the wrong place — at the wrong time.
+            You just need someone to say the wrong thing, in the wrong place, at the wrong time.
           </p>
         </div>
 

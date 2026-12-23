@@ -11,7 +11,7 @@ const ServicesSection = () => {
     },
     {
       title: "Instant Alerts",
-      description: "When something urgent emerges — we notify you directly.",
+      description: "When something urgent emerges: we notify you directly.",
       gradient: "from-[#38C172] to-[#247CFF]"
     },
     {
@@ -26,7 +26,7 @@ const ServicesSection = () => {
     },
     {
       title: "Zero Input Scanning",
-      description: "No keywords needed. We look for everything — even what you didn't know to search for.",
+      description: "No keywords needed. We look for everything, even what you didn't know to search for.",
       gradient: "from-[#38C172] to-[#247CFF]"
     },
     {

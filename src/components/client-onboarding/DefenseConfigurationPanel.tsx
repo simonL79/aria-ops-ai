@@ -76,7 +76,7 @@ const DefenseConfigurationPanel = ({ clientData, entityData, threatData, onCompl
               <Eye className="h-5 w-5 text-corporate-accent" />
               <div>
                 <Label className="text-white">Sentinel Guardian Monitoring</Label>
-                <p className="text-xs text-corporate-lightGray">24/7 live threat monitoring and detection</p>
+                <p className="text-xs text-corporate-lightGray">Continuous threat monitoring and detection</p>
               </div>
             </div>
             <Switch

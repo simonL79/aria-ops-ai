@@ -55,7 +55,7 @@ const BiographyPage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="Biography — Simon Lindsay, Founder of A.R.I.A™"
+        title="Biography: Simon Lindsay, Founder of A.R.I.A™"
         description="Biography of Simon Lindsay, founder of A.R.I.A™, the AI-powered reputation intelligence platform protecting public figures and brands."
         path="/biography"
         jsonLd={simonLindseySchema}
@@ -67,7 +67,7 @@ const BiographyPage = () => {
             <div className="mb-8">
               <h1 className="text-3xl font-bold tracking-tight text-foreground">About Simon Lindsay</h1>
               <p className="text-muted-foreground mt-2">
-                Founder of A.R.I.A™ — the Artificial Reputation Intelligence Agent
+                Founder of A.R.I.A™, the Artificial Reputation Intelligence Agent
               </p>
             </div>
 
@@ -123,7 +123,7 @@ const BiographyPage = () => {
                     <blockquote className="italic text-lg text-foreground">
                       "Protect reputation. Control narrative. Unlock strategic opportunity."
                     </blockquote>
-                    <p className="text-right mt-2 text-muted-foreground">— Simon Lindsay</p>
+                    <p className="text-right mt-2 text-muted-foreground">Simon Lindsay</p>
                   </div>
                 </CardContent>
               </Card>

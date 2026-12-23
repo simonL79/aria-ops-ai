@@ -12,7 +12,7 @@ const commandCentreWebp =
   '/hero/command-centre-640.webp 640w, /hero/command-centre-1280.webp 1280w, /hero/command-centre-1920.webp 1920w';
 
 /*
-  ARIA — The Digital Protection Platform
+  ARIA: The Digital Protection Platform
   Cinematic command-centre hero. One statement. One CTA.
 
   Headline alternates (easy swap):
@@ -41,7 +41,7 @@ const HeroSection = () => {
       </picture>
 
 
-      {/* Charcoal cinematic grade — legibility + depth */}
+      {/* Charcoal cinematic grade - legibility + depth */}
       <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/30" />
       <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/60" />
 

@@ -9,7 +9,7 @@ const ContactPage = () => {
   return (
     <PublicLayout>
       <SEO
-        title="Contact A.R.I.A™ — Reputation Intelligence Specialists UK"
+        title="Contact A.R.I.A™, Reputation Intelligence Specialists UK"
         description="Speak to A.R.I.A™ about online reputation defence, threat detection and narrative protection. UK-based reputation intelligence experts."
         path="/contact"
       />

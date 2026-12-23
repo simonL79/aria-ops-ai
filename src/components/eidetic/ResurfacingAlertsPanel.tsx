@@ -259,7 +259,7 @@ const ResurfacingAlertsPanel = () => {
             <div className="space-y-2 max-h-[480px] overflow-y-auto">
               {filtered.length === 0 ? (
                 <div className="text-center py-8 text-sm text-muted-foreground">
-                  {tab === 'active' ? 'All clear — no active resurfacing events' : 'Nothing here'}
+                  {tab === 'active' ? 'All clear: no active resurfacing events' : 'Nothing here'}
                 </div>
               ) : (
                 filtered.map(ev => (

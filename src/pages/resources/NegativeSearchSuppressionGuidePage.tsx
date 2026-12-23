@@ -5,11 +5,11 @@ const cfg: ResourceConfig = {
   path: '/resources/negative-search-suppression-guide',
   title: 'Negative Search Result Suppression Guide UK | A.R.I.A™',
   metaDescription:
-    'A step-by-step UK guide to suppressing negative search results — legal removal, right to be forgotten, push-down SEO and AI-search correction.',
+    'A step-by-step UK guide to suppressing negative search results, legal removal, right to be forgotten, push-down SEO and AI-search correction.',
   h1: 'Negative Search Result Suppression Guide',
   eyebrow: 'Step-by-step playbook',
   tldr:
-    'How to suppress, delist or remove negative Google results — combining legal, RTBF, platform, SEO and AI-search-correction pathways. UK-focused, but principles apply globally.',
+    'How to suppress, delist or remove negative Google results, combining legal, RTBF, platform, SEO and AI-search-correction pathways. UK-focused, but principles apply globally.',
   body: (
     <>
       <h2>Read this first</h2>
@@ -20,16 +20,16 @@ const cfg: ResourceConfig = {
         legal, platform, SEO, and AI-search.
       </p>
 
-      <h2>Step 1 — Inventory & grade</h2>
+      <h2>Step 1: Inventory & grade</h2>
       <p>
         List every negative URL across the top 30 Google results for the relevant name, brand or
         topic. For each, capture: sentiment, accuracy, reach, decay trajectory, AI-search citation
         status, and removal viability.
       </p>
 
-      <h2>Step 2 — Pick the cheapest viable pathway first</h2>
+      <h2>Step 2: Pick the cheapest viable pathway first</h2>
       <ul>
-        <li><strong>Legal:</strong> defamation pre-action, ICO complaint, court order, takedown.</li>
+        <li><strong>Legal:</strong> defamation pre-action, ICO complaint, court order, removal request.</li>
         <li><strong>Right to be forgotten (UK):</strong> Article 17 UK GDPR delisting request to Google.</li>
         <li><strong>Platform:</strong> Google outdated-content tool, image removal, cached page removal, snippet refresh, knowledge panel correction.</li>
         <li><strong>SEO push-down:</strong> engineered authoritative content on owned, earned and entity surfaces.</li>
@@ -40,31 +40,31 @@ const cfg: ResourceConfig = {
         fallback documented in advance.
       </p>
 
-      <h2>Step 3 — Run legal & platform pathways in parallel</h2>
+      <h2>Step 3: Run legal & platform pathways in parallel</h2>
       <p>
         Legal pre-action and platform removals usually have the highest leverage and are time-cheap
         to start. Fire both in week one, then move to SEO and AI-search work in parallel rather than
         waiting.
       </p>
 
-      <h2>Step 4 — Engineer durable push-down</h2>
+      <h2>Step 4: Engineer durable push-down</h2>
       <p>
         Push-down only works if the replacement content is genuinely better than what it’s
         displacing. Owned long-form, entity-rich content; earned third-party placements on
         high-authority domains; structured-data-rich profile pages. Not link-farm filler.
       </p>
 
-      <h2>Step 5 — Close the AI-search loop</h2>
+      <h2>Step 5: Close the AI-search loop</h2>
       <p>
         Once the URL is suppressed on Google, check it against your LLM prompt set. If ChatGPT,
         Gemini or Perplexity still surfaces the story, run targeted source-correction so the models
         stop training on or retrieving from the contaminated source.
       </p>
 
-      <h2>Step 6 — Resurfacing monitor</h2>
+      <h2>Step 6: Resurfacing monitor</h2>
       <p>
         Resurfacing is the failure mode that ends most suppression projects. Continuous monitoring
-        across both Google and AI surfaces, with automatic re-escalation, is mandatory — not
+        across both Google and AI surfaces, with automatic re-escalation, is mandatory, not
         optional.
       </p>
 
@@ -79,7 +79,7 @@ const cfg: ResourceConfig = {
   ),
   ctaHeading: 'Want A.R.I.A to run it for you?',
   ctaBody:
-    'A.R.I.A’s suppression engagements combine all five pathways — legal, RTBF, platform, push-down and AI-search correction — with continuous resurfacing monitoring.',
+    'A.R.I.A’s suppression engagements combine all five pathways, legal, RTBF, platform, push-down and AI-search correction, with continuous resurfacing monitoring.',
   ctaLabel: 'Explore negative search result suppression',
   ctaTo: '/negative-search-result-suppression',
   schemaType: 'Article',

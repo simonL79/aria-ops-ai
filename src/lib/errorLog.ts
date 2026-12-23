@@ -20,7 +20,7 @@ const toMessage = (error: unknown): string => {
 /**
  * Records a handled (non-crashing) error to `client_error_logs` so backend
  * failures from portal actions show up alongside UI crashes in /admin/error-log.
- * Never throws — logging must not break the calling flow.
+ * Never throws - logging must not break the calling flow.
  */
 export async function logClientError({ section, error, context }: LogClientErrorOptions): Promise<void> {
   reportToSentry({ section, error, context });

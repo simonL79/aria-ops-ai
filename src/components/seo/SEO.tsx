@@ -8,7 +8,7 @@ const FALLBACK_IMAGE_DIMS = { width: 1200, height: 630, type: "image/png" } as c
 interface SEOProps {
   title: string;
   description: string;
-  /** Path beginning with `/` — used to build canonical and og:url. */
+  /** Path beginning with `/` - used to build canonical and og:url. */
   path: string;
   /** When true, emits `noindex, nofollow`. Use for auth, portal-gates, unsubscribe. */
   noIndex?: boolean;

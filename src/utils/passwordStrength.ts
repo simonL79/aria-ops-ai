@@ -2,7 +2,7 @@
 // Mitigates the absence of Supabase Pro's HaveIBeenPwned check by enforcing
 // strong password rules + blocking the most common leaked passwords locally.
 
-// Top common/leaked passwords (subset). Kept short for bundle size — server-side
+// Top common/leaked passwords (subset). Kept short for bundle size - server-side
 // HIBP via Supabase Pro is the proper full check; this catches the obvious ones.
 const COMMON_PASSWORDS = new Set([
   'password', 'password1', 'password123', '12345678', '123456789', '1234567890',
@@ -43,7 +43,7 @@ export function validatePassword(password: string): PasswordValidation {
     errors.push('Must include a symbol');
   }
   if (COMMON_PASSWORDS.has(password.toLowerCase())) {
-    errors.push('This password is commonly leaked — choose another');
+    errors.push('This password is commonly leaked, choose another');
   }
   if (/(.)\1{2,}/.test(password)) {
     suggestions.push('Avoid 3+ repeated characters in a row');

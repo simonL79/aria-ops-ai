@@ -50,7 +50,7 @@ const HealthMonitoring = () => {
   };
 
   const saveSettings = () => {
-    // Settings are kept in session memory only — webhook URLs are not persisted
+    // Settings are kept in session memory only - webhook URLs are not persisted
     // to avoid plaintext credential exposure in localStorage
     toast.success('Health monitoring settings applied for this session');
   };

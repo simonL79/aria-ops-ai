@@ -1,4 +1,4 @@
-# External Link Spec — simon-lindsay.com ↔ ariaops.co.uk
+# External Link Spec: simon-lindsay.com ↔ ariaops.co.uk
 
 Canonical anchor-text spec for reciprocal authority links between the
 personal-brand domain and the A.R.I.A service domain. This file
@@ -20,7 +20,7 @@ Anchors (rotated):
 - "athlete commercial management" → `https://simon-lindsay.com/athlete-commercial-management`
 
 Link attributes: dofollow, `rel="noopener"`. These are deliberate
-authority links — do not add `nofollow` or `sponsored`.
+authority links: do not add `nofollow` or `sponsored`.
 
 ## Inbound (simon-lindsay.com → ariaops.co.uk)
 
@@ -46,4 +46,4 @@ to keep the profile natural.
    the full reciprocal set.
 2. Mix branded ("A.R.I.A", "Simon Lindsay"), partial-match and
    keyword anchors over time as new pages are added.
-3. Vary destination URL — do not point every link at the homepage.
+3. Vary destination URL, do not point every link at the homepage.

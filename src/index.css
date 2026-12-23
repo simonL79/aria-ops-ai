@@ -5,7 +5,7 @@
 
 @layer base {
   :root {
-    /* A.R.I.A — The Digital Protection Platform: cinematic charcoal + minimal violet accent */
+    /* A.R.I.A - The Digital Protection Platform: cinematic charcoal + minimal violet accent */
     --background: 240 12% 5%;           /* #0B0B0F near-black charcoal */
     --foreground: 210 40% 98%;          /* #F8FAFC */
 
@@ -15,7 +15,7 @@
     --popover: 240 11% 9%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 258 90% 66%;              /* #8B5CF6 violet — single precise accent */
+    --primary: 258 90% 66%;              /* #8B5CF6 violet, single precise accent */
     --primary-foreground: 0 0% 100%;
 
     --secondary: 240 10% 12%;           /* #1B1B22 panel surface */
@@ -27,7 +27,7 @@
     --accent: 255 92% 76%;               /* violet glow accent */
     --accent-foreground: 240 12% 5%;
 
-    --info: 199 92% 60%;                /* #38BDF8 AI blue — data / signal */
+    --info: 199 92% 60%;                /* #38BDF8 AI blue, data / signal */
     --info-foreground: 258 30% 9%;
 
     --success: 142 72% 29%;             /* #15803D protected */
@@ -45,7 +45,7 @@
 
     --radius: 0.625rem;
 
-    /* Sidebar — same charcoal surface lineage */
+    /* Sidebar - same charcoal surface lineage */
     --sidebar-background: 240 12% 5%;
     --sidebar-foreground: 213 27% 84%;
     --sidebar-primary: 258 90% 66%;
@@ -134,7 +134,7 @@
 }
 
 @layer components {
-  /* Luxury dark gradient — subtle vignette */
+  /* Luxury dark gradient - subtle vignette */
   .corporate-gradient {
     background:
       radial-gradient(ellipse at top, hsl(256 26% 16%) 0%, hsl(var(--background)) 70%);
@@ -174,7 +174,7 @@
 }
 
 @layer utilities {
-  /* Premium dark card — glass + soft gold inner-light */
+  /* Premium dark card - glass + soft gold inner-light */
   .glass-card {
     background:
       linear-gradient(180deg, hsl(240 11% 10% / 0.85) 0%, hsl(240 12% 7% / 0.85) 100%);
@@ -216,7 +216,7 @@
   }
 }
 
-/* Blog prose — light theme */
+/* Blog prose - light theme */
 .blog-prose h2 {
   font-size: 1.5rem; font-weight: 700;
   margin-top: 1.75rem; margin-bottom: 0.75rem;
@@ -284,7 +284,7 @@
 .blog-prose a:hover { text-decoration: underline; color: hsl(var(--secondary)); }
 .blog-prose strong { color: hsl(var(--foreground)); }
 
-/* Soro embed — light card style */
+/* Soro embed - light card style */
 #soro-blog { color: hsl(var(--foreground)); }
 #soro-blog * { font-family: inherit !important; color: inherit; box-sizing: border-box; }
 #soro-blog a { color: hsl(var(--foreground)) !important; text-decoration: none !important; }

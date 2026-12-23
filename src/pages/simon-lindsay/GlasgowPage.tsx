@@ -7,14 +7,14 @@ import heroFallback from '@/assets/hero-simon-glasgow.jpg?w=1280&quality=72';
 const SimonLindsayGlasgowPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
-    heroAlt="Simon Lindsay — Glasgow-based founder of A.R.I.A™"
-    title="Simon Lindsay Glasgow — Founder, A.R.I.A™ Reputation Intelligence"
+    heroAlt="Simon Lindsay: Glasgow-based founder of A.R.I.A™"
+    title="Simon Lindsay Glasgow: Founder, A.R.I.A™ Reputation Intelligence"
     description="Simon Lindsay is a Glasgow-based entrepreneur and founder of A.R.I.A™, a UK reputation intelligence platform. Background, current work, and how to engage."
     path="/simon-lindsay/glasgow"
     eyebrow="Simon Lindsay · Glasgow"
-    h1="Simon Lindsay — Glasgow entrepreneur and A.R.I.A™ founder"
+    h1="Simon Lindsay: Glasgow entrepreneur and A.R.I.A™ founder"
     lede="Simon Lindsay is based in Glasgow and operates A.R.I.A™ from the city. This is the verified profile of his work, his Scottish business background, and the clients he serves from Glasgow."
-    personJobTitle="Founder, A.R.I.A™ — Glasgow"
+    personJobTitle="Founder, A.R.I.A™, Glasgow"
     personKnowsAbout={[
       'Glasgow',
       'Scotland',
@@ -30,7 +30,7 @@ const SimonLindsayGlasgowPage = () => (
           <>
             <p>
               Simon Lindsay was born and raised in the West of Scotland and built his businesses from
-              Glasgow. The city is both his home and his operational base — A.R.I.A™ runs from a Glasgow
+              Glasgow. The city is both his home and his operational base, A.R.I.A™ runs from a Glasgow
               footprint while serving clients across the UK and internationally.
             </p>
           </>
@@ -42,8 +42,8 @@ const SimonLindsayGlasgowPage = () => (
           <>
             <p>
               He founded KSL Hair Clinics, headquartered in Glasgow, which grew into one of Scotland's
-              recognisable hair-restoration brands before its formal wind-down. That experience — running a
-              consumer-facing clinical business through growth, scrutiny and restructuring — shaped his
+              recognisable hair-restoration brands before its formal wind-down. That experience, running a
+              consumer-facing clinical business through growth, scrutiny and restructuring, shaped his
               current work in reputation defence.
             </p>
             <p>
@@ -81,9 +81,9 @@ const SimonLindsayGlasgowPage = () => (
       },
     ]}
     related={[
-      { label: 'Simon Lindsay — KSL', href: '/simon-lindsay/ksl' },
-      { label: 'Simon Lindsay — Entrepreneur', href: '/simon-lindsay/entrepreneur' },
-      { label: 'Simon Lindsay — Commercial Strategist', href: '/simon-lindsay/commercial-strategist' },
+      { label: 'Simon Lindsay: KSL', href: '/simon-lindsay/ksl' },
+      { label: 'Simon Lindsay: Entrepreneur', href: '/simon-lindsay/entrepreneur' },
+      { label: 'Simon Lindsay: Commercial Strategist', href: '/simon-lindsay/commercial-strategist' },
     ]}
   />
 );

@@ -7,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { BookOpen, Search, Printer } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-// Vite raw import — keeps the markdown file as the single source of truth.
+// Vite raw import - keeps the markdown file as the single source of truth.
 // eslint-disable-next-line import/no-unresolved
 import handbook from '../../../docs/OPS.md?raw';
 
