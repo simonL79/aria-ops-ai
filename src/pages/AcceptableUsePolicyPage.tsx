@@ -123,8 +123,8 @@ const AcceptableUsePolicyPage = () => {
         <p>
           If you believe A.R.I.A™ services are being misused, or that content associated with us
           breaches this policy, please report it via our{' '}
-          <Link to="/contact" className="text-primary hover:underline">contact page</Link>. We
-          investigate all credible reports.
+          <Link to="/contact" className="text-primary hover:underline">contact page</Link> or by email to{' '}
+          <a href="mailto:simon@ariaops.co.uk" className="text-primary hover:underline">simon@ariaops.co.uk</a>. We investigate all credible reports.
         </p>
       </LegalSectionBlock>
 

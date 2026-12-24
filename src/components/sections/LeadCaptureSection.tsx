@@ -5,6 +5,9 @@ import { Textarea } from '@/components/ui/textarea';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
 import { z } from 'zod';
+import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
+import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
+import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 import { PhoneCall, ShieldCheck } from 'lucide-react';
 
 export interface LeadCaptureConfig {
@@ -22,7 +25,7 @@ const leadSchema = z.object({
   company: z.string().trim().max(100).optional(),
   phone: z.string().trim().max(30).optional(),
   urgency: z.string().trim().max(60).optional(),
-  details: z.string().trim().min(10, 'Please add a little detail so we can respond fast').max(2000),
+  details: z.string().trim().min(10, 'Please add a little detail about the situation').max(2000),
 });
 
 const URGENCY_OPTIONS = [
@@ -42,6 +45,8 @@ const LeadCaptureSection: React.FC<{ cfg: LeadCaptureConfig }> = ({ cfg }) => {
     details: '',
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [draft, setDraft] = useState<EnquiryDraft | null>(null);
+  const [saved, setSaved] = useState(false);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
@@ -58,61 +63,45 @@ const LeadCaptureSection: React.FC<{ cfg: LeadCaptureConfig }> = ({ cfg }) => {
     }
 
     setIsSubmitting(true);
+    const message = [
+      `[${cfg.sourceTag}]`,
+      `Urgency: ${formData.urgency}`,
+      formData.phone.trim() ? `Phone: ${formData.phone.trim()}` : null,
+      '',
+      formData.details.trim(),
+    ]
+      .filter(Boolean)
+      .join('\n');
+
+    // Best-effort record. The enquiry itself travels in the visitor's own email.
+    let wasSaved = false;
     try {
-      const submissionId = crypto.randomUUID();
       const nameParts = formData.fullName.trim().split(/\s+/);
-      const firstName = nameParts[0] || '';
-      const lastName = nameParts.slice(1).join(' ') || '-';
-
-      const message = [
-        `[${cfg.sourceTag}]`,
-        `Urgency: ${formData.urgency}`,
-        formData.phone.trim() ? `Phone: ${formData.phone.trim()}` : null,
-        '',
-        formData.details.trim(),
-      ]
-        .filter(Boolean)
-        .join('\n');
-
       const { error } = await supabase.from('contact_submissions').insert({
-        id: submissionId,
-        first_name: firstName,
-        last_name: lastName,
+        id: crypto.randomUUID(),
+        first_name: nameParts[0] || '',
+        last_name: nameParts.slice(1).join(' ') || '-',
         email: formData.email.trim().toLowerCase(),
         company: formData.company.trim() || null,
         message,
       });
-
-      if (error) throw error;
-
-      await supabase.functions.invoke('send-transactional-email', {
-        body: {
-          templateName: 'contact-form-notification',
-          recipientEmail: formData.email.trim(),
-          idempotencyKey: `lead-notify-${submissionId}`,
-          templateData: {
-            name: formData.fullName.trim(),
-            email: formData.email.trim(),
-            company: formData.company.trim() || undefined,
-            message,
-          },
-        },
-      });
-
-      toast.success('Request received. A crisis operator will be in touch shortly.');
-      setFormData({
-        fullName: '',
-        email: '',
-        company: '',
-        phone: '',
-        urgency: URGENCY_OPTIONS[0],
-        details: '',
-      });
+      wasSaved = !error;
     } catch {
-      toast.error('Something went wrong. Please try again or email us directly.');
-    } finally {
-      setIsSubmitting(false);
+      wasSaved = false;
     }
+    setSaved(wasSaved);
+    setDraft(
+      openEnquiryEmail(`Enquiry: ${cfg.sourceTag}`, [
+        ['Name', formData.fullName],
+        ['Email', formData.email],
+        ['Company or organisation', formData.company],
+        ['Phone', formData.phone],
+        ['Urgency', formData.urgency],
+        ['Page', cfg.sourceTag],
+        ['Details', formData.details],
+      ]),
+    );
+    setIsSubmitting(false);
   };
 
   const inputClasses =
@@ -142,7 +131,8 @@ const LeadCaptureSection: React.FC<{ cfg: LeadCaptureConfig }> = ({ cfg }) => {
           )}
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-5">
+        {draft && <EnquiryEmailReady draft={draft} saved={saved} onEdit={() => setDraft(null)} />}
+        <form onSubmit={handleSubmit} className={draft ? 'hidden' : 'space-y-5'}>
           <div className="grid sm:grid-cols-2 gap-5">
             <div>
               <label className="text-foreground text-sm font-medium mb-2 block">Full name *</label>
@@ -188,7 +178,7 @@ const LeadCaptureSection: React.FC<{ cfg: LeadCaptureConfig }> = ({ cfg }) => {
                 name="phone"
                 value={formData.phone}
                 onChange={handleChange}
-                placeholder="For fastest response"
+                placeholder="Optional"
                 className={inputClasses}
               />
             </div>
@@ -232,12 +222,15 @@ const LeadCaptureSection: React.FC<{ cfg: LeadCaptureConfig }> = ({ cfg }) => {
             disabled={isSubmitting}
             className="w-full bg-primary hover:bg-primary/90 text-primary-foreground py-3 text-lg font-semibold rounded-xl hover:shadow-[0_0_30px_hsl(var(--primary)/0.3)] transition-all duration-300"
           >
-            {isSubmitting ? 'Submitting...' : cfg.submitLabel}
+            {isSubmitting ? 'Preparing...' : 'Prepare email to A.R.I.A'}
           </Button>
 
           <p className="flex items-center justify-center gap-2 text-muted-foreground text-xs text-center">
             <ShieldCheck className="h-3.5 w-3.5" />
-            Confidential. No obligation. Operator-reviewed within hours.
+            <span>
+              Confidential. No obligation. This prepares an email in your own email app to{' '}
+              <a href={ENQUIRY_MAILTO} className="text-primary underline">{ENQUIRY_EMAIL}</a>.
+            </span>
           </p>
         </form>
       </div>

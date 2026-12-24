@@ -232,7 +232,7 @@ const GDPRSettings = () => {
                   <li>Withdraw consent at any time</li>
                 </ul>
                 <p className="text-sm text-muted-foreground">
-                  To exercise any of these rights, please contact our Data Protection Officer at dpo@ariaops.co.uk
+                  To exercise any of these rights, please email simon@ariaops.co.uk
                 </p>
               </AccordionContent>
             </AccordionItem>

@@ -155,7 +155,8 @@ const PricingSection = () => {
             <p className="text-sm text-muted-foreground leading-relaxed">{BILLING_TERMS} <Link to="/terms" className="text-primary underline">Read current terms</Link>.</p>
           </div>
           <p className="mt-6 text-sm text-muted-foreground">Legal Shield is part of the plans and has no separate fee. <Link to="/services/legal-shield#plans" className="text-primary underline">See Legal Shield limits, fair use and exclusions</Link>.</p>
-          <p className="mt-3 text-sm text-muted-foreground">Private audits, campaigns and enterprise programmes are quoted on application. <Link to="/contact" className="text-primary underline">Discuss a private engagement</Link>.</p>
+          <p className="mt-3 text-sm text-muted-foreground">Private audits, campaigns and enterprise programmes are quoted on application. <Link to="/contact" className="text-primary underline">Discuss a private engagement</Link> or email{' '}
+            <a href="mailto:simon@ariaops.co.uk" className="text-primary underline">simon@ariaops.co.uk</a>.</p>
         </div>
       </div>
     </section>

@@ -71,7 +71,8 @@ const PricingPage = () => (
         <p className="mt-8 text-sm text-muted-foreground">
           See also <Link to="/services/legal-shield" className="text-primary underline">ARIA Legal Shield™</Link>, the{' '}
           <Link to="/terms" className="text-primary underline">terms</Link> and{' '}
-          <Link to="/contact" className="text-primary underline">contact</Link>.
+          <Link to="/contact" className="text-primary underline">contact</Link>. Pricing and enterprise enquiries:{' '}
+          <a href="mailto:simon@ariaops.co.uk" className="text-primary underline">simon@ariaops.co.uk</a>.
         </p>
       </section>
     </div>

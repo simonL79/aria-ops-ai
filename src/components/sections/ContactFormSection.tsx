@@ -6,6 +6,9 @@ import { Textarea } from '@/components/ui/textarea';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
 import { z } from 'zod';
+import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
+import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
+import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 
 const contactSchema = z.object({
   fullName: z.string().trim().min(2, 'Name must be at least 2 characters').max(100),
@@ -24,6 +27,8 @@ const ContactFormSection = () => {
     details: ''
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [draft, setDraft] = useState<EnquiryDraft | null>(null);
+  const [saved, setSaved] = useState(false);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({
@@ -42,44 +47,33 @@ const ContactFormSection = () => {
     }
 
     setIsSubmitting(true);
+    // Best-effort record. The enquiry itself travels in the visitor's own email.
+    let wasSaved = false;
     try {
-      const submissionId = crypto.randomUUID();
       const nameParts = formData.fullName.trim().split(/\s+/);
-      const firstName = nameParts[0] || '';
-      const lastName = nameParts.slice(1).join(' ') || '-';
-
       const { error } = await supabase.from('contact_submissions').insert({
-        id: submissionId,
-        first_name: firstName,
-        last_name: lastName,
+        id: crypto.randomUUID(),
+        first_name: nameParts[0] || '',
+        last_name: nameParts.slice(1).join(' ') || '-',
         email: formData.companyEmail.trim(),
         company: formData.company.trim() || null,
         message: formData.details.trim(),
       });
-
-      if (error) throw error;
-
-      await supabase.functions.invoke('send-transactional-email', {
-        body: {
-          templateName: 'contact-form-notification',
-          recipientEmail: formData.companyEmail.trim(),
-          idempotencyKey: `contact-notify-${submissionId}`,
-          templateData: {
-            name: formData.fullName.trim(),
-            email: formData.companyEmail.trim(),
-            company: formData.company.trim() || undefined,
-            message: formData.details.trim(),
-          },
-        },
-      });
-
-      toast.success('Your request has been submitted. We\'ll be in touch shortly.');
-      setFormData({ fullName: '', companyEmail: '', company: '', phoneNumber: '', details: '' });
+      wasSaved = !error;
     } catch {
-      toast.error('Something went wrong. Please try again or email us directly.');
-    } finally {
-      setIsSubmitting(false);
+      wasSaved = false;
     }
+    setSaved(wasSaved);
+    setDraft(
+      openEnquiryEmail('Confidential brief: risk assessment request', [
+        ['Name', formData.fullName],
+        ['Email', formData.companyEmail],
+        ['Company', formData.company],
+        ['Phone', formData.phoneNumber],
+        ['Details', formData.details],
+      ]),
+    );
+    setIsSubmitting(false);
   };
 
   const inputClasses = "bg-secondary border-border text-foreground placeholder-muted-foreground focus:border-primary focus:outline-none";
@@ -97,7 +91,10 @@ const ContactFormSection = () => {
             </h2>
           </div>
 
-          <div className="glass-card p-8">
+          {draft && (
+            <EnquiryEmailReady draft={draft} saved={saved} onEdit={() => setDraft(null)} />
+          )}
+          <div className={draft ? 'hidden' : 'glass-card p-8'}>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <label className="text-foreground text-sm font-medium mb-2 block">Full Name *</label>
@@ -141,7 +138,7 @@ const ContactFormSection = () => {
                   name="phoneNumber"
                   value={formData.phoneNumber}
                   onChange={handleChange}
-                  placeholder="+1 (555) 000-0000"
+                  placeholder="Optional"
                   className={inputClasses}
                 />
               </div>
@@ -164,11 +161,13 @@ const ContactFormSection = () => {
                 disabled={isSubmitting}
                 className="w-full bg-primary hover:bg-primary/90 text-primary-foreground py-3 text-lg font-semibold rounded-xl hover:shadow-[0_0_30px_hsl(var(--primary)/0.3)] transition-all duration-300"
               >
-                {isSubmitting ? 'Submitting...' : 'Request Risk Assessment'}
+                {isSubmitting ? 'Preparing...' : 'Prepare email to A.R.I.A'}
               </Button>
 
               <p className="text-muted-foreground text-xs text-center">
-                * Information stays confidential
+                This prepares an email in your own email app, addressed to{' '}
+                <a href={ENQUIRY_MAILTO} className="text-primary underline">{ENQUIRY_EMAIL}</a>. Nothing is sent
+                until you send it.
               </p>
             </form>
           </div>

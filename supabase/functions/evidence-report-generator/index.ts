@@ -130,11 +130,9 @@ function generateReportHtml(request: EvidenceReportRequest): string {
 
     <div class="section">
         <h2>Contact Information</h2>
-        <p>For immediate assistance or questions regarding this report:</p>
-        <p><strong>ARIA Intelligence Team</strong><br>
-        Email: crisis@aria-intelligence.com<br>
-        Phone: 1-800-ARIA-911<br>
-        Available 24/7 for emergency response</p>
+        <p>For questions regarding this report:</p>
+        <p><strong>A.R.I.A</strong><br>
+        Email: simon@ariaops.co.uk</p>
     </div>
 </body>
 </html>`;

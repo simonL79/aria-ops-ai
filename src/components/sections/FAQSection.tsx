@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
-import { PRICE_LADDER, PLAN_LIMITATIONS, BILLING_TERMS, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_LIMITS, LEGAL_SHIELD_FAIR_USE } from '@/lib/brand';
+import { ENQUIRY_EMAIL, PRICE_LADDER, PLAN_LIMITATIONS, BILLING_TERMS, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_LIMITS, LEGAL_SHIELD_FAIR_USE } from '@/lib/brand';
 
 export const faqs = [
   {
@@ -12,6 +12,10 @@ export const faqs = [
   {
     question: "Who is behind A.R.I.A™?",
     answer: "A.R.I.A™ was founded by Simon Lindsay. You can read more about him at simon-lindsay.com and nnsm.co.uk, or on the founder page of this site."
+  },
+  {
+    question: "How do I contact A.R.I.A™?",
+    answer: `Email ${ENQUIRY_EMAIL}. The enquiry forms on this site prepare an email to that address in your own email app, so you can see exactly what you send.`
   },
   {
     question: "What does A.R.I.A™ look for?",

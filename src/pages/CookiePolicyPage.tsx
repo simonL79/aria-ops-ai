@@ -116,7 +116,8 @@ const CookiePolicyPage = () => {
       <LegalSectionBlock id="contact" index={8} title="Contact">
         <p>
           Questions about this policy can be sent via our{' '}
-          <Link to="/contact" className="text-primary hover:underline">contact page</Link>. See also
+          <Link to="/contact" className="text-primary hover:underline">contact page</Link> or by email to{' '}
+          <a href="mailto:simon@ariaops.co.uk" className="text-primary hover:underline">simon@ariaops.co.uk</a>. See also
           our{' '}
           <Link to="/privacy-policy" className="text-primary hover:underline">Privacy Policy</Link>.
         </p>

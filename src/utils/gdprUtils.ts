@@ -15,34 +15,6 @@ export interface DataRequestResponse {
 }
 
 /**
- * Helper utility to format and handle GDPR data requests
- */
-export const submitDataRequest = async (
-  request: DataRequestSubmission
-): Promise<DataRequestResponse> => {
-  try {
-    // In a real implementation, this would call a backend API
-    // For now, we'll simulate a successful submission with a 500ms delay
-    await new Promise(resolve => setTimeout(resolve, 500));
-    
-    // Generate a fake reference ID using current timestamp and random digits
-    const referenceId = `REQ-${Date.now().toString().slice(-6)}-${Math.floor(Math.random() * 1000)}`;
-    
-    return {
-      success: true,
-      message: `Your ${request.requestType} request has been submitted successfully.`,
-      referenceId,
-      estimatedCompletionDays: 30, // GDPR requires response within 30 days
-    };
-  } catch (error) {
-    return {
-      success: false,
-      message: error instanceof Error ? error.message : 'An unknown error occurred',
-    };
-  }
-};
-
-/**
  * Validates that a data request submission contains all required fields
  */
 export const validateDataRequest = (request: DataRequestSubmission): { 
@@ -71,7 +43,7 @@ export const createGDPRDataExport = (userId: string, userData: any): string => {
       dataSubject: userId,
       exportFormat: 'JSON',
       dataController: 'A.R.I.A™ Operations',
-      contactEmail: 'dpo@ariaops.co.uk'
+      contactEmail: 'simon@ariaops.co.uk'
     },
     userProfile: userData.profile || {},
     userContent: userData.content || [],

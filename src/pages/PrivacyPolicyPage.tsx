@@ -150,8 +150,10 @@ const PrivacyPolicyPage = () => {
           revised "last updated" date. For privacy queries, use our{' '}
           <a href="/contact" className="text-primary hover:underline">
             contact page
-          </a>{' '}
-          or the data-request form linked above.
+          </a>
+          , email <a href="mailto:simon@ariaops.co.uk" className="text-primary hover:underline">simon@ariaops.co.uk</a>{' '}
+          or use the data-request form linked above. There is no separate data protection mailbox:
+          privacy and data-access requests go to the same address.
         </p>
       </LegalSectionBlock>
     </LegalDocument>

@@ -17,3 +17,11 @@
 - [x] Add dedicated athlete/professional page, use cases, consent and safeguarding boundaries.
 - [x] Link from Legal Shield, athlete and Simon/NNSM positioning; align FAQ schema and llms.
 - [x] Check routes, tier content and desktop/mobile preview without deployment.
+
+# Enquiry address simon@ariaops.co.uk (preview only, no test emails)
+
+- [x] Shared address constant, email-ready panel and helper.
+- [x] Convert public enquiry forms to the honest email-app route.
+- [x] Replace other addresses; add contact to footer, legal pages, FAQ, schema, llms.txt, chat script.
+- [x] Add checks; run tests and preview check.
+- [ ] Waiting on Simon: restore an email sender if forms should send by themselves; decide on stored copies; deploy chat script and publish.

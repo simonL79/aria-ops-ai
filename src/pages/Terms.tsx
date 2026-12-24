@@ -222,8 +222,8 @@ const Terms = () => {
           Questions about these Terms can be sent via our{' '}
           <a href="/contact" className="text-primary hover:underline">
             contact page
-          </a>
-          .
+          </a>{' '}
+          or by email to <a href="mailto:simon@ariaops.co.uk" className="text-primary hover:underline">simon@ariaops.co.uk</a>.
         </p>
       </LegalSectionBlock>
     </LegalDocument>

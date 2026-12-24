@@ -144,7 +144,7 @@ const ErrorAlertRules = ({ sections }: { sections: string[] }) => {
           </div>
           <div className="sm:col-span-4">
             <Label className="text-xs">Notify email</Label>
-            <Input type="email" placeholder="alerts@ariaops.co.uk" value={email} onChange={(e) => setEmail(e.target.value)} />
+            <Input type="email" placeholder="simon@ariaops.co.uk" value={email} onChange={(e) => setEmail(e.target.value)} />
           </div>
           <Button onClick={addRule} disabled={saving} className="gap-1.5">
             <Plus className="h-4 w-4" /> Add rule

@@ -140,6 +140,10 @@ const DisclaimerPage = () => {
           <Link to="/terms" className="text-primary hover:underline">Terms & Conditions</Link> and{' '}
           <Link to="/privacy-policy" className="text-primary hover:underline">Privacy Policy</Link>.
         </p>
+        <p>
+          Questions about this document can be sent to{' '}
+          <a href="mailto:simon@ariaops.co.uk" className="text-primary hover:underline">simon@ariaops.co.uk</a>.
+        </p>
       </LegalSectionBlock>
     </LegalDocument>
   );

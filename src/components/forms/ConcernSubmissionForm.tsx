@@ -20,6 +20,9 @@ import {
 import { Loader, Shield, AlertTriangle, Gavel, TrendingUp } from 'lucide-react';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
+import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
+import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
+import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 
 const baseSchema = z.object({
   concernType: z.enum(['reputational', 'legal']),
@@ -125,7 +128,8 @@ const desiredOutcomes = [
 
 const ConcernSubmissionForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [draft, setDraft] = useState<EnquiryDraft | null>(null);
+  const [saved, setSaved] = useState(false);
   const [lastSubmission, setLastSubmission] = useState<number>(0);
 
   const form = useForm<FormData>({
@@ -190,6 +194,8 @@ const ConcernSubmissionForm = () => {
           reachLevel: data.reachLevel,
         };
 
+    // Best-effort record. The concern itself travels in the visitor's own email.
+    let wasSaved = false;
     try {
       const { error } = await supabase
         .from('scan_results')
@@ -205,42 +211,45 @@ const ConcernSubmissionForm = () => {
           risk_entity_type: 'unknown',
           metadata: metadata
         });
-
-      if (error) {
-        throw error;
-      }
-
-      setIsSubmitted(true);
-      toast.success(`Your ${isLegal ? 'legal' : 'reputational'} concern has been submitted successfully`);
-      form.reset();
-    } catch (error) {
-      console.error('Submission error:', error);
-      toast.error('There was an error submitting your concern. Please try again.');
-    } finally {
-      setIsSubmitting(false);
+      wasSaved = !error;
+    } catch {
+      wasSaved = false;
     }
+    setSaved(wasSaved);
+    setDraft(
+      openEnquiryEmail(`${isLegal ? 'Legal' : 'Reputational'} concern: ${data.entityBeingTargeted}`, [
+        ['Concern type', isLegal ? 'Legal' : 'Reputational'],
+        ['Your name', data.reporterName],
+        ['Person or organisation affected', data.entityBeingTargeted],
+        ['Platform', data.platform],
+        ['Content type', data.contentType],
+        ['Reach', data.reachLevel],
+        ['Link', data.contentLink],
+        ['Legal category', data.legalCategory],
+        ['Urgency', data.urgency],
+        ['Solicitor contacted', data.solicitorContacted],
+        ['Desired outcome', data.desiredOutcome],
+        ['Jurisdiction', data.jurisdiction],
+        ['Deadline', data.deadlineDate],
+        ['Description', data.contentText],
+      ]),
+    );
+    form.reset();
+    setIsSubmitting(false);
   };
 
-  if (isSubmitted) {
+  if (draft) {
     return (
-      <div className="max-w-2xl mx-auto p-8 bg-card border border-border rounded-lg">
-        <div className="text-center">
-          <Shield className="h-12 w-12 text-primary mx-auto mb-4" />
-          <h3 className="text-2xl font-bold text-foreground mb-2">Report Submitted</h3>
-          <p className="text-muted-foreground mb-4">
-            Thank you for your submission. Our team will review your concern and take appropriate action.
-          </p>
-          <p className="text-sm text-muted-foreground">
-            You will be contacted if additional information is needed.
-          </p>
+      <div className="max-w-2xl mx-auto">
+        <EnquiryEmailReady draft={draft} saved={saved}>
           <Button
             variant="outline"
             className="mt-4 border-primary text-primary hover:bg-primary hover:text-primary-foreground"
-            onClick={() => setIsSubmitted(false)}
+            onClick={() => setDraft(null)}
           >
-            Submit Another Report
+            Prepare another report
           </Button>
-        </div>
+        </EnquiryEmailReady>
       </div>
     );
   }
@@ -638,6 +647,10 @@ const ConcernSubmissionForm = () => {
                 </>
               )}
             </Button>
+            <p className="text-xs text-muted-foreground text-center">
+              This prepares an email in your own email app to{' '}
+              <a href={ENQUIRY_MAILTO} className="text-primary underline">{ENQUIRY_EMAIL}</a>. Nothing is sent until you send it.
+            </p>
           </form>
         </Form>
       </div>

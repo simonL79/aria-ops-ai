@@ -2,6 +2,9 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { z } from 'zod';
 import { toast } from 'sonner';
+import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
+import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
+import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 import PublicLayout from '@/components/layout/PublicLayout';
 import SEO from '@/components/seo/SEO';
 import { Button } from '@/components/ui/button';
@@ -276,6 +279,7 @@ const LegalShieldIntakePage = () => {
   const [form, setForm] = useState<FormState>(initialState);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [draft, setDraft] = useState<EnquiryDraft | null>(null);
   const [files, setFiles] = useState<File[]>([]);
   const [isAnalysing, setIsAnalysing] = useState(false);
   const [suggestions, setSuggestions] = useState<TimelineEntry[]>([]);
@@ -529,11 +533,23 @@ const LegalShieldIntakePage = () => {
 
       if (error) throw error;
 
+      setDraft(
+        openEnquiryEmail('ARIA Legal Shield guided intake', [
+          ['Name', form.full_name],
+          ['Email', form.email],
+          ['Phone', form.phone],
+          ['Issue type', form.issue_type],
+          ['Urgency', urgencyLevels.find((u) => u.value === form.urgency)?.label ?? form.urgency],
+          ['What happened', form.issue_description],
+          ['Desired outcome', form.desired_outcome],
+          ['Evidence summary', form.evidence_summary],
+          ['Evidence files', uploadedFiles.map((f) => f.name).join(', ')],
+        ]),
+      );
       setSubmitted(true);
-      toast.success('Your guided intake has been received.');
     } catch (err) {
       console.error('Legal Shield intake submission failed');
-      toast.error('Something went wrong. Please try again or contact us directly.');
+      toast.error(`Your intake could not be saved. Please try again, or email your details to ${ENQUIRY_EMAIL}.`, { duration: 12000 });
     } finally {
       setIsSubmitting(false);
     }
@@ -557,12 +573,17 @@ const LegalShieldIntakePage = () => {
           {submitted ? (
             <div className="bg-card border border-primary/40 rounded-lg p-10 text-center">
               <CheckCircle2 className="h-12 w-12 text-primary mx-auto mb-4" />
-              <h1 className="text-3xl font-bold mb-4">Thank you: your intake is in.</h1>
+              <h1 className="text-3xl font-bold mb-4">Your intake email is ready to send</h1>
               <p className="text-muted-foreground text-lg mb-6 max-w-xl mx-auto">
-                We have received your guided intake. Our team will review your situation and respond
-                with your next steps, an evidence checklist and how ARIA Legal Shield can help you
-                prepare. Remember: this is not legal advice and does not replace a solicitor.
+                Your answers and any evidence files have been saved. To bring your intake to us, send the
+                prepared email to {ENQUIRY_EMAIL}. Remember: this is not legal advice and does not
+                replace a solicitor.
               </p>
+              {draft && (
+                <div className="mb-8">
+                  <EnquiryEmailReady draft={draft} saved />
+                </div>
+              )}
               <p className="text-sm text-muted-foreground mb-8 max-w-xl mx-auto">
                 Download your solicitor-ready case pack below, a structured PDF of your account and
                 evidence timeline you can take to any qualified legal professional.

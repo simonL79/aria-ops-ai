@@ -8,7 +8,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import { useAccordionResetOnRoute } from '@/hooks/useAccordionResetOnRoute';
-import { BRAND_EXPANSION, FOUNDER } from '@/lib/brand';
+import { BRAND_EXPANSION, FOUNDER, ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 
 interface FooterLink {
   to: string;
@@ -120,6 +120,10 @@ const Footer = () => {
                 <a href={FOUNDER.website} target="_blank" rel="me noopener" className="text-premium-silver hover:text-foreground transition-colors">simon-lindsay.com</a>
                 <a href={FOUNDER.nnsm} target="_blank" rel="me noopener" className="text-premium-silver hover:text-foreground transition-colors">nnsm.co.uk</a>
               </div>
+            </div>
+            <div className="text-sm" data-testid="footer-enquiries">
+              <p className="text-foreground/60 uppercase tracking-wider text-xs mb-1">Enquiries</p>
+              <a href={ENQUIRY_MAILTO} className="text-foreground font-semibold hover:underline break-all">{ENQUIRY_EMAIL}</a>
             </div>
           </div>
           <Accordion

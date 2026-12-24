@@ -312,7 +312,7 @@ const PrivacyNoticeManager = () => {
                     type="email"
                     value={formData.dpo_email}
                     onChange={(e) => setFormData({ ...formData, dpo_email: e.target.value })}
-                    placeholder="dpo@ariaops.co.uk"
+                    placeholder="simon@ariaops.co.uk"
                     required
                   />
                 </div>

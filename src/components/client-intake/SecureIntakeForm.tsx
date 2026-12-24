@@ -118,7 +118,7 @@ const SecureIntakeForm = () => {
       }
 
       console.log('A.R.I.A™ intake submitted successfully:', data);
-      toast.success('A.R.I.A™ intake submitted successfully! Our team will contact you within 4 hours.');
+      toast.success('Intake saved to the client intake records.');
       
       // Reset form
       setFormData({

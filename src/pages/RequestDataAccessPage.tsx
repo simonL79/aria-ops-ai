@@ -10,13 +10,16 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Checkbox } from '@/components/ui/checkbox';
-import { Shield, Send, ArrowLeft, Check } from 'lucide-react';
+import { Shield, Send, ArrowLeft } from 'lucide-react';
 import { toast } from 'sonner';
 import SEO from '@/components/seo/SEO';
+import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
+import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
+import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 
 const RequestDataAccessPage = () => {
   const navigate = useNavigate();
-  const [formSubmitted, setFormSubmitted] = useState(false);
+  const [draft, setDraft] = useState<EnquiryDraft | null>(null);
   const [requestType, setRequestType] = useState<string>('access');
   const [formData, setFormData] = useState({
     fullName: '',
@@ -44,20 +47,29 @@ const RequestDataAccessPage = () => {
       return;
     }
     
-    // In a real implementation, this would send the request to the backend
-    // For now, we'll just simulate a successful submission
-    toast.success("Request submitted successfully", {
-      description: "We've received your request and will process it within 30 days."
-    });
-    
-    setFormSubmitted(true);
+    const typeLabels: Record<string, string> = {
+      access: 'Data access (subject access request)',
+      delete: 'Data deletion',
+      rectify: 'Data correction',
+      restrict: 'Restrict processing',
+    };
+    setDraft(
+      openEnquiryEmail(`Data request: ${typeLabels[requestType] ?? requestType}`, [
+        ['Request type', typeLabels[requestType] ?? requestType],
+        ['Full name', formData.fullName],
+        ['Email', formData.email],
+        ['Identifiers', formData.identifiers],
+        ['Details', formData.details],
+        ['Confirmation', 'I confirm this request is about my own personal data.'],
+      ]),
+    );
   };
 
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
         title="Request Data Access: A.R.I.A™ Subject Access Request"
-        description="Submit a UK GDPR data subject access request to A.R.I.A™. We respond within statutory timeframes."
+        description="Prepare a UK GDPR data request to A.R.I.A™ by email to simon@ariaops.co.uk."
         path="/request-data-access"
       />
       {/* Sticky Navigation */}
@@ -80,11 +92,11 @@ const RequestDataAccessPage = () => {
             Back to GDPR Compliance
           </Button>
           
-          {!formSubmitted ? (
+          {!draft ? (
             <Card>
               <CardContent className="pt-6">
                 <p className="mb-6 text-muted-foreground">
-                  Use this form to submit a request regarding your personal data under GDPR. We will respond to your request within 30 days.
+                  Use this form to prepare a request regarding your personal data under UK GDPR. It opens an email in your own email app, addressed to simon@ariaops.co.uk. Your request is made when you send that email.
                 </p>
                 
                 <form onSubmit={handleSubmit} className="space-y-6">
@@ -198,37 +210,25 @@ const RequestDataAccessPage = () => {
                     className="w-full"
                   >
                     <Send className="mr-2 h-4 w-4" />
-                    Submit GDPR Request
+                    Prepare request email
                   </Button>
                 </form>
               </CardContent>
             </Card>
           ) : (
-            <Card>
-              <CardContent className="pt-6 text-center">
-                <div className="rounded-full bg-green-100 p-3 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                  <Check className="h-8 w-8 text-green-600" />
-                </div>
-                <h2 className="text-2xl font-bold mb-4">Request Submitted</h2>
-                <p className="mb-6">
-                  Thank you for submitting your request. We have received it and will process it within 30 days as required by GDPR regulations.
-                </p>
-                <p className="mb-8 text-muted-foreground">
-                  A confirmation email has been sent to your email address with your request reference number.
-                </p>
-                <Button 
-                  variant="outline" 
-                  onClick={() => navigate('/')}
-                >
-                  Return to Home
-                </Button>
-              </CardContent>
-            </Card>
+            <EnquiryEmailReady
+              draft={draft}
+              onEdit={() => setDraft(null)}
+              note="Your request is made when you send this email. Nothing has been logged by this page."
+            />
           )}
           
           <div className="mt-8 text-center text-sm text-muted-foreground">
             <p>Your information is handled in accordance with our Privacy Policy.</p>
-            <p className="mt-2">For urgent inquiries, please contact dpo@ariaops.co.uk</p>
+            <p className="mt-2">
+              For privacy and data-access enquiries, email{' '}
+              <a href={ENQUIRY_MAILTO} className="text-primary underline">{ENQUIRY_EMAIL}</a>.
+            </p>
           </div>
         </div>
       </main>

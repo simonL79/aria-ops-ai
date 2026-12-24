@@ -6,6 +6,17 @@ export const BRAND_NAME = 'A.R.I.A™';
 export const BRAND_EXPANSION = 'Artificial Reputation Intelligence Agent';
 export const SITE_URL = 'https://www.ariaops.co.uk';
 
+/** The only enquiry address for ariaops.co.uk. Confirmed by Simon Lindsay. */
+export const ENQUIRY_EMAIL = 'simon@ariaops.co.uk';
+export const ENQUIRY_MAILTO = `mailto:${ENQUIRY_EMAIL}`;
+export const ENQUIRY_CONTACT_POINT = {
+  '@type': 'ContactPoint',
+  contactType: 'customer enquiries',
+  email: ENQUIRY_EMAIL,
+  areaServed: 'GB',
+  availableLanguage: 'en-GB',
+} as const;
+
 export const FOUNDER = {
   name: 'Simon Lindsay',
   profilePath: '/simon-lindsay',
@@ -23,6 +34,8 @@ export const FOUNDER_PERSON_SCHEMA = {
   name: FOUNDER.name,
   url: `${SITE_URL}${FOUNDER.profilePath}`,
   jobTitle: 'Founder',
+  email: ENQUIRY_EMAIL,
+  contactPoint: ENQUIRY_CONTACT_POINT,
   worksFor: { '@type': 'Organization', name: BRAND_NAME, url: `${SITE_URL}/` },
   sameAs: [...FOUNDER_SAME_AS],
 };

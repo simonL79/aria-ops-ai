@@ -67,7 +67,7 @@ serve(async (req) => {
     <link>${baseUrl}/blog/${post.slug}</link>
     <guid isPermaLink="true">${baseUrl}/blog/${post.slug}</guid>
     <pubDate>${new Date(post.date).toUTCString()}</pubDate>
-    <author>simon@aria.com (${escapeXml(post.author)})</author>
+    <author>simon@ariaops.co.uk (${escapeXml(post.author)})</author>
     <category>${escapeXml(post.category)}</category>
   </item>`).join('')}
 </channel>
