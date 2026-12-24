@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { useScrollReveal } from '@/hooks/useScrollReveal';
+import Reveal, { Eyebrow } from '@/components/home/Reveal';
 import { ENQUIRY_EMAIL, PRICE_LADDER, PLAN_LIMITATIONS, BILLING_TERMS, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_LIMITS, LEGAL_SHIELD_FAIR_USE } from '@/lib/brand';
 
 export const faqs = [
@@ -68,51 +68,45 @@ export const homeFaqSchema = {
 };
 
 const FAQSection = () => {
-  const { ref, visible } = useScrollReveal(0.1);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="py-28 md:py-36 bg-background">
-      <div ref={ref} className={`container mx-auto px-6 max-w-3xl transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
-        <div className="text-center mb-16">
-          <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">
-            Questions
-          </span>
-          <h2 className="font-display text-3xl md:text-5xl font-semibold mt-4 text-foreground">
-            Frequently asked questions
-          </h2>
-        </div>
+    <section id="questions" className="scroll-mt-24 border-b border-border bg-card/40">
+      <Reveal className="container mx-auto px-6 py-20 md:py-28">
+        <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-4">
+            <Eyebrow>Questions</Eyebrow>
+            <h2 className="mt-5 font-display text-4xl font-normal leading-tight text-foreground md:text-5xl">
+              Frequently asked questions
+            </h2>
+          </div>
 
-        <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <div
-              key={index}
-              className="glass-card overflow-hidden hover:border-primary/30 transition-colors"
-            >
-              <button
-                onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                className="w-full flex items-center justify-between px-6 py-5 text-left text-foreground font-medium text-lg"
-              >
-                {faq.question}
-                <ChevronDown
-                  className={`h-5 w-5 text-primary transition-transform duration-300 flex-shrink-0 ml-4 ${
-                    openIndex === index ? 'rotate-180' : ''
-                  }`}
-                />
-              </button>
-              <div
-                className={`overflow-hidden transition-all duration-300 ${
-                  openIndex === index ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
-                }`}
-              >
-                <p className="px-6 pb-5 text-muted-foreground leading-relaxed">
-                  {faq.answer}
-                </p>
-              </div>
-            </div>
-          ))}
+          <div className="border-t border-border lg:col-span-8">
+            {faqs.map((faq, index) => {
+              const open = openIndex === index;
+              return (
+                <div key={faq.question} className="border-b border-border">
+                  <h3>
+                    <button
+                      type="button"
+                      onClick={() => setOpenIndex(open ? null : index)}
+                      aria-expanded={open}
+                      aria-controls={`faq-panel-${index}`}
+                      className="flex w-full items-center justify-between gap-6 py-5 text-left font-display text-xl text-foreground"
+                    >
+                      {faq.question}
+                      <ChevronDown className={`h-5 w-5 shrink-0 text-primary transition-transform duration-300 motion-reduce:transition-none ${open ? 'rotate-180' : ''}`} />
+                    </button>
+                  </h3>
+                  <div id={`faq-panel-${index}`} hidden={!open}>
+                    <p className="max-w-2xl pb-6 leading-relaxed text-muted-foreground">{faq.answer}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 };

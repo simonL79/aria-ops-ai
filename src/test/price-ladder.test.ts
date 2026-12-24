@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { PRICE_LADDER, BILLING_TERMS, PLAN_COMPARISON, LEGAL_SHIELD_SCOPE, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH, LEGAL_SHIELD_DEFEND_OPEN_MATTERS } from '@/lib/brand';
+import { PRICE_LADDER, BILLING_TERMS, PLAN_COMPARISON, LEGAL_SHIELD_SCOPE, LEGAL_SHIELD_STATEMENT, LEGAL_SHIELD_LIMITS, LEGAL_SHIELD_FAIR_USE } from '@/lib/brand';
 import { faqs } from '@/components/sections/FAQSection';
 
 const read = (f: string) => readFileSync(f, 'utf8');
@@ -90,16 +90,19 @@ describe('ARIA Legal Shield', () => {
     for (const text of [read('public/llms.txt'), read('supabase/functions/chat/index.ts').replace('Never offer unlimited guidance or drafting', '')]) expect(text).not.toMatch(/unlimited/i);
   });
 
-  it('gives Monitor no case pack, Protect a stated number of evidence packs and Defend case preparation with priority solicitor hand-off', () => {
+  it('gives Monitor no case pack, Protect evidence preparation and Defend case preparation with priority solicitor hand-off, with no invented limit', () => {
     const [monitor, protect, defend] = PRICE_LADDER.map((p) => p.legalShield);
     expect(monitor).toBe('No Legal Shield case pack');
-    expect(protect).toBe(`Legal Shield evidence preparation, up to ${LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH} evidence pack per month`);
-    expect(defend).toBe(`Legal Shield case preparation and priority solicitor hand-off, up to ${LEGAL_SHIELD_DEFEND_OPEN_MATTERS} open matters at a time`);
+    expect(protect).toBe('Legal Shield evidence preparation, allowance quoted on application');
+    expect(defend).toBe('Legal Shield case preparation and priority solicitor hand-off, allowance quoted on application');
     expect(PLAN_COMPARISON.some((row) => row.label === 'Legal Shield')).toBe(true);
+    const unapproved = /up to \d+|\d+ (?:evidence )?packs?\b|\d+ open matters|do not carry over/i;
+    for (const text of [JSON.stringify(faqs), JSON.stringify(PRICE_LADDER), JSON.stringify(PLAN_COMPARISON), LEGAL_SHIELD_LIMITS.join(' '), LEGAL_SHIELD_FAIR_USE, read('public/llms.txt'), read('supabase/functions/chat/index.ts'), read('supabase/functions/create-checkout/index.ts')]) {
+      expect(text).not.toMatch(unapproved);
+    }
     for (const text of [JSON.stringify(faqs), read('public/llms.txt'), read('supabase/functions/chat/index.ts')]) {
       expect(text).toMatch(/No Legal Shield case pack|no Legal Shield case pack|does not include a Legal Shield case pack/);
-      expect(text).toMatch(/up to 1 (?:Legal Shield )?evidence pack per month/);
-      expect(text).toMatch(/up to 2 open matters at a time/);
+      expect(text).toMatch(/allowances? (?:is|are) quoted on application|allowance quoted on application/i);
     }
   });
 
@@ -121,7 +124,7 @@ describe('ARIA Legal Shield', () => {
 
   it('serves /pricing as a real page linked from the header and footer', () => {
     expect(read('src/App.tsx')).toContain('<Route path="/pricing" element={<PricingPage />} />');
-    expect(read('src/components/layout/PublicLayout.tsx')).toContain('to="/pricing"');
+    expect(read('src/components/layout/PublicLayout.tsx')).toContain("to: '/pricing'");
     expect(read('src/components/layout/Footer.tsx')).toContain("to: '/pricing'");
     expect(read('public/sitemap.xml')).toContain('https://www.ariaops.co.uk/pricing<');
   });

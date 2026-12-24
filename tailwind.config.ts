@@ -21,8 +21,8 @@ export default {
 		extend: {
 			fontFamily: {
 				sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'sans-serif'],
-				heading: ['Outfit', 'Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-				display: ['Outfit', 'Inter', 'system-ui', 'sans-serif'],
+				heading: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+				display: ['Newsreader', 'Georgia', 'Times New Roman', 'serif'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
@@ -50,6 +50,12 @@ export default {
 					DEFAULT: 'hsl(var(--accent))',
 					foreground: 'hsl(var(--accent-foreground))'
 				},
+				info: {
+					DEFAULT: 'hsl(var(--info))',
+					foreground: 'hsl(var(--info-foreground))'
+				},
+				paper: 'hsl(var(--paper))',
+				ink: 'hsl(var(--ink))',
 				success: {
 					DEFAULT: 'hsl(var(--success))',
 					foreground: 'hsl(var(--success-foreground))'
@@ -80,25 +86,25 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// A.R.I.A luxury dark intelligence palette
+				// A.R.I.A midnight navy and gold palette
 				corporate: {
-					dark: '#15121F',          // primary background
-					darkSecondary: '#211B33', // panel surfaces
-					darkTertiary: '#1C172B',  // card surface
-					gray: '#94A3B8',
-					lightGray: '#CBD5E1',
-					accent: '#8B5CF6',        // champagne gold
-					accentDark: '#6D28D9',
+					dark: '#0B1322',          // primary background
+					darkSecondary: '#16233B', // panel surfaces
+					darkTertiary: '#111C30',  // card surface
+					gray: '#B5AFA3',
+					lightGray: '#D9D3C7',
+					accent: '#C9A45C',        // restrained gold
+					accentDark: '#A98643',
 					info: '#38BDF8',          // AI blue
-					border: '#2A2440',
-					borderLight: '#211B33'
+					border: '#26344F',
+					borderLight: '#16233B'
 				},
 				brand: {
-					DEFAULT: '#8B5CF6',
-					light: '#A78BFA',
-					dark: '#6D28D9',
-					navy: '#15121F',
-					panel: '#211B33'
+					DEFAULT: '#C9A45C',
+					light: '#DCC38D',
+					dark: '#A98643',
+					navy: '#0B1322',
+					panel: '#16233B'
 				},
 				alert: {
 					negative: '#B91C1C',
@@ -106,11 +112,11 @@ export default {
 					positive: '#15803D'
 				},
 				premium: {
-					black: '#15121F',
-					darkGray: '#211B33',
-					gray: '#94A3B8',
-					silver: '#CBD5E1',
-					gold: '#8B5CF6'
+					black: '#0B1322',
+					darkGray: '#16233B',
+					gray: '#B5AFA3',
+					silver: '#D9D3C7',
+					gold: '#C9A45C'
 				}
 			},
 			borderRadius: {

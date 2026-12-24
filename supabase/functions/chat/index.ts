@@ -36,7 +36,7 @@ Plan scope:
 - Monitor at £29 per month: monthly search and AI description check, evidence log, alert summary and self-serve next steps
 - Protect at £97 per month: weekly monitoring, priority alerts, correction plan with owner, due date and next step, monthly report
 - Defend at £397 per month: daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation
-- Legal Shield has no separate price or membership. Monitor includes no Legal Shield case pack. Protect includes Legal Shield evidence preparation, up to 1 evidence pack per month. Defend includes Legal Shield case preparation and priority solicitor hand-off, up to 2 open matters at a time. Fair use applies and unused packs do not carry over
+- Legal Shield has no separate price or membership. Monitor includes no Legal Shield case pack. Protect includes Legal Shield evidence preparation. Defend includes Legal Shield case preparation and priority solicitor hand-off. Allowances are quoted on application; never state a number of packs or matters. Fair use applies
 - Legal Shield is not a law firm and not legal advice. Never offer unlimited guidance or drafting. Regulated legal work is done only by a qualified solicitor under a separate engagement, and solicitor fees are separate
 - Never say customers can cancel at any time or that there is no minimum term
 - Monitoring frequencies are not response-time promises. No guarantee of correction or removal. Private consultation is not legal advice

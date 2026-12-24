@@ -2,16 +2,15 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Button } from "@/components/ui/button";
-import { Check, Loader2 } from 'lucide-react';
-import { useScrollReveal } from '@/hooks/useScrollReveal';
+import { Loader2 } from 'lucide-react';
+import Reveal, { Eyebrow } from '@/components/home/Reveal';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
-import { PRICE_LADDER, PLAN_COMPARISON, PLAN_LIMITATIONS, BILLING_TERMS } from '@/lib/brand';
+import { PRICE_LADDER, PLAN_COMPARISON, PLAN_LIMITATIONS, BILLING_TERMS, ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 
 type PlanId = 'basic' | 'individual' | 'pro';
 
 const PricingSection = () => {
-  const { ref, visible } = useScrollReveal(0.1);
   const navigate = useNavigate();
   const [loadingPlan, setLoadingPlan] = useState<PlanId | null>(null);
 
@@ -66,63 +65,46 @@ const PricingSection = () => {
     price: `£${plan.monthlyGbp}`,
     period: '/month',
     buttonText: `Choose ${plan.name}`,
-    popular: plan.id === 'individual',
   }));
 
   return (
-    <section id="pricing" className="scroll-mt-24 py-28 md:py-36 bg-background">
-      <div ref={ref} className={`container mx-auto px-6 transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}>
-        <div className="max-w-2xl mx-auto text-center mb-16">
-          <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">
-            Plans
-          </span>
-          <h2 className="font-display text-3xl md:text-5xl font-semibold mt-4 text-foreground">
+    <section id="pricing" className="scroll-mt-24 border-b border-border">
+      <Reveal className="container mx-auto px-6 py-20 md:py-28">
+        <div className="max-w-2xl">
+          <Eyebrow>Plans</Eyebrow>
+          <h2 className="mt-5 font-display text-4xl font-normal leading-tight text-foreground md:text-5xl">
             Monitor. Protect. Defend.
           </h2>
+          <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
+            Three monthly plans, each with a defined scope. Prices include VAT.
+          </p>
         </div>
-        
-        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-          {plans.map((plan, index) => (
-            <div 
-              key={index} 
-              className={`glass-card p-8 transition-colors hover:border-primary/30 ${
-                plan.popular ? 'border-2 !border-primary' : ''
-              } relative`}
-            >
-              {plan.popular && (
-                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                  <span className="bg-primary text-primary-foreground px-4 py-1 rounded-full text-sm font-bold whitespace-nowrap">
-                    Weekly monitoring
-                  </span>
-                </div>
-              )}
-              
-              <h3 className="font-display text-2xl font-semibold mb-4 text-primary">{plan.name}</h3>
-              <div className="mb-6">
-                <span className="text-3xl font-bold text-foreground">{plan.price}</span>
-                <span className="text-muted-foreground">{plan.period}</span>
-              </div>
-              <p className="text-card-foreground mb-6">{plan.description}</p>
-              
-              <ul className="space-y-3 mb-6">
-                {plan.features.map((feature, featureIndex) => (
-                  <li key={featureIndex} className="flex items-start">
-                    <Check className="h-5 w-5 text-primary mr-3 mt-0.5 flex-shrink-0" />
-                    <span className="text-muted-foreground">{feature}</span>
-                  </li>
+
+        <div className="mt-12 grid gap-px overflow-hidden rounded-md border border-border bg-border md:grid-cols-3">
+          {plans.map((plan) => (
+            <div key={plan.id} className="flex flex-col bg-background p-7 md:p-8" data-testid={`plan-${plan.id}`}>
+              <h3 className="font-display text-3xl font-normal text-foreground">{plan.name}</h3>
+              <p className="mt-4 flex items-baseline gap-1.5">
+                <span className="font-display text-5xl text-foreground">{plan.price}</span>
+                <span className="text-sm text-muted-foreground">per month, VAT included</span>
+              </p>
+              <p className="mt-4 min-h-[3rem] leading-relaxed text-muted-foreground">{plan.description}</p>
+
+              <ul className="mt-6 flex-1 divide-y divide-border border-y border-border text-[15px]">
+                {plan.features.map((feature) => (
+                  <li key={feature} className="py-3 text-foreground">{feature}</li>
                 ))}
               </ul>
-              <p className="text-sm text-muted-foreground border-t border-border pt-4 mb-8" data-testid={`legal-shield-${plan.id}`}>
+              <p className="mt-5 text-sm leading-relaxed text-muted-foreground" data-testid={`legal-shield-${plan.id}`}>
                 {plan.legalShield}
               </p>
-              
+
               <Button
                 onClick={() => handleCheckout(plan.id)}
                 disabled={loadingPlan !== null}
-                className={`w-full py-3 ${
-                  plan.popular
-                    ? 'bg-primary hover:bg-primary/90 text-primary-foreground'
-                    : 'bg-secondary hover:bg-secondary/80 text-secondary-foreground border border-border'
+                variant={plan.id === 'individual' ? 'default' : 'outline'}
+                className={`mt-7 h-12 w-full rounded-sm text-sm font-medium tracking-wide ${
+                  plan.id === 'individual' ? '' : 'border-primary/60 bg-transparent text-foreground hover:bg-primary/10 hover:text-foreground'
                 }`}
               >
                 {loadingPlan === plan.id ? (
@@ -138,27 +120,51 @@ const PricingSection = () => {
           ))}
         </div>
 
-        <div className="max-w-5xl mx-auto mt-12">
-          <h3 className="font-display text-2xl font-semibold mb-6 text-foreground">Compare the three plans</h3>
-          <div className="overflow-x-auto rounded-xl border border-border" tabIndex={0} role="region" aria-label="Plan comparison">
-            <table className="w-full min-w-[680px] text-sm text-left">
+        <div className="mt-16">
+          <h3 className="font-display text-3xl font-normal text-foreground">Compare the three plans</h3>
+
+          {/* Phone: one block per row, no sideways scrolling */}
+          <dl className="mt-6 divide-y divide-border border-y border-border md:hidden" data-testid="plan-comparison-mobile">
+            {PLAN_COMPARISON.map((row) => (
+              <div key={row.label} className="py-5">
+                <dt className="text-[11px] font-medium uppercase tracking-[0.2em] text-primary">{row.label}</dt>
+                <dd className="mt-3 space-y-2.5 text-sm">
+                  {row.values.map((value, i) => (
+                    <p key={i} className="grid grid-cols-[5rem_1fr] gap-3">
+                      <span className="font-medium text-foreground">{plans[i].name}</span>
+                      <span className="text-muted-foreground">{value}</span>
+                    </p>
+                  ))}
+                </dd>
+              </div>
+            ))}
+          </dl>
+
+          <div className="mt-6 hidden overflow-x-auto rounded-md border border-border md:block" tabIndex={0} role="region" aria-label="Plan comparison">
+            <table className="w-full text-left text-sm">
               <caption className="sr-only">Monthly A.R.I.A plan comparison</caption>
-              <thead className="bg-secondary text-foreground">
-                <tr><th scope="col" className="p-4">Included support</th>{plans.map((plan) => <th scope="col" key={plan.id} className="p-4">{plan.name}<span className="block font-normal text-muted-foreground">{plan.price} per month</span></th>)}</tr>
+              <thead className="bg-card text-foreground">
+                <tr><th scope="col" className="p-5 text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">Included support</th>{plans.map((plan) => <th scope="col" key={plan.id} className="p-5 font-display text-xl font-normal">{plan.name}<span className="mt-1 block font-sans text-sm text-muted-foreground">{plan.price} per month</span></th>)}</tr>
               </thead>
-              <tbody>{PLAN_COMPARISON.map((row) => <tr key={row.label} className="border-t border-border"><th scope="row" className="p-4 font-medium text-foreground">{row.label}</th>{row.values.map((value, i) => <td key={i} className="p-4 text-muted-foreground align-top">{value}</td>)}</tr>)}</tbody>
+              <tbody>{PLAN_COMPARISON.map((row) => <tr key={row.label} className="border-t border-border"><th scope="row" className="p-5 align-top font-medium text-foreground">{row.label}</th>{row.values.map((value, i) => <td key={i} className="p-5 align-top text-muted-foreground">{value}</td>)}</tr>)}</tbody>
             </table>
           </div>
-          <p className="mt-6 text-sm text-muted-foreground leading-relaxed">{PLAN_LIMITATIONS}</p>
-          <div className="mt-6 glass-card p-6">
-            <h3 className="text-lg font-semibold text-foreground mb-2">Billing, renewal and cancellation</h3>
-            <p className="text-sm text-muted-foreground leading-relaxed">{BILLING_TERMS} <Link to="/terms" className="text-primary underline">Read current terms</Link>.</p>
+
+          <div className="mt-10 grid gap-10 md:grid-cols-2">
+            <div className="border-t border-border pt-6">
+              <h3 className="font-display text-2xl font-normal text-foreground">Billing, renewal and cancellation</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{BILLING_TERMS} <Link to="/terms" className="text-primary underline underline-offset-4">Read current terms</Link>.</p>
+            </div>
+            <div className="border-t border-border pt-6">
+              <h3 className="font-display text-2xl font-normal text-foreground">What the plans do not promise</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{PLAN_LIMITATIONS}</p>
+            </div>
           </div>
-          <p className="mt-6 text-sm text-muted-foreground">Legal Shield is part of the plans and has no separate fee. <Link to="/services/legal-shield#plans" className="text-primary underline">See Legal Shield limits, fair use and exclusions</Link>.</p>
-          <p className="mt-3 text-sm text-muted-foreground">Private audits, campaigns and enterprise programmes are quoted on application. <Link to="/contact" className="text-primary underline">Discuss a private engagement</Link> or email{' '}
-            <a href="mailto:simon@ariaops.co.uk" className="text-primary underline">simon@ariaops.co.uk</a>.</p>
+          <p className="mt-8 text-sm text-muted-foreground">Legal Shield is part of the plans and has no separate fee. <Link to="/services/legal-shield#plans" className="text-primary underline underline-offset-4">See Legal Shield limits, fair use and exclusions</Link>.</p>
+          <p className="mt-3 text-sm text-muted-foreground">Private audits, campaigns and enterprise programmes are quoted on application. <Link to="/contact" className="text-primary underline underline-offset-4">Discuss a private engagement</Link> or email{' '}
+            <a href={ENQUIRY_MAILTO} className="text-primary underline underline-offset-4">{ENQUIRY_EMAIL}</a>.</p>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 };

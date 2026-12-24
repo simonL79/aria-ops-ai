@@ -19,13 +19,13 @@ const PLAN_PRICES: Record<string, { name: string; description: string; amount: n
   },
   "individual": {
     name: "A.R.I.A™ Protect",
-    description: "Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report. Legal Shield evidence preparation, up to 1 evidence pack per month",
+    description: "Weekly monitoring, priority alerts, correction plan with owner, due date and next step, and monthly report. Legal Shield evidence preparation, allowance quoted on application",
     amount: 9700,
     interval: "month",
   },
   "pro": {
     name: "A.R.I.A™ Defend",
-    description: "Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation. Legal Shield case preparation and priority solicitor hand-off, up to 2 open matters at a time",
+    description: "Daily monitoring, named case owner, crisis response planning, lawful correction/removal requests, weekly report and private consultation. Legal Shield case preparation and priority solicitor hand-off, allowance quoted on application",
     amount: 39700,
     interval: "month",
   },

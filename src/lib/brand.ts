@@ -49,11 +49,10 @@ export const LAWFUL_COMMITMENTS = [
 ] as const;
 
 /**
- * Legal Shield allowances per plan. Change the numbers here only: every page,
- * the FAQ and the tests read them from this file.
+ * Legal Shield allowances per plan have not been confirmed by Simon Lindsay.
+ * Until they are, no number is shown anywhere: the allowance is quoted on application.
  */
-export const LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH = 1;
-export const LEGAL_SHIELD_DEFEND_OPEN_MATTERS = 2;
+export const LEGAL_SHIELD_ALLOWANCE = 'allowance quoted on application';
 
 /** What ARIA Legal Shield is. Nothing outside this list is offered. */
 export const LEGAL_SHIELD_SCOPE = [
@@ -69,13 +68,13 @@ export const LEGAL_SHIELD_STATEMENT = 'ARIA Legal Shield™ is not a law firm an
 
 export const LEGAL_SHIELD_LIMITS = [
   'Monitor does not include a Legal Shield case pack.',
-  `Protect includes up to ${LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH} Legal Shield evidence pack per month, covering one matter: organised evidence, a chronology and a document checklist. Unused packs do not carry over.`,
-  `Defend includes Legal Shield case preparation for up to ${LEGAL_SHIELD_DEFEND_OPEN_MATTERS} open matters at a time, including draft letters for solicitor review and a solicitor hand-off file.`,
+  'Protect includes Legal Shield evidence preparation: organised evidence, a chronology and a document checklist. The allowance is quoted on application.',
+  'Defend includes Legal Shield case preparation, including draft letters for solicitor review and a solicitor hand-off file. The allowance is quoted on application.',
   'Priority hand-off on Defend means your file is prepared ahead of other requests. It is not a promise about timing.',
   'Draft letters are prepared for solicitor review only. A.R.I.A™ does not send letters or file requests on your behalf.',
 ] as const;
 
-export const LEGAL_SHIELD_FAIR_USE = 'Fair use applies. Each pack or matter covers one dispute concerning one person or organisation, based on the material you provide and public sources. Very large evidence sets, urgent work or several related disputes may need a separate engagement, quoted on application.';
+export const LEGAL_SHIELD_FAIR_USE = 'Fair use applies. Legal Shield work is based on the material you provide and public sources. Very large evidence sets, urgent work or several related disputes may need a separate engagement, quoted on application.';
 
 export const LEGAL_SHIELD_EXCLUSIONS = [
   'Legal advice on your situation, or an opinion on your prospects',
@@ -88,8 +87,8 @@ export const LEGAL_SHIELD_EXCLUSIONS = [
 /** The only public A.R.I.A prices. Everything else is quoted on application. */
 export const PRICE_LADDER = [
   { id: 'basic', name: 'Monitor', monthlyGbp: 29, description: 'Understand how you appear in search and AI descriptions.', features: ['Monthly search and AI description check', 'Evidence log', 'Alert summary', 'Self-serve next steps'], legalShield: 'No Legal Shield case pack' },
-  { id: 'individual', name: 'Protect', monthlyGbp: 97, description: 'Turn priority alerts into a clear correction plan.', features: ['Weekly monitoring', 'Priority alerts', 'Correction plan', 'Owner, due date and next step', 'Monthly report'], legalShield: `Legal Shield evidence preparation, up to ${LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH} evidence pack per month` },
-  { id: 'pro', name: 'Defend', monthlyGbp: 397, description: 'Case-led support for complex reputation concerns.', features: ['Daily monitoring', 'Named case owner', 'Crisis response planning', 'Lawful correction/removal requests', 'Weekly report', 'Private consultation'], legalShield: `Legal Shield case preparation and priority solicitor hand-off, up to ${LEGAL_SHIELD_DEFEND_OPEN_MATTERS} open matters at a time` },
+  { id: 'individual', name: 'Protect', monthlyGbp: 97, description: 'Turn priority alerts into a clear correction plan.', features: ['Weekly monitoring', 'Priority alerts', 'Correction plan', 'Owner, due date and next step', 'Monthly report'], legalShield: `Legal Shield evidence preparation, ${LEGAL_SHIELD_ALLOWANCE}` },
+  { id: 'pro', name: 'Defend', monthlyGbp: 397, description: 'Case-led support for complex reputation concerns.', features: ['Daily monitoring', 'Named case owner', 'Crisis response planning', 'Lawful correction/removal requests', 'Weekly report', 'Private consultation'], legalShield: `Legal Shield case preparation and priority solicitor hand-off, ${LEGAL_SHIELD_ALLOWANCE}` },
 ] as const;
 
 export const PLAN_COMPARISON = [
@@ -97,7 +96,7 @@ export const PLAN_COMPARISON = [
   { label: 'Alerts', values: ['Alert summary', 'Priority alerts', 'Case-owner review'] },
   { label: 'Action support', values: ['Evidence log and self-serve next steps', 'Correction plan with owner, due date and next step', 'Crisis response planning and lawful correction/removal requests'] },
   { label: 'Reporting', values: ['Alert summary and evidence log', 'Monthly report', 'Weekly report'] },
-  { label: 'Legal Shield', values: ['No Legal Shield case pack', `Evidence preparation: up to ${LEGAL_SHIELD_PROTECT_PACKS_PER_MONTH} evidence pack per month`, `Case preparation and priority solicitor hand-off: up to ${LEGAL_SHIELD_DEFEND_OPEN_MATTERS} open matters at a time`] },
+  { label: 'Legal Shield', values: ['No Legal Shield case pack', `Evidence preparation, ${LEGAL_SHIELD_ALLOWANCE}`, `Case preparation and priority solicitor hand-off, ${LEGAL_SHIELD_ALLOWANCE}`] },
   { label: 'Personal support', values: ['Self-serve', 'Plan with assigned owner for each next step', 'Named case owner and private consultation'] },
 ] as const;
 

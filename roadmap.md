@@ -25,3 +25,12 @@
 - [x] Replace other addresses; add contact to footer, legal pages, FAQ, schema, llms.txt, chat script.
 - [x] Add checks; run tests and preview check.
 - [ ] Waiting on Simon: restore an email sender if forms should send by themselves; decide on stored copies; deploy chat script and publish.
+
+# Calm premium redesign (preview only)
+
+- [x] Navy, off-white and gold palette, editorial type, text wordmark.
+- [x] New homepage flow with illustrative briefing visuals.
+- [x] Header, footer, pricing, questions and assessment form restyled.
+- [x] Replace unconfirmed Legal Shield limits with "quoted on application" everywhere.
+- [x] Tests, claims search and desktop/phone preview check.
+- [ ] Waiting on Simon: real Legal Shield allowances for Protect and Defend; publish and deploy when approved.

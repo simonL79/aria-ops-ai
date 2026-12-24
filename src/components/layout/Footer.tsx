@@ -35,8 +35,8 @@ const Footer = () => {
   const linkClass = (path: string) => {
     const isLegalActive = legalPaths.has(path) && pathname === path;
     return isLegalActive
-      ? 'text-[#8B5CF6] font-medium'
-      : 'text-premium-silver hover:text-foreground transition-colors';
+      ? 'text-primary font-medium'
+      : 'text-muted-foreground hover:text-foreground transition-colors';
   };
 
   const groups: FooterGroup[] = [
@@ -45,9 +45,10 @@ const Footer = () => {
       links: [
         { to: '/services/brand-protection', label: 'Brand Protection' },
         { to: '/services/legal-shield', label: 'ARIA Legal Shield' },
+        { to: '/services/legal-shield/athletes', label: 'Legal Shield for Sport' },
         { to: '/services/remove-google-reviews', label: 'Remove Google Reviews' },
         { to: '/services/online-impersonation-uk', label: 'Online Impersonation (UK)' },
-        { to: '/scan', label: 'Free Threat Scan' },
+        { to: '/scan', label: 'Reputation Scan' },
       ],
     },
     {
@@ -105,25 +106,25 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-premium-black text-premium-silver py-8 text-center">
-      <div className="container mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-start mb-6 gap-8">
-          <div className="flex flex-col items-start text-left gap-3 mb-2 md:mb-0 md:max-w-[220px]">
-            <Logo variant="light" size="xl" />
-            <p className="text-xs text-foreground/70">{BRAND_EXPANSION}</p>
+    <footer className="border-t border-border bg-background text-muted-foreground" data-testid="site-footer">
+      <div className="container mx-auto px-6 py-14 md:py-20">
+        <div className="grid gap-12 lg:grid-cols-12">
+          <div className="space-y-8 text-left lg:col-span-3">
+            <Logo size="xl" tagline={false} />
+            <p className="text-sm text-foreground">{BRAND_EXPANSION}</p>
             <div className="text-sm" data-testid="footer-founder">
-              <p className="text-foreground/60 uppercase tracking-wider text-xs mb-1">Founder</p>
-              <Link to={FOUNDER.profilePath} className="text-foreground font-semibold hover:underline">
+              <p className="mb-2 text-[11px] font-medium uppercase tracking-[0.2em] text-primary">Founder</p>
+              <Link to={FOUNDER.profilePath} className="font-display text-xl text-foreground hover:underline underline-offset-4">
                 {FOUNDER.name}
               </Link>
-              <div className="flex flex-col gap-1 mt-1">
-                <a href={FOUNDER.website} target="_blank" rel="me noopener" className="text-premium-silver hover:text-foreground transition-colors">simon-lindsay.com</a>
-                <a href={FOUNDER.nnsm} target="_blank" rel="me noopener" className="text-premium-silver hover:text-foreground transition-colors">nnsm.co.uk</a>
+              <div className="mt-2 flex flex-col gap-1.5">
+                <a href={FOUNDER.website} target="_blank" rel="me noopener" className="hover:text-foreground transition-colors">simon-lindsay.com</a>
+                <a href={FOUNDER.nnsm} target="_blank" rel="me noopener" className="hover:text-foreground transition-colors">nnsm.co.uk</a>
               </div>
             </div>
             <div className="text-sm" data-testid="footer-enquiries">
-              <p className="text-foreground/60 uppercase tracking-wider text-xs mb-1">Enquiries</p>
-              <a href={ENQUIRY_MAILTO} className="text-foreground font-semibold hover:underline break-all">{ENQUIRY_EMAIL}</a>
+              <p className="mb-2 text-[11px] font-medium uppercase tracking-[0.2em] text-primary">Enquiries</p>
+              <a href={ENQUIRY_MAILTO} className="break-all text-foreground underline decoration-primary/60 underline-offset-4 hover:decoration-primary">{ENQUIRY_EMAIL}</a>
             </div>
           </div>
           <Accordion
@@ -132,19 +133,19 @@ const Footer = () => {
             collapsible
             value={openItem}
             onValueChange={setOpenItem}
-            className="w-full md:w-auto md:grid md:grid-cols-5 gap-x-8 gap-y-3 text-sm text-left"
+            className="w-full gap-x-8 gap-y-3 text-left text-sm md:grid md:grid-cols-5 lg:col-span-9"
           >
             {groups.map((group) => (
               <AccordionItem
                 key={group.title}
                 value={group.title}
-                className="border-b border-premium-darkGray md:border-none"
+                className="border-b border-border md:border-none"
               >
-                <AccordionTrigger className="text-foreground/60 uppercase tracking-wider text-xs py-3 hover:no-underline">
+                <AccordionTrigger className="py-4 text-[11px] font-medium uppercase tracking-[0.2em] text-foreground hover:no-underline md:py-3">
                   {group.title}
                 </AccordionTrigger>
-                <AccordionContent className="pb-3 pt-0">
-                  <div className="flex flex-col gap-2">
+                <AccordionContent className="pb-4 pt-0">
+                  <div className="flex flex-col gap-2.5">
                     {group.links.map((link) => (
                       <Link
                         key={link.to}
@@ -160,13 +161,11 @@ const Footer = () => {
             ))}
           </Accordion>
         </div>
-        <div className="border-t border-premium-darkGray pt-6 mt-6">
-          <div className="flex flex-col items-center gap-4">
-            <p className="text-xs text-premium-silver/80 max-w-2xl">
-              Lawful methods only. No guarantee of removal or suppression. We do not hack accounts, access private messages or impersonate anyone. Legal content is general information only and is not legal advice.
-            </p>
-            <p>&copy; {new Date().getFullYear()} A.R.I.A™ {BRAND_EXPANSION}. Founded by {FOUNDER.name}.</p>
-          </div>
+        <div className="mt-12 border-t border-border pt-8 text-left">
+          <p className="max-w-3xl text-xs leading-relaxed">
+            Lawful methods only. No guarantee of removal or suppression. We do not hack accounts, access private messages or impersonate anyone. Legal content is general information only and is not legal advice.
+          </p>
+          <p className="mt-4 text-xs">&copy; {new Date().getFullYear()} A.R.I.A™ {BRAND_EXPANSION}. Founded by {FOUNDER.name}.</p>
         </div>
       </div>
     </footer>

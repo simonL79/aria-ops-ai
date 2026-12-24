@@ -9,6 +9,7 @@ import { z } from 'zod';
 import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
 import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
 import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
+import { Eyebrow } from '@/components/home/Reveal';
 
 const contactSchema = z.object({
   fullName: z.string().trim().min(2, 'Name must be at least 2 characters').max(100),
@@ -76,104 +77,111 @@ const ContactFormSection = () => {
     setIsSubmitting(false);
   };
 
-  const inputClasses = "bg-secondary border-border text-foreground placeholder-muted-foreground focus:border-primary focus:outline-none";
+  const inputClasses = "h-12 rounded-sm border-border bg-background text-base text-foreground placeholder:text-muted-foreground focus-visible:ring-primary";
 
   return (
-    <section className="bg-background py-28 md:py-36">
-      <div className="container mx-auto px-6">
-        <div className="max-w-2xl mx-auto">
-          <div className="text-center mb-8">
-            <span className="text-[11px] font-medium tracking-[0.25em] uppercase text-primary/80">
-              Confidential intake
-            </span>
-            <h2 className="font-display text-2xl md:text-3xl font-semibold text-foreground mt-4">
-              Get a comprehensive assessment of your digital risk profile. Our experts identify vulnerabilities and provide a strategic roadmap.
+    <section id="assessment" className="scroll-mt-24" data-testid="assessment">
+      <div className="container mx-auto px-6 py-20 md:py-28">
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <Eyebrow>Confidential assessment</Eyebrow>
+            <h2 className="mt-5 font-display text-4xl font-normal leading-tight text-foreground md:text-5xl">
+              Tell us what concerns you.
             </h2>
+            <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
+              A short note is enough to begin.
+            </p>
+            <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
+              This form prepares an email in your own email app, addressed to{' '}
+              <a href={ENQUIRY_MAILTO} className="text-primary underline underline-offset-4">{ENQUIRY_EMAIL}</a>. Nothing is sent
+              until you send it. You can also write to that address directly.
+            </p>
           </div>
 
+          <div className="lg:col-span-7">
           {draft && (
             <EnquiryEmailReady draft={draft} saved={saved} onEdit={() => setDraft(null)} />
           )}
-          <div className={draft ? 'hidden' : 'glass-card p-8'}>
+          <div className={draft ? 'hidden' : 'rounded-md border border-border bg-card p-6 md:p-8'}>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
-                <label className="text-foreground text-sm font-medium mb-2 block">Full Name *</label>
+                <label htmlFor="assessment-fullName" className="mb-2 block text-sm font-medium text-foreground">Full name</label>
                 <Input
+                  id="assessment-fullName"
                   name="fullName"
+                  type="text"
+                  autoComplete="name"
                   value={formData.fullName}
                   onChange={handleChange}
-                  placeholder="Your full name"
                   required
                   className={inputClasses}
                 />
               </div>
-
               <div>
-                <label className="text-foreground text-sm font-medium mb-2 block">Company Email *</label>
+                <label htmlFor="assessment-companyEmail" className="mb-2 block text-sm font-medium text-foreground">Email</label>
                 <Input
+                  id="assessment-companyEmail"
                   name="companyEmail"
                   type="email"
+                  autoComplete="email"
                   value={formData.companyEmail}
                   onChange={handleChange}
-                  placeholder="your.email@company.com"
                   required
                   className={inputClasses}
                 />
               </div>
-
               <div>
-                <label className="text-foreground text-sm font-medium mb-2 block">Company</label>
+                <label htmlFor="assessment-company" className="mb-2 block text-sm font-medium text-foreground">Company or organisation (optional)</label>
                 <Input
+                  id="assessment-company"
                   name="company"
+                  type="text"
+                  autoComplete="organization"
                   value={formData.company}
                   onChange={handleChange}
-                  placeholder="Company name"
+                  
                   className={inputClasses}
                 />
               </div>
-
               <div>
-                <label className="text-foreground text-sm font-medium mb-2 block">Phone Number</label>
+                <label htmlFor="assessment-phoneNumber" className="mb-2 block text-sm font-medium text-foreground">Phone number (optional)</label>
                 <Input
+                  id="assessment-phoneNumber"
                   name="phoneNumber"
+                  type="tel"
+                  autoComplete="tel"
                   value={formData.phoneNumber}
                   onChange={handleChange}
-                  placeholder="Optional"
+                  
                   className={inputClasses}
                 />
               </div>
-
               <div>
-                <label className="text-foreground text-sm font-medium mb-2 block">Brief Details *</label>
+                <label htmlFor="assessment-details" className="mb-2 block text-sm font-medium text-foreground">Brief details</label>
                 <Textarea
+                  id="assessment-details"
                   name="details"
                   value={formData.details}
                   onChange={handleChange}
-                  placeholder="Briefly describe your needs or concerns..."
-                  rows={4}
+                  rows={5}
                   required
-                  className={`${inputClasses} resize-none`}
+                  className={`${inputClasses} h-auto resize-none`}
                 />
               </div>
 
-              <Button 
+              <Button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-primary hover:bg-primary/90 text-primary-foreground py-3 text-lg font-semibold rounded-xl hover:shadow-[0_0_30px_hsl(var(--primary)/0.3)] transition-all duration-300"
+                className="h-12 w-full rounded-sm text-sm font-medium tracking-wide"
               >
                 {isSubmitting ? 'Preparing...' : 'Prepare email to A.R.I.A'}
               </Button>
 
-              <p className="text-muted-foreground text-xs text-center">
-                This prepares an email in your own email app, addressed to{' '}
-                <a href={ENQUIRY_MAILTO} className="text-primary underline">{ENQUIRY_EMAIL}</a>. Nothing is sent
-                until you send it.
+              <p className="text-xs text-muted-foreground">
+                Pressing the button opens your email app with these details addressed to {ENQUIRY_EMAIL}.
               </p>
             </form>
           </div>
-
-          <div className="text-center mt-8">
-            <p className="text-muted-foreground text-sm">© {new Date().getFullYear()} A.R.I.A, All Reputation Rights Reserved</p>
           </div>
         </div>
       </div>
