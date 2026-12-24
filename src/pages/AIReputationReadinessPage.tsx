@@ -9,7 +9,7 @@ import { ArrowRight, Search, Brain, Bot, CheckCircle2 } from 'lucide-react';
 const PATH = '/ai-reputation-readiness';
 const TITLE = 'AI Reputation Readiness: A.R.I.A™';
 const DESCRIPTION =
-  'AI reputation management, monitoring and repair for founders, executives, athletes and brands. A.R.I.A™ protects how Google, ChatGPT, Gemini and Perplexity understand you, across the human, LLM and agentic web.';
+  'AI reputation readiness for founders, executives, athletes and brands: how Google, ChatGPT, Gemini and Perplexity understand you, and how to prepare.';
 
 const CAPABILITY_CLUSTERS: { title: string; items: string[] }[] = [
   {

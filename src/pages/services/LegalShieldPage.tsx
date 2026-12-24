@@ -283,8 +283,8 @@ const LegalShieldPage = () => {
             browsers; non-AVIF browsers fall back to the <picture> WebP/JPEG. */}
       </Helmet>
       <SEO
-        title="ARIA Legal Shield™: Legal Information and Evidence Preparation Before You See a Solicitor"
-        description="General legal information, evidence organisation, chronology, document checklists, draft letters for solicitor review and solicitor referral. Included with Protect and Defend. Not a law firm, not legal advice."
+        title="ARIA Legal Shield™: Legal Information and Evidence Preparation"
+        description="General legal information, evidence organisation, chronology, checklists, draft letters for solicitor review and solicitor hand-off. Not a law firm."
         path="/services/legal-shield"
         jsonLd={[faqJsonLd, serviceJsonLd, breadcrumbJsonLd]}
       />

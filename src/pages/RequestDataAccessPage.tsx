@@ -12,6 +12,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { Shield, Send, ArrowLeft } from 'lucide-react';
 import { toast } from 'sonner';
 import SEO from '@/components/seo/SEO';
+import RelatedLinks, { CORE_LINKS } from '@/components/seo/RelatedLinks';
 import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
 import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
 import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
@@ -96,7 +97,7 @@ const RequestDataAccessPage = () => {
                 
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="space-y-4">
-                    <h3 className="font-medium text-lg">Request Type</h3>
+                    <h2 className="font-sans font-medium text-lg">Request Type</h2>
                     <RadioGroup 
                       value={requestType} 
                       onValueChange={setRequestType} 
@@ -227,6 +228,7 @@ const RequestDataAccessPage = () => {
           </div>
         </div>
       </div>
+      <RelatedLinks links={[CORE_LINKS.privacy, CORE_LINKS.contact, CORE_LINKS.about, CORE_LINKS.pricing]} />
     </PublicLayout>
   );
 };

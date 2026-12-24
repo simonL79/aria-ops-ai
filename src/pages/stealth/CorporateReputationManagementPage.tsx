@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/corporate-reputation-management',
   title: 'Corporate Reputation Management: A.R.I.A™',
   metaDescription:
-    'Corporate reputation management for companies, boards and brands. Threat detection, crisis defence, search suppression and AI narrative control, operator-delivered under NDA.',
+    'Corporate reputation management for companies, boards and brands: threat detection, crisis planning, search positioning and AI narrative monitoring.',
   breadcrumbName: 'Corporate Reputation Management',
   serviceType: 'Corporate and brand reputation management',
   heroEyebrow: 'Corporate Reputation Management',

@@ -9,7 +9,7 @@ const SimonLindsayKSLHairTheTruthPage = () => (
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
     heroAlt="KSL Hair: the truth: verified, on-record account from founder Simon Lindsay"
     title="KSL Hair: The Truth | Verified Record, Founder Simon Lindsay"
-    description="KSL Hair: the truth, on the record. Verified history of KSL Hair Clinics, the formal UK insolvency wind-down, how complaints are handled, and a direct response to the 'KSL Hair The Truth' Facebook page (inactive since 2021)."
+    description="KSL Hair, on the record: history of KSL Hair Clinics, the formal UK insolvency wind-down, how complaints are handled and a response to the Facebook page."
     path="/simon-lindsay/ksl-hair-the-truth"
     eyebrow="KSL Hair · The Truth"
     h1="KSL Hair: the truth, on the record"

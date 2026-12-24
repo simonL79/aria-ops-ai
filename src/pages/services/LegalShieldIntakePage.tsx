@@ -7,6 +7,7 @@ import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
 import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
 import PublicLayout from '@/components/layout/PublicLayout';
 import SEO from '@/components/seo/SEO';
+import RelatedLinks, { CORE_LINKS } from '@/components/seo/RelatedLinks';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -559,7 +560,7 @@ const LegalShieldIntakePage = () => {
     <PublicLayout>
       <SEO
         title="Start Your Guided Intake: ARIA Legal Shield™"
-        description="Begin your ARIA Legal Shield™ guided intake. Tell us about your legal issue and we will help you understand your options, organise evidence and prepare a solicitor-ready case pack."
+        description="Begin your ARIA Legal Shield™ guided intake: describe the issue and organise your evidence into a case pack for solicitor review. Not legal advice."
         path="/services/legal-shield/intake"
       />
 
@@ -1016,6 +1017,7 @@ const LegalShieldIntakePage = () => {
           )}
         </section>
       </article>
+      <RelatedLinks links={[CORE_LINKS.legalShield, CORE_LINKS.legalShieldSport, CORE_LINKS.pricing, CORE_LINKS.contact]} />
     </PublicLayout>
   );
 };

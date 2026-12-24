@@ -124,6 +124,8 @@ const BlogPage = () => {
                             alt={post.title}
                             width={1280}
                             height={720}
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                             onError={(e) => { (e.target as HTMLElement).parentElement!.style.display = 'none'; }}
                           />

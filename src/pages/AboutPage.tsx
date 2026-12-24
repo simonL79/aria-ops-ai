@@ -66,8 +66,8 @@ const AboutPage = () => {
             browsers; non-AVIF browsers fall back to the <picture> WebP/JPEG. */}
       </Helmet>
       <SEO
-        title="About A.R.I.A™, AI Reputation & Legal Intelligence Platform"
-        description="A.R.I.A™ is an enterprise-grade AI platform that pairs real-time reputation monitoring with solicitor-ready legal response, protecting executives, public figures and organisations worldwide."
+        title="About A.R.I.A™, the Artificial Reputation Intelligence Agent"
+        description="About A.R.I.A™, the Artificial Reputation Intelligence Agent founded by Simon Lindsay: lawful reputation monitoring, evidence and legal preparation support."
         path="/about"
         jsonLd={{
           '@context': 'https://schema.org',

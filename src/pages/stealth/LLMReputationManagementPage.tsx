@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/llm-reputation-management',
   title: 'LLM Reputation Management | AI Model Reputation | A.R.I.A™',
   metaDescription:
-    'Manage your reputation inside the large language models themselves, ChatGPT, Gemini, Claude, Perplexity, Copilot. Correct hallucinations, harden entity data, control narrative.',
+    'Manage how large language models such as ChatGPT, Gemini, Claude, Perplexity and Copilot describe you: correction requests, entity data and source review.',
   h1: 'LLM Reputation Management',
   heroEyebrow: 'Reputation inside the model',
   heroSubhead:

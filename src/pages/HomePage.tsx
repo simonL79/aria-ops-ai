@@ -33,7 +33,7 @@ const HomePage = () => {
       <PublicLayout>
         <SEO
           title="A.R.I.A™ | Artificial Reputation Intelligence Agent"
-          description="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support for individuals and organisations."
+          description="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support."
           path="/"
           jsonLd={[homeFaqSchema, FOUNDER_PERSON_SCHEMA]}
         />

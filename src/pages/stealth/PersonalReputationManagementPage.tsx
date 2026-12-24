@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/personal-reputation-management',
   title: 'Personal Reputation Management: A.R.I.A™',
   metaDescription:
-    'Personal reputation management for individuals whose name carries commercial weight. Google suppression, privacy, AI narrative control and human-led defence under NDA.',
+    'Personal reputation management for individuals whose name carries commercial weight: search positioning, privacy and AI narrative monitoring, under NDA.',
   breadcrumbName: 'Personal Reputation Management',
   serviceType: 'Personal online reputation management for individuals',
   heroEyebrow: 'Personal Reputation Management',

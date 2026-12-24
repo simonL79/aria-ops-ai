@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/ai-reputation-management',
   title: 'AI Reputation Management: A.R.I.A™',
   metaDescription:
-    'AI reputation management, monitoring, defence and repair. A.R.I.A protects how Google, ChatGPT, Gemini and Perplexity describe you, and changes the answer when needed.',
+    'AI reputation management, monitoring, defence and repair. A.R.I.A™ checks how Google, ChatGPT, Gemini and Perplexity describe you and plans corrections.',
   breadcrumbName: 'AI Reputation Management',
   serviceType: 'AI-native reputation management and defence',
   heroEyebrow: 'AI Reputation Management',

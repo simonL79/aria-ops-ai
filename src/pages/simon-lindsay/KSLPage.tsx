@@ -8,8 +8,8 @@ const SimonLindsayKSLPage = () => (
   <SimonClusterPage
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
     heroAlt="Simon Lindsay: KSL founder profile, Glasgow"
-    title="Simon Lindsay & KSL: Founder Profile, Trading History, Current Work"
-    description="Authoritative profile of Simon Lindsay and his association with KSL: founder background, trading history of KSL Hair Clinics, and his current work building A.R.I.A™ reputation intelligence."
+    title="Simon Lindsay & KSL: Founder Profile and Trading History"
+    description="Profile of Simon Lindsay and his association with KSL: founder background, trading history of KSL Hair Clinics and his current work building A.R.I.A™."
     path="/simon-lindsay/ksl"
     eyebrow="Simon Lindsay · KSL"
     h1="Simon Lindsay and KSL: the official record"

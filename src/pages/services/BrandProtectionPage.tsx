@@ -99,7 +99,7 @@ const BrandProtectionPage = () => {
     <PublicLayout>
       <SEO
         title="Brand Protection UK: AI Threat Detection & Reputation Defence"
-        description="UK brand protection across six disciplines: AI threat detection, narrative defence, identity protection, search positioning, AI reputation readiness, and legal removal & compliance."
+        description="UK brand protection: AI threat detection, narrative defence, identity protection, search positioning, AI reputation readiness and lawful removal requests."
         path="/services/brand-protection"
         jsonLd={[faqJsonLd, serviceJsonLd, breadcrumbJsonLd]}
       />

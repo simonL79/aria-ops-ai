@@ -23,7 +23,11 @@ const BlogCard = ({ title, description, image, date, category, slug }: BlogCardP
       <div className="aspect-video w-full overflow-hidden relative">
         <img 
           src={image} 
-          alt={title} 
+          alt={title}
+          width={1280}
+          height={720}
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-cover transition-transform hover:scale-105" 
         />
         {isWhitePaper && (

@@ -26,14 +26,14 @@ const PrivacyPolicyPage = () => {
   return (
     <LegalDocument
       title="Privacy Policy"
-      seoTitle="Privacy Policy: A.R.I.A™"
+      seoTitle="Privacy Policy | A.R.I.A™ Reputation Intelligence"
       seoDescription="How A.R.I.A™ collects, processes and protects personal data in line with UK GDPR and ICO guidance."
       path="/privacy-policy"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Privacy Policy: A.R.I.A™",
+        "name": "Privacy Policy | A.R.I.A™ Reputation Intelligence",
         "description": "How A.R.I.A™ collects, processes and protects personal data in line with UK GDPR and ICO guidance.",
         "url": "https://www.ariaops.co.uk/privacy-policy",
         "publisher": {

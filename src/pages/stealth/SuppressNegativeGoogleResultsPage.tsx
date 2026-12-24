@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/suppress-negative-google-results',
   title: 'Suppress Negative Google Results: A.R.I.A™',
   metaDescription:
-    'Suppress, remove and bury negative Google search results. UK right-to-be-forgotten, outdated content removal, defamation pathways and authority suppression. Operator-delivered.',
+    'Lawful routes for negative Google results: UK right to be forgotten requests, outdated content removal requests, defamation pathways and search positioning.',
   breadcrumbName: 'Suppress Negative Google Results',
   serviceType: 'Negative search result suppression and content removal',
   heroEyebrow: 'Search Suppression & Removal',

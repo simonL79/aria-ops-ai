@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/executive-reputation-protection',
   title: 'Executive Reputation Protection: A.R.I.A™',
   metaDescription:
-    'Reputation protection for founders, executives, athletes, public figures and their families. Privacy, doxxing defence, AI narrative control. Operator-delivered under NDA.',
+    'Reputation protection for founders, executives, athletes, public figures and their families: privacy, doxxing response and AI narrative monitoring, under NDA.',
   breadcrumbName: 'Executive Reputation Protection',
   serviceType: 'Executive, founder, athlete and public-figure reputation protection',
   heroEyebrow: 'Executive & Public-Figure Protection',

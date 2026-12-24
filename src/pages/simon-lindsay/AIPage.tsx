@@ -4,7 +4,7 @@ import SimonClusterPage from '@/components/seo/SimonClusterPage';
 const SimonLindsayAIPage = () => (
   <SimonClusterPage
     title="Simon Lindsay AI: Founder of A.R.I.A™ Reputation Intelligence"
-    description="Simon Lindsay is the founder of A.R.I.A™, an AI reputation intelligence platform applying machine learning to threat detection, narrative defence, and brand protection."
+    description="Simon Lindsay is the founder of A.R.I.A™, the Artificial Reputation Intelligence Agent, applying AI to threat detection, narrative defence and brand protection."
     path="/simon-lindsay/ai"
     eyebrow="Simon Lindsay · AI"
     h1="Simon Lindsay and the rise of AI-driven reputation intelligence"

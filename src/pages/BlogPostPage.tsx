@@ -1,9 +1,10 @@
 
 import React, { useEffect, useRef, useState } from 'react';
-import DOMPurify from 'dompurify';
 import { useParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import PublicLayout from '@/components/layout/PublicLayout';
+import SEO from '@/components/seo/SEO';
+import { clampDescription, prepareArticleHtml, tidyCopy } from '@/lib/blogHtml';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { ArrowLeft, Clock } from 'lucide-react';
@@ -21,7 +22,7 @@ import blogDefaultHeroAvif from '@/assets/blog-default-hero.jpg?w=640;1280&forma
 import blogDefaultHeroWebp from '@/assets/blog-default-hero.jpg?w=640;1280&format=webp&quality=72&as=srcset';
 
 const SITE_URL = 'https://www.ariaops.co.uk';
-const SITE_NAME = 'A.R.I.A™ Ops';
+const SITE_NAME = 'A.R.I.A™';
 
 const formatDate = (dateStr: string | null) => {
   if (!dateStr) return '';
@@ -67,6 +68,7 @@ const BlogPostPage = () => {
     return (
       <PublicLayout>
         <div className="min-h-screen bg-background py-16">
+          <SEO title="Article not found | A.R.I.A™" description="This article does not exist or has been removed." path="/blog" noIndex />
           <div className="container mx-auto px-4 sm:px-6 max-w-3xl text-center">
             <h1 className="text-3xl font-bold text-foreground mb-4">Article not found</h1>
             <p className="text-muted-foreground mb-6">The article you're looking for doesn't exist or has been removed.</p>
@@ -80,14 +82,15 @@ const BlogPostPage = () => {
   }
 
   const articleUrl = `${SITE_URL}/blog/${post.slug}`;
-  const description = post.meta_description || post.summary || '';
-  const keywords = (post.meta_keywords || []).join(', ');
+  const postTitle = tidyCopy(post.title);
+  const pageTitle = `${postTitle} | ${SITE_NAME}`.length <= 62 ? `${postTitle} | ${SITE_NAME}` : postTitle;
+  const description = clampDescription(post.meta_description || post.summary || postTitle);
   const faqItems = post.faq_schema && post.faq_schema.length > 0 ? post.faq_schema : null;
 
   const articleJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: post.title,
+    headline: postTitle,
     image: post.image_url || undefined,
     datePublished: post.published_at || undefined,
     dateModified: post.modified_at || post.published_at || undefined,
@@ -113,23 +116,16 @@ const BlogPostPage = () => {
 
   return (
     <PublicLayout>
+      <SEO
+        title={pageTitle}
+        description={description}
+        path={`/blog/${post.slug}`}
+        ogType="article"
+        image={post.image_url || undefined}
+        jsonLd={faqJsonLd ? [articleJsonLd, faqJsonLd] : articleJsonLd}
+      />
       <Helmet>
-        <title>{post.title} | {SITE_NAME}</title>
-        <meta name="description" content={description} />
-        {keywords && <meta name="keywords" content={keywords} />}
-        <meta property="og:title" content={post.title} />
-        <meta property="og:description" content={description} />
-        {post.image_url && <meta property="og:image" content={post.image_url} />}
-        <meta property="og:url" content={articleUrl} />
-        <meta property="og:type" content="article" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={post.title} />
-        <meta name="twitter:description" content={description} />
-        {post.image_url && <meta name="twitter:image" content={post.image_url} />}
-        <link rel="canonical" href={articleUrl} />
         <link rel="alternate" type="application/json" title="Blog Feed" href="https://getautoseo.com/feeds/14237/jk-unsGNI0FWRs6DS_Mx0WJqmzRFLgcEoG39QeOCWN0.json" />
-        <script type="application/ld+json">{JSON.stringify(articleJsonLd)}</script>
-        {faqJsonLd && <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>}
       </Helmet>
 
       <ReadingProgressBar containerRef={articleRef} />
@@ -175,7 +171,7 @@ const BlogPostPage = () => {
 
             {/* Title */}
             <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4 leading-tight">
-              {post.title}
+              {postTitle}
             </h1>
 
             {/* Meta row */}
@@ -199,7 +195,7 @@ const BlogPostPage = () => {
             {/* Content */}
             <div
               className="blog-prose mb-12"
-              dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(post.content_html || '') }}
+              dangerouslySetInnerHTML={{ __html: prepareArticleHtml(post.content_html || '', postTitle) }}
             />
 
             {/* Infographic */}

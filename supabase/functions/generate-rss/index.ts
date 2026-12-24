@@ -23,7 +23,7 @@ const blogPosts = [
   {
     slug: "founder-reputation-risks",
     title: "The Hidden Reputation Risks Every Founder Must Address",
-    description: "From investor scrutiny to competitor research, learn how founders can protect their most valuable asset — their reputation.",
+    description: "From investor scrutiny to competitor research, learn how founders can protect their most valuable asset, their reputation.",
     date: "May 17, 2025",
     author: "Simon Lindsay",
     category: "Founder Insights"

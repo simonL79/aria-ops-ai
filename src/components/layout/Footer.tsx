@@ -1,11 +1,12 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import * as AccordionPrimitive from '@radix-ui/react-accordion';
+import { ChevronDown } from 'lucide-react';
 import Logo from '@/components/ui/logo';
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
-  AccordionTrigger,
 } from '@/components/ui/accordion';
 import { useAccordionResetOnRoute } from '@/hooks/useAccordionResetOnRoute';
 import { BRAND_EXPANSION, FOUNDER, ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
@@ -141,9 +142,14 @@ const Footer = () => {
                 value={group.title}
                 className="border-b border-border md:border-none"
               >
-                <AccordionTrigger className="py-4 text-[11px] font-medium uppercase tracking-[0.2em] text-foreground hover:no-underline md:py-3">
-                  {group.title}
-                </AccordionTrigger>
+                <AccordionPrimitive.Header asChild>
+                  <h2 className="flex font-sans">
+                    <AccordionPrimitive.Trigger className="flex flex-1 items-center justify-between py-4 text-[11px] font-medium uppercase tracking-[0.2em] text-foreground transition-all md:py-3 [&[data-state=open]>svg]:rotate-180">
+                      {group.title}
+                      <ChevronDown className="h-4 w-4 shrink-0 transition-transform duration-200" aria-hidden />
+                    </AccordionPrimitive.Trigger>
+                  </h2>
+                </AccordionPrimitive.Header>
                 <AccordionContent className="pb-4 pt-0">
                   <div className="flex flex-col gap-2.5">
                     {group.links.map((link) => (

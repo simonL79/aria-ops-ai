@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/legal-defence-compliance',
   title: 'Legal Defence & Compliance: A.R.I.A™',
   metaDescription:
-    'General information and evidence preparation for reputation matters: UK GDPR erasure requests, right to be forgotten, defamation and cease and desist. Not a law firm. Solicitor referral where needed.',
+    'General information and evidence preparation for UK GDPR erasure requests, right to be forgotten and defamation matters. Not a law firm. Solicitor referral.',
   breadcrumbName: 'Legal Defence & Compliance',
   serviceType: 'Legal information, evidence preparation and solicitor referral for reputation matters',
   heroEyebrow: 'Legal Defence & Compliance',

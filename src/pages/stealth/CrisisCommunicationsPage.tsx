@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/crisis-communications',
   title: 'Crisis Communications | Operator-Led Response | A.R.I.A™',
   metaDescription:
-    'Operator-led crisis communications across press, Google, AI search, social and stakeholders. A crisis communication plan and operator-led response for founders, executives and brands.',
+    'Operator-led crisis communications across press, Google, AI search, social and stakeholders, with a crisis communication plan for founders and brands.',
   h1: 'Crisis Communications',
   heroEyebrow: 'Say the right thing, in the right place, fast',
   heroSubhead:

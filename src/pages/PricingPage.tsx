@@ -39,7 +39,7 @@ const PricingPage = () => (
   <PublicLayout>
     <SEO
       title="Pricing: Monitor, Protect and Defend | A.R.I.A™"
-      description="A.R.I.A™ plans: Monitor £29, Protect £97 and Defend £397 per month, VAT-inclusive. 90-day initial period, then cancel with 30 days’ notice. See what each plan and Legal Shield includes."
+      description="A.R.I.A™ plans: Monitor £29, Protect £97 and Defend £397 per month, VAT-inclusive. 90-day initial period, then cancel with 30 days’ notice."
       path="/pricing"
       jsonLd={[faqSchema, offersSchema]}
     />

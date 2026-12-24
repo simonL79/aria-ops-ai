@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/online-reputation-repair',
   title: 'Online Reputation Repair: A.R.I.A™',
   metaDescription:
-    'Online reputation repair for people and brands hit by negative search results, hostile articles and AI misinformation. Operator-delivered suppression, removal and rebuild under NDA.',
+    'Online reputation repair for people and brands affected by negative search results, hostile articles and AI misinformation. Operator-delivered, under NDA.',
   breadcrumbName: 'Online Reputation Repair',
   serviceType: 'Online reputation repair and recovery',
   heroEyebrow: 'Online Reputation Repair',

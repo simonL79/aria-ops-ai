@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/generative-engine-optimisation',
   title: 'Generative Engine Optimisation (GEO): A.R.I.A™',
   metaDescription:
-    'Generative engine optimisation and answer engine optimisation. Control how ChatGPT, Gemini, Perplexity and Google AI Overviews describe you. Defence, not just tracking.',
+    'Generative engine optimisation and answer engine optimisation: improve how ChatGPT, Gemini, Perplexity and Google AI Overviews describe you.',
   breadcrumbName: 'Generative Engine Optimisation',
   serviceType: 'Generative engine optimisation and AI search visibility',
   heroEyebrow: 'GEO / AEO / AI Search Defence',

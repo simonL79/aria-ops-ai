@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/reputation-threat-score',
   title: 'Reputation Threat Score | AI Risk Scoring | A.R.I.A™',
   metaDescription:
-    'A live reputation threat score that quantifies how exposed a person, founder or brand is across Google, AI search and social, with the operator-led response built in.',
+    'A reputation threat score showing how exposed a person, founder or brand is across Google, AI search and social, with an operator-led response plan.',
   h1: 'Reputation Threat Score',
   heroEyebrow: 'Quantified reputation risk',
   heroSubhead:

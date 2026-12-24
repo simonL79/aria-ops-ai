@@ -4,7 +4,7 @@ import SimonClusterPage from '@/components/seo/SimonClusterPage';
 const SimonLindsayCommercialStrategistPage = () => (
   <SimonClusterPage
     title="Simon Lindsay: Commercial Strategist (UK)"
-    description="Simon Lindsay is a UK commercial strategist working across reputation intelligence, brand partnerships, and combat sports, structuring opportunities for athletes and public figures."
+    description="Simon Lindsay is a UK commercial strategist working across reputation intelligence, brand partnerships and combat sports for athletes and public figures."
     path="/simon-lindsay/commercial-strategist"
     eyebrow="Simon Lindsay · Commercial Strategist"
     h1="Simon Lindsay: commercial strategist"

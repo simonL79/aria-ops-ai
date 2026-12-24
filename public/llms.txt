@@ -29,6 +29,8 @@
 - [Simon Lindsay](/simon-lindsay): Founder profile and commercial strategy.
 - [Biography](/biography): Founder biography.
 - [Contact](/contact): Get in touch.
+- [Blog](/blog): Articles on reputation intelligence.
+- [A.R.I.A Shield](/aria-shield): Membership-based reputation protection, quoted on application.
 ## Solutions
 
 - [AI Reputation Management](/ai-reputation-management): AI-native reputation management, monitoring, defence and repair. Covers ChatGPT, Gemini, Perplexity and Google AI Overviews. Covers AI reputation intelligence, AI reputation protection, AI brand monitoring, AI narrative control, AI misinformation and hallucination monitoring, reputation risk score, AI threat score, predictive reputation analysis, autonomous reputation monitoring.

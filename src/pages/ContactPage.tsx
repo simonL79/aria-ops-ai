@@ -4,6 +4,7 @@ import PublicLayout from '@/components/layout/PublicLayout';
 import { Button } from '@/components/ui/button';
 import { Mail, Phone, MapPin } from 'lucide-react';
 import SEO from '@/components/seo/SEO';
+import RelatedLinks, { CORE_LINKS } from '@/components/seo/RelatedLinks';
 import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
 import { openEnquiryEmail, type EnquiryDraft } from '@/lib/enquiry';
 import { ENQUIRY_EMAIL, ENQUIRY_MAILTO } from '@/lib/brand';
@@ -59,7 +60,7 @@ const ContactPage = () => {
                 <div className="flex flex-col items-center space-y-4">
                   <Mail className="h-6 w-6 text-primary" />
                   <div>
-                    <h3 className="text-lg font-semibold mb-2 text-foreground">Email Us</h3>
+                    <h2 className="font-sans text-lg font-semibold mb-2 text-foreground">Email Us</h2>
                     <a href={ENQUIRY_MAILTO} data-testid="contact-email" className="text-primary underline break-all">{ENQUIRY_EMAIL}</a>
                   </div>
                 </div>
@@ -67,7 +68,7 @@ const ContactPage = () => {
                 <div className="flex flex-col items-center space-y-4">
                   <Phone className="h-6 w-6 text-primary" />
                   <div>
-                    <h3 className="text-lg font-semibold mb-2 text-foreground">Call Us</h3>
+                    <h2 className="font-sans text-lg font-semibold mb-2 text-foreground">Call Us</h2>
                     <p className="text-muted-foreground">Available upon request</p>
                   </div>
                 </div>
@@ -75,7 +76,7 @@ const ContactPage = () => {
                 <div className="flex flex-col items-center space-y-4">
                   <MapPin className="h-6 w-6 text-primary" />
                   <div>
-                    <h3 className="text-lg font-semibold mb-2 text-foreground">Locations</h3>
+                    <h2 className="font-sans text-lg font-semibold mb-2 text-foreground">Locations</h2>
                     <p className="text-muted-foreground">United Kingdom</p>
                     <p className="text-muted-foreground">New York</p>
                     <p className="text-muted-foreground">Los Angeles</p>
@@ -117,6 +118,7 @@ const ContactPage = () => {
           </div>
         </div>
       </div>
+      <RelatedLinks links={[CORE_LINKS.pricing, CORE_LINKS.howItWorks, CORE_LINKS.legalShield, CORE_LINKS.founder]} />
     </PublicLayout>
   );
 };

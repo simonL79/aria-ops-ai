@@ -147,7 +147,7 @@
   }
 
   /* Public pages: editorial serif for page and section headings */
-  .public-site :is(h1, h2) {
+  .public-site :is(h1, h2):not(.font-sans) {
     font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
     font-optical-sizing: auto;
     font-weight: 500;
@@ -365,4 +365,12 @@
 #soro-blog button:hover {
   background: hsl(var(--primary) / 0.08) !important;
   border-color: hsl(var(--primary)) !important;
+}
+
+/* Embedded blog feed cards arrive without image dimensions; reserve their space to avoid layout shift. */
+.soro-blog-card-image {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
 }

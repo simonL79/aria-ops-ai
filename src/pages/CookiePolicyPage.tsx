@@ -21,14 +21,14 @@ const CookiePolicyPage = () => {
   return (
     <LegalDocument
       title="Cookie Policy"
-      seoTitle="Cookie Policy: A.R.I.A™"
+      seoTitle="Cookie Policy | A.R.I.A™ Reputation Intelligence"
       seoDescription="How A.R.I.A™ (Artificial Reputation Intelligence Agent) uses cookies and similar technologies, and how you can manage your preferences."
       path="/cookie-policy"
       seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'Cookie Policy: A.R.I.A™',
+        name: 'Cookie Policy | A.R.I.A™ Reputation Intelligence',
         description:
           'How A.R.I.A™ uses cookies and similar technologies, and how you can manage your preferences.',
         url: 'https://www.ariaops.co.uk/cookie-policy',

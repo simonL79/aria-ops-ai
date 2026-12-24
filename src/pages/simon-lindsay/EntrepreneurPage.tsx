@@ -4,7 +4,7 @@ import SimonClusterPage from '@/components/seo/SimonClusterPage';
 const SimonLindsayEntrepreneurPage = () => (
   <SimonClusterPage
     title="Simon Lindsay: Entrepreneur, Founder of A.R.I.A™"
-    description="Simon Lindsay is a UK-based entrepreneur, founder of A.R.I.A™ reputation intelligence, and a commercial strategist working across AI, sport, and brand partnerships."
+    description="Simon Lindsay is a UK entrepreneur, founder of A.R.I.A™ and a commercial strategist working across AI, sport and brand partnerships."
     path="/simon-lindsay/entrepreneur"
     eyebrow="Simon Lindsay · Entrepreneur"
     h1="Simon Lindsay: entrepreneur and founder profile"

@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 
 const SITE_URL = "https://www.ariaops.co.uk";
 /** Sitewide social preview used when a route does not supply its own image. Matches the fallback in index.html. */
-const FALLBACK_IMAGE = `${SITE_URL}/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png`;
+const FALLBACK_IMAGE = `${SITE_URL}/og/aria-share.png`;
 const FALLBACK_IMAGE_DIMS = { width: 1200, height: 630, type: "image/png" } as const;
 
 interface SEOProps {
@@ -62,7 +62,7 @@ export function SEO({ title, description, path, noIndex, ogType = "website", ima
       <meta property="og:image:alt" content={title} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:image" content={absImage} />
-      {noIndex ? <meta name="robots" content="noindex, nofollow" /> : null}
+      <meta name="robots" content={noIndex ? "noindex, nofollow" : "index, follow"} />
       {blocks.map((block, i) => (
         <script key={i} type="application/ld+json">{JSON.stringify(block)}</script>
       ))}

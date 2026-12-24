@@ -154,7 +154,7 @@ export default function IntelligenceItemPage() {
             {item.excerpt && <p className="lead text-lg text-muted-foreground intel-summary">{item.excerpt}</p>}
 
             {item.cover_image && (
-              <img src={item.cover_image} alt="" className="my-6 rounded-lg border border-border" loading="lazy" />
+              <img src={item.cover_image} alt={`Illustration for ${item.title}`} width={1280} height={720} className="my-6 h-auto w-full rounded-lg border border-border" loading="lazy" decoding="async" />
             )}
 
             {item.sections?.map((s, i) => <BodySection key={i} section={s} />)}

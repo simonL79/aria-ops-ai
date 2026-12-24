@@ -9,14 +9,16 @@
     <link rel="apple-touch-icon" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>A.R.I.A™ | Artificial Reputation Intelligence Agent</title>
-    <meta name="description" data-rh="true" content="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support for individuals and organisations." />
+    <meta name="description" data-rh="true" content="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support." />
     
     <!-- Open Graph Meta Tags. data-rh="true" lets react-helmet-async replace (not duplicate) these per route; they remain the fallback for non-JS social crawlers. -->
     <meta property="og:title" data-rh="true" content="A.R.I.A™ | Artificial Reputation Intelligence Agent" />
-    <meta property="og:description" data-rh="true" content="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support for individuals and organisations." />
-    <meta property="og:image" data-rh="true" content="https://www.ariaops.co.uk/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png" />
+    <meta property="og:description" data-rh="true" content="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support." />
+    <meta property="og:image" data-rh="true" content="https://www.ariaops.co.uk/og/aria-share.png" />
     <meta property="og:image:width" data-rh="true" content="1200" />
     <meta property="og:image:height" data-rh="true" content="630" />
+    <meta property="og:image:alt" data-rh="true" content="A.R.I.A™, Artificial Reputation Intelligence Agent, founded by Simon Lindsay" />
+    <meta property="og:locale" content="en_GB" />
     <meta property="og:type" data-rh="true" content="website" />
     <meta property="og:url" data-rh="true" content="https://www.ariaops.co.uk/" />
     <meta property="og:site_name" content="A.R.I.A™" />
@@ -25,8 +27,8 @@
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" data-rh="true" content="summary_large_image" />
     <meta name="twitter:title" data-rh="true" content="A.R.I.A™ | Artificial Reputation Intelligence Agent" />
-    <meta name="twitter:description" data-rh="true" content="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support for individuals and organisations." />
-    <meta name="twitter:image" data-rh="true" content="https://www.ariaops.co.uk/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png" />
+    <meta name="twitter:description" data-rh="true" content="A.R.I.A™ is the Artificial Reputation Intelligence Agent founded by Simon Lindsay. Lawful reputation monitoring, protection and legal preparation support." />
+    <meta name="twitter:image" data-rh="true" content="https://www.ariaops.co.uk/og/aria-share.png" />
 
     <!-- Structured Data: Entity Graph (Organization + Brand + Person + WebSite) -->
     <script type="application/ld+json">
@@ -37,7 +39,6 @@
           "@type": "Organization",
           "@id": "https://www.ariaops.co.uk/#organization",
           "name": "A.R.I.A™",
-          "legalName": "A.R.I.A™ Artificial Reputation Intelligence Agent",
           "alternateName": [
             "A.R.I.A",
             "ARIA",
@@ -46,9 +47,11 @@
           "url": "https://www.ariaops.co.uk/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://www.ariaops.co.uk/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
+            "url": "https://www.ariaops.co.uk/og/aria-logo.png",
+            "width": 512,
+            "height": 512
           },
-          "image": "https://www.ariaops.co.uk/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png",
+          "image": "https://www.ariaops.co.uk/og/aria-share.png",
           "description": "A.R.I.A™ (Artificial Reputation Intelligence Agent) is a reputation intelligence and protection service founded by Simon Lindsay, operating via ariaops.co.uk. Lawful methods only.",
           "slogan": "Artificial Reputation Intelligence Agent",
           "email": "simon@ariaops.co.uk",
@@ -60,11 +63,7 @@
             "availableLanguage": "en-GB"
           },
           "founder": { "@id": "https://www.ariaops.co.uk/#simon-lindsay" },
-          "brand": { "@id": "https://www.ariaops.co.uk/#brand" },
-          "sameAs": [
-            "https://www.linkedin.com/company/aria-ops",
-            "https://medium.com/@ariaops"
-          ]
+          "brand": { "@id": "https://www.ariaops.co.uk/#brand" }
         },
         {
           "@type": "Brand",
@@ -72,7 +71,7 @@
           "name": "A.R.I.A™",
           "alternateName": "Artificial Reputation Intelligence Agent",
           "url": "https://www.ariaops.co.uk/",
-          "logo": "https://www.ariaops.co.uk/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
+          "logo": "https://www.ariaops.co.uk/og/aria-logo.png"
         },
         {
           "@type": "Person",
@@ -89,7 +88,7 @@
           "founderOf": { "@id": "https://www.ariaops.co.uk/#organization" },
           "worksFor": { "@id": "https://www.ariaops.co.uk/#organization" },
           "knowsAbout": [
-            "AI Reputation Intelligence",
+            "Reputation Intelligence",
             "Online Reputation Management",
             "Threat Detection",
             "Commercial Strategy"
@@ -112,7 +111,7 @@
     
     <!-- Additional Meta Tags -->
     <meta name="author" content="A.R.I.A™" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" data-rh="true" content="index, follow" />
     <meta name="theme-color" content="#101820" />
     
     <!-- Preconnect to external domains for performance -->

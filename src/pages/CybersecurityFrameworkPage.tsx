@@ -1,5 +1,6 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEO from '@/components/seo/SEO';
+import RelatedLinks, { CORE_LINKS } from '@/components/seo/RelatedLinks';
 import { Link } from 'react-router-dom';
 import {
   Shield, Database, KeyRound, ServerCog, Brain, Activity,
@@ -266,14 +267,11 @@ const nextSteps = [
 const CybersecurityFrameworkPage = () => {
   return (
     <>
-      <Helmet>
-        <title>Cybersecurity Framework | A.R.I.A™</title>
-        <meta
-          name="description"
-          content="A.R.I.A™ Cybersecurity Framework, governance, AI security, client data protection, and incident response, drawing on recognised security guidance and UK GDPR."
-        />
-        <link rel="canonical" href="https://www.ariaops.co.uk/cybersecurity-framework" />
-      </Helmet>
+      <SEO
+        title="Cybersecurity Framework | A.R.I.A™"
+        description="A.R.I.A™ Cybersecurity Framework: governance, AI security, client data protection and incident response, drawing on recognised guidance and UK GDPR."
+        path="/cybersecurity-framework"
+      />
 
       <PublicLayout>
       <div className="text-foreground">
@@ -395,6 +393,7 @@ const CybersecurityFrameworkPage = () => {
         </div>
 
       </div>
+      <RelatedLinks links={[CORE_LINKS.privacy, CORE_LINKS.about, CORE_LINKS.howItWorks, CORE_LINKS.contact]} />
       </PublicLayout>
     </>
   );

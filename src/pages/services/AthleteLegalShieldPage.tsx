@@ -19,8 +19,8 @@ export default function AthleteLegalShieldPage() {
   return (
     <PublicLayout>
       <SEO
-        title="Athlete Reputation Legal Shield: Sport and Professionals | A.R.I.A™"
-        description="Legal Shield for athletes, fighters, creators and executives: evidence organisation, fight-week chronology and consent-based team hand-off. General information, not legal advice."
+        title="Legal Shield for Athletes and Professionals | A.R.I.A™"
+        description="Legal Shield for athletes, fighters, creators and executives: evidence organisation, fight-week chronology and consent-based team hand-off. Not legal advice."
         path={ATHLETE_LEGAL_SHIELD_PATH}
         jsonLd={[faqSchema, {
           '@context': 'https://schema.org', '@type': 'Service',

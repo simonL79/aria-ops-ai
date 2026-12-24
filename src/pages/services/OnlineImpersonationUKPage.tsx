@@ -59,7 +59,7 @@ const OnlineImpersonationUKPage = () => {
     <PublicLayout>
       <SEO
         title="Online Impersonation: UK Legal Guide & Removal Steps (2026)"
-        description="UK guide to online impersonation: what counts as a crime, how to gather evidence, platform reporting routes (Meta, X, LinkedIn, TikTok), and Action Fraud + ICO escalation."
+        description="UK guide to online impersonation: what counts as a crime, how to gather evidence, platform reporting routes, and when to report to Action Fraud or the ICO."
         path="/services/online-impersonation-uk"
         jsonLd={[faqJsonLd, breadcrumbJsonLd]}
       />

@@ -6,7 +6,7 @@ const cfg: StealthPageConfig = {
   path: '/online-reputation-management-uk',
   title: 'Online Reputation Management UK: A.R.I.A™',
   metaDescription:
-    'UK online reputation management with an AI defence layer. Reputation repair, suppression and monitoring for founders, executives and brands across England, Scotland and the UK.',
+    'UK online reputation management with an AI defence layer. Reputation repair, suppression and monitoring for founders, executives and brands across the UK.',
   breadcrumbName: 'Online Reputation Management UK',
   serviceType: 'UK online reputation management and repair',
   heroEyebrow: 'Online Reputation Management UK',

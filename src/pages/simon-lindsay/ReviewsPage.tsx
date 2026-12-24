@@ -9,7 +9,7 @@ const SimonLindsayReviewsPage = () => (
     heroImage={{ avif: heroAvif, webp: heroWebp, fallback: heroFallback }}
     heroAlt="Simon Lindsay: reviews, references and verification"
     title="Simon Lindsay Reviews: Professional References & Client Feedback"
-    description="Professional references and client feedback for Simon Lindsay, founder of A.R.I.A™ reputation intelligence. How to verify, how to request a reference, how reviews are handled."
+    description="Professional references and feedback for Simon Lindsay, founder of A.R.I.A™: how to verify, how to request a reference and how reviews are handled."
     path="/simon-lindsay/reviews"
     eyebrow="Simon Lindsay · Reviews"
     h1="Simon Lindsay: reviews, references and how to verify them"

@@ -2,7 +2,7 @@
 import { FOUNDER_PERSON_SCHEMA } from '@/lib/brand';
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardDescription, CardHeader } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { Mail, Linkedin, Globe, MapPin, ArrowLeft } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -11,6 +11,7 @@ import PublicLayout from '@/components/layout/PublicLayout';
 
 import { Helmet } from 'react-helmet-async';
 import SEO from '@/components/seo/SEO';
+import RelatedLinks, { CORE_LINKS } from '@/components/seo/RelatedLinks';
 import portraitFallback from '@/assets/simon-lindsay-portrait.png?w=192&format=png&quality=80';
 import portraitAvif from '@/assets/simon-lindsay-portrait.png?w=192;384&format=avif&quality=60&as=srcset';
 import portraitWebp from '@/assets/simon-lindsay-portrait.png?w=192;384&format=webp&quality=80&as=srcset';
@@ -74,7 +75,7 @@ const BiographyPage = () => {
             <div className="grid gap-8">
               <Card className="bg-card border-border overflow-hidden">
                 <CardHeader className="bg-secondary border-b border-border">
-                  <CardTitle className="text-foreground">Simon Lindsay</CardTitle>
+                  <h2 className="text-2xl leading-none text-foreground">Simon Lindsay</h2>
                   <CardDescription className="text-muted-foreground">Entrepreneur and Digital Reputation Expert</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4 pt-6">
@@ -130,7 +131,7 @@ const BiographyPage = () => {
 
               <Card className="bg-card border-border">
                 <CardHeader className="bg-secondary border-b border-border">
-                  <CardTitle className="text-foreground">Contact</CardTitle>
+                  <h2 className="text-2xl leading-none text-foreground">Contact</h2>
                 </CardHeader>
                 <CardContent className="pt-6">
                   <div className="flex flex-col md:flex-row gap-6 items-center justify-center">
@@ -157,6 +158,7 @@ const BiographyPage = () => {
           </div>
         </div>
       </PageErrorBoundary>
+      <RelatedLinks links={[CORE_LINKS.founder, CORE_LINKS.about, CORE_LINKS.legalShieldSport, CORE_LINKS.contact]} />
     </PublicLayout>
   );
 };

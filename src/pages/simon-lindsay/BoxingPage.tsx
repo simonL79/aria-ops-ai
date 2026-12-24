@@ -4,7 +4,7 @@ import SimonClusterPage from '@/components/seo/SimonClusterPage';
 const SimonLindsayBoxingPage = () => (
   <SimonClusterPage
     title="Simon Lindsay: Boxing & BKFC Commercial Strategy"
-    description="Simon Lindsay works across boxing and BKFC, structuring brand partnerships, sponsorship deals, and reputation defence for fighters and combat-sports stakeholders."
+    description="Simon Lindsay works across boxing and BKFC, structuring brand partnerships, sponsorship deals and reputation defence for fighters and their teams."
     path="/simon-lindsay/boxing"
     eyebrow="Simon Lindsay · Boxing & BKFC"
     h1="Simon Lindsay: boxing, BKFC and combat-sports operations"

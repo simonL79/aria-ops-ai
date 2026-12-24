@@ -12,7 +12,7 @@ const HowItWorksPage = () => {
     <PublicLayout>
       <SEO
         title="How A.R.I.A™ Works, from concern to next step"
-        description="How A.R.I.A™, the Artificial Reputation Intelligence Agent, checks what search engines and AI assistants say about you, keeps the evidence and sets a clear next step."
+        description="How A.R.I.A™, the Artificial Reputation Intelligence Agent, checks what search engines and AI assistants say about you, keeps evidence and sets a next step."
         path="/how-it-works"
       />
       <section className="container mx-auto px-6 pb-4 pt-16 md:pt-24">
