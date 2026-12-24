@@ -56,6 +56,7 @@ export default {
 				},
 				paper: 'hsl(var(--paper))',
 				ink: 'hsl(var(--ink))',
+				slate: 'hsl(var(--slate))',
 				success: {
 					DEFAULT: 'hsl(var(--success))',
 					foreground: 'hsl(var(--success-foreground))'
@@ -86,25 +87,25 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				// A.R.I.A midnight navy and gold palette
+				// A.R.I.A Graphite and Champagne palette
 				corporate: {
-					dark: '#0B1322',          // primary background
-					darkSecondary: '#16233B', // panel surfaces
-					darkTertiary: '#111C30',  // card surface
-					gray: '#B5AFA3',
-					lightGray: '#D9D3C7',
-					accent: '#C9A45C',        // restrained gold
-					accentDark: '#A98643',
-					info: '#38BDF8',          // AI blue
-					border: '#26344F',
-					borderLight: '#16233B'
+					dark: '#101820',          // primary background
+					darkSecondary: '#242F39', // panel surfaces
+					darkTertiary: '#1A232B',  // card surface
+					gray: '#B9C0C5',
+					lightGray: '#F7F3EA',
+					accent: '#C9A86A',        // restrained Champagne
+					accentDark: '#AA884B',
+					info: '#ADB9C4',          // light slate
+					border: '#3A4855',
+					borderLight: '#242F39'
 				},
 				brand: {
-					DEFAULT: '#C9A45C',
-					light: '#DCC38D',
-					dark: '#A98643',
-					navy: '#0B1322',
-					panel: '#16233B'
+					DEFAULT: '#C9A86A',
+					light: '#E0C99E',
+					dark: '#AA884B',
+					navy: '#101820',
+					panel: '#242F39'
 				},
 				alert: {
 					negative: '#B91C1C',
@@ -112,11 +113,11 @@ export default {
 					positive: '#15803D'
 				},
 				premium: {
-					black: '#0B1322',
-					darkGray: '#16233B',
-					gray: '#B5AFA3',
-					silver: '#D9D3C7',
-					gold: '#C9A45C'
+					black: '#101820',
+					darkGray: '#242F39',
+					gray: '#B9C0C5',
+					silver: '#F7F3EA',
+					gold: '#C9A86A'
 				}
 			},
 			borderRadius: {

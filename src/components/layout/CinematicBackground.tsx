@@ -1,6 +1,6 @@
 import React from 'react';
 
-/** Quiet site-wide backdrop: plain midnight navy with one soft light from above. Decorative only. */
+/** Quiet site-wide backdrop: plain graphite with one soft light from above. Decorative only. */
 const CinematicBackground = () => (
   <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 bg-background">
     <div

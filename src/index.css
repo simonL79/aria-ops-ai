@@ -5,110 +5,112 @@
 
 @layer base {
   :root {
-    /* A.R.I.A: calm premium intelligence. Midnight navy, warm off-white, restrained gold. */
-    --background: 219 51% 9%;           /* #0B1322 midnight navy */
-    --foreground: 39 39% 93%;           /* #F4EFE6 warm off-white */
+    /* A.R.I.A: calm premium intelligence. Graphite, warm off-white, restrained Champagne. */
+    --background: 210.000 33.333% 9.412%;           /* #101820 graphite */
+    --foreground: 41.538 44.828% 94.314%;           /* #F7F3EA warm off-white */
 
-    --card: 219 48% 13%;                /* #111C30 navy card */
-    --card-foreground: 39 39% 93%;
+    --card: 208.235 24.638% 13.529%;                /* #1A232B graphite card */
+    --card-foreground: 41.538 44.828% 94.314%;
 
-    --popover: 219 48% 13%;
-    --popover-foreground: 39 39% 93%;
+    --popover: 208.235 24.638% 13.529%;
+    --popover-foreground: 41.538 44.828% 94.314%;
 
-    --primary: 40 50% 58%;              /* #C9A45C restrained gold */
-    --primary-foreground: 219 51% 9%;
+    --primary: 39.158 46.798% 60.196%;              /* #C9A86A restrained Champagne */
+    --primary-foreground: 210.000 33.333% 9.412%;
 
-    --secondary: 219 46% 16%;           /* #16233B panel */
-    --secondary-foreground: 39 39% 93%;
+    --secondary: 208.571 22.581% 18.235%;           /* #242F39 panel */
+    --secondary-foreground: 41.538 44.828% 94.314%;
 
-    --muted: 219 46% 16%;
-    --muted-foreground: 40 11% 67%;     /* warm grey, readable on navy */
+    --muted: 208.571 22.581% 18.235%;
+    --muted-foreground: 205.000 9.375% 74.902%;     /* warm grey, readable on graphite */
 
-    --accent: 219 40% 20%;              /* quiet navy highlight for menus */
-    --accent-foreground: 39 39% 93%;
+    --accent: 208.800 20.661% 23.725%;              /* quiet graphite highlight for menus */
+    --accent-foreground: 41.538 44.828% 94.314%;
 
-    --info: 206 73% 63%;                /* signal blue, data only */
-    --info-foreground: 219 51% 9%;
+    --info: 208.696 16.312% 72.353%;                /* light slate, data only */
+    --info-foreground: 210.000 33.333% 9.412%;
 
     --success: 150 45% 45%;
-    --success-foreground: 219 51% 9%;
+    --success-foreground: 210.000 33.333% 9.412%;
 
     --warning: 30 80% 60%;
-    --warning-foreground: 219 51% 9%;
+    --warning-foreground: 210.000 33.333% 9.412%;
 
     --destructive: 0 62% 50%;
-    --destructive-foreground: 39 39% 93%;
+    --destructive-foreground: 41.538 44.828% 94.314%;
 
-    --border: 220 35% 23%;              /* #26344F hairline */
-    --input: 219 46% 16%;
-    --ring: 40 50% 58%;
+    --border: 208.889 18.881% 28.039%;              /* #3A4855 hairline */
+    --input: 208.571 22.581% 18.235%;
+    --ring: 39.158 46.798% 60.196%;
 
-    --paper: 39 39% 93%;                /* off-white section */
-    --ink: 219 51% 9%;                  /* navy text on paper */
+    --paper: 41.538 44.828% 94.314%;                /* off-white section */
+    --slate: 209.032 14.554% 41.765%;            /* slate text on paper */
+    --ink: 210.000 33.333% 9.412%;                  /* graphite text on paper */
 
     --radius: 0.375rem;
 
-    --sidebar-background: 219 51% 9%;
+    --sidebar-background: 210.000 33.333% 9.412%;
     --sidebar-foreground: 39 20% 84%;
-    --sidebar-primary: 40 50% 58%;
-    --sidebar-primary-foreground: 219 51% 9%;
-    --sidebar-accent: 219 46% 16%;
-    --sidebar-accent-foreground: 39 39% 93%;
-    --sidebar-border: 220 35% 23%;
-    --sidebar-ring: 40 50% 58%;
+    --sidebar-primary: 39.158 46.798% 60.196%;
+    --sidebar-primary-foreground: 210.000 33.333% 9.412%;
+    --sidebar-accent: 208.571 22.581% 18.235%;
+    --sidebar-accent-foreground: 41.538 44.828% 94.314%;
+    --sidebar-border: 208.889 18.881% 28.039%;
+    --sidebar-ring: 39.158 46.798% 60.196%;
   }
 
   .dark {
-    --background: 219 51% 9%;           /* #0B1322 midnight navy */
-    --foreground: 39 39% 93%;           /* #F4EFE6 warm off-white */
+    --background: 210.000 33.333% 9.412%;           /* #101820 graphite */
+    --foreground: 41.538 44.828% 94.314%;           /* #F7F3EA warm off-white */
 
-    --card: 219 48% 13%;                /* #111C30 navy card */
-    --card-foreground: 39 39% 93%;
+    --card: 208.235 24.638% 13.529%;                /* #1A232B graphite card */
+    --card-foreground: 41.538 44.828% 94.314%;
 
-    --popover: 219 48% 13%;
-    --popover-foreground: 39 39% 93%;
+    --popover: 208.235 24.638% 13.529%;
+    --popover-foreground: 41.538 44.828% 94.314%;
 
-    --primary: 40 50% 58%;              /* #C9A45C restrained gold */
-    --primary-foreground: 219 51% 9%;
+    --primary: 39.158 46.798% 60.196%;              /* #C9A86A restrained Champagne */
+    --primary-foreground: 210.000 33.333% 9.412%;
 
-    --secondary: 219 46% 16%;           /* #16233B panel */
-    --secondary-foreground: 39 39% 93%;
+    --secondary: 208.571 22.581% 18.235%;           /* #242F39 panel */
+    --secondary-foreground: 41.538 44.828% 94.314%;
 
-    --muted: 219 46% 16%;
-    --muted-foreground: 40 11% 67%;     /* warm grey, readable on navy */
+    --muted: 208.571 22.581% 18.235%;
+    --muted-foreground: 205.000 9.375% 74.902%;     /* warm grey, readable on graphite */
 
-    --accent: 219 40% 20%;              /* quiet navy highlight for menus */
-    --accent-foreground: 39 39% 93%;
+    --accent: 208.800 20.661% 23.725%;              /* quiet graphite highlight for menus */
+    --accent-foreground: 41.538 44.828% 94.314%;
 
-    --info: 206 73% 63%;                /* signal blue, data only */
-    --info-foreground: 219 51% 9%;
+    --info: 208.696 16.312% 72.353%;                /* light slate, data only */
+    --info-foreground: 210.000 33.333% 9.412%;
 
     --success: 150 45% 45%;
-    --success-foreground: 219 51% 9%;
+    --success-foreground: 210.000 33.333% 9.412%;
 
     --warning: 30 80% 60%;
-    --warning-foreground: 219 51% 9%;
+    --warning-foreground: 210.000 33.333% 9.412%;
 
     --destructive: 0 62% 50%;
-    --destructive-foreground: 39 39% 93%;
+    --destructive-foreground: 41.538 44.828% 94.314%;
 
-    --border: 220 35% 23%;              /* #26344F hairline */
-    --input: 219 46% 16%;
-    --ring: 40 50% 58%;
+    --border: 208.889 18.881% 28.039%;              /* #3A4855 hairline */
+    --input: 208.571 22.581% 18.235%;
+    --ring: 39.158 46.798% 60.196%;
 
-    --paper: 39 39% 93%;                /* off-white section */
-    --ink: 219 51% 9%;                  /* navy text on paper */
+    --paper: 41.538 44.828% 94.314%;                /* off-white section */
+    --slate: 209.032 14.554% 41.765%;            /* slate text on paper */
+    --ink: 210.000 33.333% 9.412%;                  /* graphite text on paper */
 
     --radius: 0.375rem;
 
-    --sidebar-background: 219 51% 9%;
+    --sidebar-background: 210.000 33.333% 9.412%;
     --sidebar-foreground: 39 20% 84%;
-    --sidebar-primary: 40 50% 58%;
-    --sidebar-primary-foreground: 219 51% 9%;
-    --sidebar-accent: 219 46% 16%;
-    --sidebar-accent-foreground: 39 39% 93%;
-    --sidebar-border: 220 35% 23%;
-    --sidebar-ring: 40 50% 58%;
+    --sidebar-primary: 39.158 46.798% 60.196%;
+    --sidebar-primary-foreground: 210.000 33.333% 9.412%;
+    --sidebar-accent: 208.571 22.581% 18.235%;
+    --sidebar-accent-foreground: 41.538 44.828% 94.314%;
+    --sidebar-border: 208.889 18.881% 28.039%;
+    --sidebar-ring: 39.158 46.798% 60.196%;
   }
 }
 
@@ -166,7 +168,7 @@
   /* Luxury dark gradient - subtle vignette */
   .corporate-gradient {
     background:
-      radial-gradient(ellipse at top, hsl(219 46% 14%) 0%, hsl(var(--background)) 70%);
+      radial-gradient(ellipse at top, hsl(var(--secondary)) 0%, hsl(var(--background)) 70%);
   }
 
   .corporate-card {
@@ -201,7 +203,7 @@
 }
 
 @layer utilities {
-  /* Flat navy card with a hairline border */
+  /* Flat graphite card with a hairline border */
   .glass-card {
     background: hsl(var(--card));
     border: 1px solid hsl(var(--border));
