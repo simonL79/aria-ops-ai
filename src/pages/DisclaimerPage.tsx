@@ -25,7 +25,6 @@ const DisclaimerPage = () => {
       seoTitle="Acceptable Use & Disclaimer: A.R.I.A™"
       seoDescription="Acceptable use rules and service disclaimer for the A.R.I.A™ reputation intelligence platform."
       path="/disclaimer"
-      seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         "@context": "https://schema.org",
         "@type": "WebPage",

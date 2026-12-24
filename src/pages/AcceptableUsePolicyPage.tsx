@@ -24,7 +24,6 @@ const AcceptableUsePolicyPage = () => {
       seoTitle="Acceptable Use Policy: A.R.I.A™"
       seoDescription="Acceptable Use Policy for A.R.I.A™ (Artificial Reputation Intelligence Agent): no unlawful suppression, harassment, impersonation or review manipulation."
       path="/acceptable-use"
-      seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         '@context': 'https://schema.org',
         '@type': 'WebPage',

@@ -29,7 +29,6 @@ const PrivacyPolicyPage = () => {
       seoTitle="Privacy Policy | A.R.I.A™ Reputation Intelligence"
       seoDescription="How A.R.I.A™ collects, processes and protects personal data in line with UK GDPR and ICO guidance."
       path="/privacy-policy"
-      seoImage="/lovable-uploads/37370275-bf62-4eab-b0e3-e184ce3fa142.png"
       jsonLd={{
         "@context": "https://schema.org",
         "@type": "WebPage",
