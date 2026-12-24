@@ -68,12 +68,12 @@ const Authentication = () => {
   const getAuthTypeMessage = () => {
     if (authType === 'recovery') {
       return (
-        <div className="mb-6 p-4 bg-blue-50 border border-blue-100 rounded-md">
+        <div className="mb-6 p-4 bg-card border border-border rounded-md">
           <div className="flex items-start">
-            <AlertCircle className="h-5 w-5 text-blue-500 mr-2 mt-0.5" />
+            <AlertCircle className="h-5 w-5 text-primary mr-2 mt-0.5" />
             <div>
-              <h3 className="font-medium text-blue-800">Password Reset</h3>
-              <p className="text-sm text-blue-600">
+              <h3 className="font-medium text-foreground">Password Reset</h3>
+              <p className="text-sm text-muted-foreground">
                 If you clicked a password reset link in your email, please enter your new password.
                 If no password form appears, the link may have expired. Try requesting a new reset link.
               </p>
@@ -85,12 +85,12 @@ const Authentication = () => {
 
     if (authType === 'magiclink') {
       return (
-        <div className="mb-6 p-4 bg-green-50 border border-green-100 rounded-md">
+        <div className="mb-6 p-4 bg-card border border-border rounded-md">
           <div className="flex items-start">
-            <CheckCircle className="h-5 w-5 text-green-500 mr-2 mt-0.5" />
+            <CheckCircle className="h-5 w-5 text-primary mr-2 mt-0.5" />
             <div>
-              <h3 className="font-medium text-green-800">Magic Link Authentication</h3>
-              <p className="text-sm text-green-600">
+              <h3 className="font-medium text-foreground">Magic Link Authentication</h3>
+              <p className="text-sm text-muted-foreground">
                 You've clicked a magic link. You should be signed in automatically.
                 If not, please try signing in again.
               </p>
@@ -102,12 +102,12 @@ const Authentication = () => {
 
     if (error) {
       return (
-        <div className="mb-6 p-4 bg-red-50 border border-red-100 rounded-md">
+        <div className="mb-6 p-4 bg-card border border-border rounded-md">
           <div className="flex items-start">
-            <AlertCircle className="h-5 w-5 text-red-500 mr-2 mt-0.5" />
+            <AlertCircle className="h-5 w-5 text-destructive mr-2 mt-0.5" />
             <div>
-              <h3 className="font-medium text-red-800">Authentication Error</h3>
-              <p className="text-sm text-red-600">
+              <h3 className="font-medium text-foreground">Authentication Error</h3>
+              <p className="text-sm text-muted-foreground">
                 {errorDescription || error || "An authentication error occurred. Please try again."}
               </p>
             </div>
@@ -120,7 +120,7 @@ const Authentication = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-background p-4">
+    <div className="public-site min-h-screen flex flex-col items-center justify-center bg-background p-4">
       <SEO title="Sign in: A.R.I.A™" description="Sign in to A.R.I.A™." path="/auth" noIndex />
 
       <div className="mb-8 flex flex-col items-center text-center">

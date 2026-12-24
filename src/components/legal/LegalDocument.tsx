@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import StickyHeader from '@/components/layout/StickyHeader';
-import Footer from '@/components/layout/Footer';
+import PublicLayout from '@/components/layout/PublicLayout';
 import SEO from '@/components/seo/SEO';
 
 export interface LegalSection {
@@ -47,19 +46,17 @@ const LegalDocument: React.FC<LegalDocumentProps> = ({
     });
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <PublicLayout>
       <SEO title={seoTitle} description={seoDescription} path={path} image={seoImage} jsonLd={jsonLd} />
-      <StickyHeader isScrolled={true} />
-
-      <main className="container mx-auto px-6 py-16 md:py-24">
+      <div className="container mx-auto px-6 py-12 md:py-24">
         <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-10">
           {/* Sticky ToC */}
           <aside className="lg:sticky lg:top-28 self-start">
-            <div className="rounded-xl border border-border/40 bg-card/60 backdrop-blur p-5">
-              <p className="text-xs uppercase tracking-[0.18em] text-primary/80 font-semibold mb-3">
+            <div className="rounded-md border border-border bg-card p-5">
+              <p className="text-[11px] uppercase tracking-[0.24em] text-primary font-medium mb-3">
                 Contents
               </p>
-              <nav className="flex flex-col gap-1.5 text-sm">
+              <nav className="flex flex-col text-sm">
                 {sections.map((s, i) => (
                   <a
                     key={s.id}
@@ -74,7 +71,7 @@ const LegalDocument: React.FC<LegalDocumentProps> = ({
                         }
                       }
                     }}
-                    className="text-muted-foreground hover:text-primary transition-colors leading-snug"
+                    className="py-1.5 text-muted-foreground hover:text-primary transition-colors leading-snug"
                   >
                     <span className="text-primary/70 mr-2 font-medium">
                       {String(i + 1).padStart(2, '0')}
@@ -87,20 +84,20 @@ const LegalDocument: React.FC<LegalDocumentProps> = ({
           </aside>
 
           {/* Document body */}
-          <article className="rounded-2xl border border-border/40 bg-card/80 backdrop-blur-sm p-8 md:p-12 shadow-2xl">
+          <article className="rounded-md border border-border bg-card p-6 md:p-12">
             <header className="mb-10 pb-8 border-b border-border/40">
-              <p className="text-xs uppercase tracking-[0.22em] text-primary font-semibold mb-3">
+              <p className="text-[11px] uppercase tracking-[0.24em] text-primary font-medium mb-3">
                 A.R.I.A™ Legal
               </p>
-              <h1 className="text-3xl md:text-5xl font-serif font-bold text-foreground leading-tight">
+              <h1 className="font-display text-3xl md:text-5xl text-foreground leading-tight">
                 {title}
               </h1>
-              <div className="mt-4 h-px w-24 bg-gradient-to-r from-primary via-primary/60 to-transparent" />
+              <div className="mt-4 h-px w-24 bg-primary/60" />
               <p className="mt-4 text-sm text-muted-foreground">
                 Last updated: {updated}
               </p>
               {intro && (
-                <p className="mt-6 text-base md:text-lg text-secondary-foreground/90 leading-relaxed">
+                <p className="mt-6 text-base md:text-lg text-muted-foreground leading-relaxed">
                   {intro}
                 </p>
               )}
@@ -126,10 +123,8 @@ const LegalDocument: React.FC<LegalDocumentProps> = ({
             )}
           </article>
         </div>
-      </main>
-
-      <Footer />
-    </div>
+      </div>
+    </PublicLayout>
   );
 };
 

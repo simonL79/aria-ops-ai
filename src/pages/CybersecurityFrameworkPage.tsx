@@ -5,7 +5,7 @@ import {
   Shield, Database, KeyRound, ServerCog, Brain, Activity,
   UserCheck, AlertTriangle, Network, Award, ArrowLeft, CheckCircle2
 } from 'lucide-react';
-import Footer from '@/components/layout/Footer';
+import PublicLayout from '@/components/layout/PublicLayout';
 
 interface Section {
   id: string;
@@ -275,10 +275,10 @@ const CybersecurityFrameworkPage = () => {
         <link rel="canonical" href="https://www.ariaops.co.uk/cybersecurity-framework" />
       </Helmet>
 
-      <div className="min-h-screen text-foreground">
+      <PublicLayout>
+      <div className="text-foreground">
         {/* Header */}
         <div className="relative border-b border-border">
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/10 via-transparent to-transparent pointer-events-none" />
           <div className="container mx-auto max-w-6xl px-6 py-16 relative">
             <Link
               to="/"
@@ -293,7 +293,7 @@ const CybersecurityFrameworkPage = () => {
                 Trust & Compliance
               </span>
             </div>
-            <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-6">
+            <h1 className="font-display text-4xl md:text-6xl mb-6">
               A.R.I.A™ Cybersecurity Framework
             </h1>
             <p className="text-lg md:text-xl text-foreground/70 max-w-3xl leading-relaxed">
@@ -311,7 +311,7 @@ const CybersecurityFrameworkPage = () => {
               <a
                 key={s.id}
                 href={`#${s.id}`}
-                className="group flex items-start gap-2 p-3 rounded-lg border border-border hover:border-primary/40 hover:bg-white/[0.02] transition-all"
+                className="group flex items-start gap-2 p-3 rounded-lg border border-border hover:border-primary/40 hover:bg-card transition-all"
               >
                 <span className="text-xs font-mono text-primary/70 mt-0.5">{s.number}</span>
                 <span className="text-sm text-foreground/80 group-hover:text-foreground transition-colors">
@@ -358,7 +358,7 @@ const CybersecurityFrameworkPage = () => {
                         {group.items.map((item, ii) => (
                           <li
                             key={ii}
-                            className="flex items-start gap-3 p-4 rounded-lg bg-white/[0.02] border border-border"
+                            className="flex items-start gap-3 p-4 rounded-lg bg-card border border-border"
                           >
                             <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
                             <span className="text-foreground/85 leading-relaxed">{item}</span>
@@ -374,7 +374,7 @@ const CybersecurityFrameworkPage = () => {
 
           {/* Next Steps */}
           <section id="next-steps" className="scroll-mt-24">
-            <div className="rounded-2xl border border-primary/30 bg-gradient-to-br from-primary/10 to-transparent p-8 md:p-10">
+            <div className="rounded-md border border-primary/40 bg-card p-6 md:p-10">
               <div className="text-xs uppercase tracking-[0.2em] text-primary mb-3">
                 Roadmap
               </div>
@@ -394,8 +394,8 @@ const CybersecurityFrameworkPage = () => {
 
         </div>
 
-        <Footer />
       </div>
+      </PublicLayout>
     </>
   );
 };

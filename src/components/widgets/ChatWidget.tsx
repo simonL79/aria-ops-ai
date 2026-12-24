@@ -118,7 +118,7 @@ const ChatWidget = () => {
         {open ? <X className="h-6 w-6" /> : (
           <>
             <MessageCircle className="h-6 w-6" />
-            <span className="absolute -top-1 -right-1 w-3 h-3 bg-emerald-400 rounded-full animate-pulse" />
+            <span className="absolute -top-1 -right-1 w-3 h-3 bg-primary rounded-full" />
           </>
         )}
       </button>
@@ -133,8 +133,8 @@ const ChatWidget = () => {
             </div>
             <div>
               <p className="text-foreground text-sm font-semibold">A.R.I.A™ Assistant</p>
-              <p className="text-emerald-400 text-xs flex items-center gap-1">
-                <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse" /> Online
+              <p className="text-muted-foreground text-xs flex items-center gap-1">
+                <span className="w-1.5 h-1.5 bg-primary rounded-full" /> Online
               </p>
             </div>
           </div>

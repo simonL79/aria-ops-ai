@@ -18,7 +18,6 @@ import {
 import ScrollSpy from '@/components/sections/ScrollSpy';
 import SectionDivider from '@/components/ui/SectionDivider';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
-import CinematicImage from '@/components/ui/CinematicImage';
 import LeadCaptureSection, { type LeadCaptureConfig } from '@/components/sections/LeadCaptureSection';
 import ogImage from '@/assets/og/aria-shield.png';
 
@@ -193,7 +192,6 @@ const AriaShieldPage: React.FC = () => {
       <article className="text-foreground">
         {/* Hero */}
         <section className="relative overflow-hidden">
-          <CinematicImage variant="hero" priority className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-50" />
           <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/60 to-background" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,hsl(var(--primary)/0.10),transparent_60%)]" aria-hidden />
           <div

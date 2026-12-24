@@ -57,77 +57,54 @@ const ScanRequestForm = () => {
   };
 
   return (
-    <section id="scan-form" className="relative bg-[#0A0F2C] py-12 sm:py-16 md:py-24 px-4 sm:px-6 text-center scroll-mt-16 overflow-hidden">
-      {/* Animated grid overlay */}
-      <div className="absolute inset-0 opacity-10">
-        <div className="grid grid-cols-12 h-full">
-          {Array.from({ length: 60 }).map((_, i) => (
-            <div key={i} className="border-r border-b border-[#247CFF]/20"></div>
-          ))}
-        </div>
-      </div>
-      
-      {/* Pulsing surveillance nodes */}
-      <div className="absolute top-1/4 left-0 w-4 h-4 bg-[#247CFF] rounded-full animate-pulse shadow-lg shadow-[#247CFF]/50"></div>
-      <div className="absolute bottom-1/4 right-0 w-6 h-6 bg-[#38C172] rounded-full animate-pulse shadow-lg shadow-[#38C172]/50"></div>
-      <div className="absolute top-1/3 right-1/3 w-3 h-3 bg-[#247CFF] rounded-full animate-pulse"></div>
-      
-      <div className="container mx-auto max-w-3xl relative z-10">
-        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-black mb-6 sm:mb-8 text-white font-['Space_Grotesk'] tracking-tight px-2">
-          REQUEST YOUR FREE A.R.I.A™ SCAN
-        </h2>
-        <div className="w-24 sm:w-32 h-1 bg-gradient-to-r from-[#247CFF] to-[#38C172] mx-auto mb-8 sm:mb-12 md:mb-16"></div>
-        
+    <section id="scan-form" className="scroll-mt-20 bg-paper py-16 text-ink md:py-24">
+      <div className="container mx-auto max-w-2xl px-6">
+        <p className="text-[11px] font-medium uppercase tracking-[0.24em] text-slate">Scan request</p>
+        <h2 className="mt-4 font-display text-3xl leading-tight text-ink md:text-5xl">Request an A.R.I.A™ scan</h2>
+        <p className="mt-4 text-base leading-relaxed text-slate">
+          Leave your name and email and we will prepare your request as an email for you to send.
+        </p>
+
         {draft ? (
-          <div className="mx-2 sm:mx-0">
+          <div className="mt-8 text-foreground">
             <EnquiryEmailReady draft={draft} saved={saved} onEdit={() => setDraft(null)} />
           </div>
         ) : (
-          <div className="bg-[#1C1C1E]/80 backdrop-blur-md rounded-2xl sm:rounded-3xl shadow-2xl p-6 sm:p-10 md:p-16 border border-[#247CFF]/30 hover:border-[#247CFF]/50 transition-border duration-500 mx-2 sm:mx-0">
-            <form onSubmit={handleSubmit} className="space-y-6 sm:space-y-8 md:space-y-10">
-              <div className="group">
-                <input 
-                  name="full_name"
-                  className="w-full p-4 sm:p-6 md:p-8 rounded-xl sm:rounded-2xl border-2 border-[#247CFF]/30 bg-[#0A0F2C]/50 backdrop-blur-sm text-white placeholder-[#D8DEE9]/70 focus:border-[#247CFF] focus:shadow-[0_0_20px_rgba(36,124,255,0.3)] focus:bg-[#0A0F2C]/70 transition-all duration-300 text-base sm:text-lg md:text-xl group-hover:border-[#247CFF]/50 font-['Inter']" 
-                  type="text" 
-                  placeholder="Your Full Name" 
-                  required 
-                />
-              </div>
-              <div className="group">
-                <input 
-                  name="email"
-                  className="w-full p-4 sm:p-6 md:p-8 rounded-xl sm:rounded-2xl border-2 border-[#247CFF]/30 bg-[#0A0F2C]/50 backdrop-blur-sm text-white placeholder-[#D8DEE9]/70 focus:border-[#38C172] focus:shadow-[0_0_20px_rgba(56,193,114,0.3)] focus:bg-[#0A0F2C]/70 transition-all duration-300 text-base sm:text-lg md:text-xl group-hover:border-[#247CFF]/50 font-['Inter']" 
-                  type="email" 
-                  placeholder="Your Email Address" 
-                  required 
-                />
-              </div>
-              <div className="flex justify-center pt-4 sm:pt-6">
-                <Button 
-                  type="submit" 
-                  className="group w-full max-w-sm sm:max-w-md md:max-w-lg bg-[#247CFF] hover:bg-[#247CFF]/90 text-white font-bold py-6 sm:py-8 md:py-10 px-8 sm:px-12 md:px-16 text-base sm:text-lg md:text-xl lg:text-2xl rounded-2xl sm:rounded-3xl border border-[#247CFF]/50 hover:border-[#247CFF] hover:shadow-[0_0_40px_rgba(36,124,255,0.5)] transition-all duration-300 transform hover:scale-105 font-['Space_Grotesk'] tracking-wide sm:tracking-widest uppercase"
-                  disabled={isSubmitting}
-                >
-                  {isSubmitting ? (
-                    <div className="flex items-center justify-center">
-                      <div className="w-6 sm:w-8 h-6 sm:h-8 border-3 border-white/30 border-t-white rounded-full animate-spin mr-3 sm:mr-4"></div>
-                      <span className="text-sm sm:text-base md:text-lg lg:text-xl">PREPARING...</span>
-                    </div>
-                  ) : (
-                    <div className="flex items-center justify-center">
-                      <div className="w-3 sm:w-4 h-3 sm:h-4 bg-white rounded-full mr-3 sm:mr-4 group-hover:animate-pulse shadow-lg"></div>
-                      <span className="text-sm sm:text-base md:text-lg lg:text-xl">SCAN ME</span>
-                    </div>
-                  )}
-                </Button>
-              </div>
-              <p className="text-sm text-[#D8DEE9]/80 font-['Inter']">
-                This prepares an email in your own email app to{' '}
-                <a href={ENQUIRY_MAILTO} className="underline text-white">{ENQUIRY_EMAIL}</a>. Nothing is sent until you send it.
-              </p>
-            </form>
-          </div>
+          <form onSubmit={handleSubmit} className="mt-8 space-y-5">
+            <div>
+              <label htmlFor="scan-full-name" className="block text-sm font-medium text-ink">Full name</label>
+              <input
+                id="scan-full-name"
+                name="full_name"
+                type="text"
+                autoComplete="name"
+                required
+                className="mt-2 block h-12 w-full rounded-sm border border-slate/40 bg-transparent px-4 text-base text-ink placeholder:text-slate focus:border-ink focus:outline-none focus:ring-2 focus:ring-primary"
+              />
+            </div>
+            <div>
+              <label htmlFor="scan-email" className="block text-sm font-medium text-ink">Email address</label>
+              <input
+                id="scan-email"
+                name="email"
+                type="email"
+                autoComplete="email"
+                required
+                className="mt-2 block h-12 w-full rounded-sm border border-slate/40 bg-transparent px-4 text-base text-ink placeholder:text-slate focus:border-ink focus:outline-none focus:ring-2 focus:ring-primary"
+              />
+            </div>
+            <Button
+              type="submit"
+              disabled={isSubmitting}
+              className="h-12 w-full rounded-sm bg-ink px-8 text-base font-medium text-paper hover:bg-ink/90 sm:w-auto"
+            >
+              {isSubmitting ? 'Preparing your email' : 'Prepare my scan request'}
+            </Button>
+            <p className="text-sm leading-relaxed text-slate">
+              This prepares an email in your own email app to{' '}
+              <a href={ENQUIRY_MAILTO} className="font-medium text-ink underline underline-offset-4">{ENQUIRY_EMAIL}</a>. Nothing is sent until you send it.
+            </p>
+          </form>
         )}
       </div>
     </section>

@@ -1,8 +1,7 @@
 
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import StickyHeader from '@/components/layout/StickyHeader';
-import Footer from '@/components/layout/Footer';
+import PublicLayout from '@/components/layout/PublicLayout';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -66,21 +65,17 @@ const RequestDataAccessPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <PublicLayout>
       <SEO
         title="Request Data Access: A.R.I.A™ Subject Access Request"
         description="Prepare a UK GDPR data request to A.R.I.A™ by email to simon@ariaops.co.uk."
         path="/request-data-access"
       />
-      {/* Sticky Navigation */}
-      <StickyHeader isScrolled={true} />
-
-      {/* Main Content */}
-      <main className="container mx-auto px-6 py-16 md:py-24">
+      <div className="container mx-auto px-6 py-12 md:py-24">
         <div className="max-w-2xl mx-auto">
           <div className="flex items-center gap-3 mb-8">
-            <Shield className="h-8 w-8 text-blue-600" />
-            <h1 className="text-3xl font-bold text-premium-black">GDPR Data Request</h1>
+            <Shield className="h-7 w-7 shrink-0 text-primary" />
+            <h1 className="font-display text-3xl md:text-4xl text-foreground">GDPR Data Request</h1>
           </div>
 
           <Button
@@ -206,7 +201,7 @@ const RequestDataAccessPage = () => {
                   
                   <Button 
                     type="submit" 
-                    variant="deliver" 
+                    variant="default" 
                     className="w-full"
                   >
                     <Send className="mr-2 h-4 w-4" />
@@ -231,11 +226,8 @@ const RequestDataAccessPage = () => {
             </p>
           </div>
         </div>
-      </main>
-
-      {/* Footer */}
-      <Footer />
-    </div>
+      </div>
+    </PublicLayout>
   );
 };
 

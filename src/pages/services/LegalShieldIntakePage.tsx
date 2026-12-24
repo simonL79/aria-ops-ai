@@ -978,7 +978,7 @@ const LegalShieldIntakePage = () => {
                         </label>
                       ))}
                       {!allDisclaimersAgreed && (
-                        <p className="text-xs text-amber-500">
+                        <p className="text-xs text-primary">
                           You must agree to all disclaimers above before submitting.
                         </p>
                       )}

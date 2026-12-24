@@ -111,7 +111,7 @@ export default function IntelligenceItemPage() {
         <IntelBreadcrumbs crumbs={crumbs} className="mb-6" />
 
         {item.is_seed_content && (
-          <div className="mb-6 flex items-start gap-2 rounded-lg border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-sm text-amber-200">
+          <div className="mb-6 flex items-start gap-2 rounded-lg border border-primary/40 bg-primary/10 px-4 py-3 text-sm text-foreground">
             <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
             <p>
               <span className="font-semibold">Demo / template content.</span> This is unverified template material, excluded from search indexing. Populate with fact-checked, legally-reviewed content before publishing.

@@ -70,12 +70,12 @@ const UnsubscribePage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background text-foreground flex items-center justify-center px-6">
+    <div className="public-site min-h-screen bg-background text-foreground flex items-center justify-center px-6">
       <SEO title="Unsubscribe: A.R.I.A™" description="Unsubscribe from A.R.I.A™ communications." path="/unsubscribe" noIndex />
       <Card className="bg-card border-border p-8 max-w-md w-full text-center">
         {status === 'loading' && (
           <>
-            <Loader2 className="h-10 w-10 animate-spin text-orange-500 mx-auto mb-4" />
+            <Loader2 className="h-10 w-10 animate-spin text-primary mx-auto mb-4" />
             <p className="text-muted-foreground">Validating your request...</p>
           </>
         )}
@@ -98,7 +98,7 @@ const UnsubscribePage = () => {
 
         {status === 'success' && (
           <>
-            <CheckCircle className="h-12 w-12 text-green-500 mx-auto mb-4" />
+            <CheckCircle className="h-12 w-12 text-primary mx-auto mb-4" />
             <h1 className="text-2xl font-bold text-foreground mb-2">Unsubscribed</h1>
             <p className="text-muted-foreground">You've been successfully unsubscribed.</p>
           </>
@@ -106,7 +106,7 @@ const UnsubscribePage = () => {
 
         {status === 'already_unsubscribed' && (
           <>
-            <CheckCircle className="h-12 w-12 text-gray-500 mx-auto mb-4" />
+            <CheckCircle className="h-12 w-12 text-muted-foreground mx-auto mb-4" />
             <h1 className="text-2xl font-bold text-foreground mb-2">Already Unsubscribed</h1>
             <p className="text-muted-foreground">You've already been unsubscribed from our emails.</p>
           </>
@@ -114,7 +114,7 @@ const UnsubscribePage = () => {
 
         {status === 'invalid' && (
           <>
-            <XCircle className="h-12 w-12 text-red-500 mx-auto mb-4" />
+            <XCircle className="h-12 w-12 text-destructive mx-auto mb-4" />
             <h1 className="text-2xl font-bold text-foreground mb-2">Invalid Link</h1>
             <p className="text-muted-foreground">This unsubscribe link is invalid or has expired.</p>
           </>
@@ -122,7 +122,7 @@ const UnsubscribePage = () => {
 
         {status === 'error' && (
           <>
-            <XCircle className="h-12 w-12 text-red-500 mx-auto mb-4" />
+            <XCircle className="h-12 w-12 text-destructive mx-auto mb-4" />
             <h1 className="text-2xl font-bold text-foreground mb-2">Something Went Wrong</h1>
             <p className="text-muted-foreground">Please try again later or contact support.</p>
           </>

@@ -258,8 +258,8 @@ const ConcernSubmissionForm = () => {
     <div className="max-w-2xl mx-auto">
       <div className="text-center mb-8">
         <div className="flex items-center justify-center gap-2 mb-4">
-          <AlertTriangle className="h-8 w-8 text-primary" />
-          <h2 className="text-3xl font-bold text-foreground">Submit a Concern</h2>
+          <AlertTriangle className="h-7 w-7 shrink-0 text-primary" aria-hidden />
+          <h1 className="font-display text-3xl md:text-4xl text-foreground">Submit a Concern</h1>
         </div>
         <p className="text-lg text-muted-foreground">
           Report reputational threats or legal issues targeting you, your brand, or your organisation.

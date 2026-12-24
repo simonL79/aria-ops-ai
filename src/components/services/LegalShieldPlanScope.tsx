@@ -58,7 +58,7 @@ const LegalShieldPlanScope = ({ showLink = false }: { showLink?: boolean }) => (
         <ul className="space-y-2">
           {LEGAL_SHIELD_EXCLUSIONS.map((item) => (
             <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
-              <X className="h-4 w-4 text-destructive mt-0.5 shrink-0" />
+              <X className="h-4 w-4 text-muted-foreground mt-0.5 shrink-0" />
               <span>{item}</span>
             </li>
           ))}

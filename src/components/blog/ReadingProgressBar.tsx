@@ -37,7 +37,7 @@ const ReadingProgressBar = ({ containerRef }: ReadingProgressBarProps) => {
   return (
     <div className="fixed top-0 left-0 w-full h-[3px] z-50 bg-transparent">
       <div
-        className="h-full bg-orange-500 transition-[width] duration-150 ease-out"
+        className="h-full bg-primary transition-[width] duration-150 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>

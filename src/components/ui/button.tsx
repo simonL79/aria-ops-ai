@@ -10,22 +10,22 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90 transform hover:scale-105 transition-all duration-200",
+        default: "bg-primary text-primary-foreground hover:bg-primary/90",
         destructive:
-          "bg-destructive text-destructive-foreground hover:bg-destructive/90 transform hover:scale-105 transition-all duration-200",
+          "bg-destructive text-destructive-foreground hover:bg-destructive/90",
         outline:
-          "border-2 border-input bg-background hover:bg-accent hover:text-accent-foreground transform hover:scale-105 transition-all duration-200",
+          "border-2 border-input bg-background hover:bg-accent hover:text-accent-foreground",
         secondary:
-          "bg-secondary text-secondary-foreground hover:bg-secondary/80 transform hover:scale-105 transition-all duration-200",
+          "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        premium: "bg-gradient-to-br from-premium-darkGray via-premium-gray to-premium-black text-white hover:shadow-md transform hover:scale-105 transition-all duration-200",
-        action: "bg-blue-600 text-white hover:bg-blue-700 transform hover:scale-105 transition-all duration-200 shadow-md hover:shadow-lg",
-        scan: "bg-emerald-600 text-white hover:bg-emerald-700 transform hover:scale-105 transition-all duration-200 shadow-md hover:shadow-lg font-bold",
-        generate: "bg-purple-600 text-white hover:bg-purple-700 transform hover:scale-105 transition-all duration-200 shadow-md hover:shadow-lg font-bold",
-        escalate: "bg-amber-600 text-white hover:bg-amber-500 transform hover:scale-105 transition-all duration-200 shadow-md hover:shadow-lg",
-        dismiss: "bg-gray-500 text-white hover:bg-gray-600 transform hover:scale-105 transition-all duration-200",
-        deliver: "bg-indigo-600 text-white hover:bg-indigo-700 transform hover:scale-105 transition-all duration-200 shadow-md hover:shadow-lg font-bold"
+        premium: "bg-gradient-to-br from-premium-darkGray via-premium-gray to-premium-black text-white hover:shadow-md",
+        action: "bg-blue-600 text-white hover:bg-blue-700 shadow-md hover:shadow-lg",
+        scan: "bg-emerald-600 text-white hover:bg-emerald-700 shadow-md hover:shadow-lg font-bold",
+        generate: "bg-purple-600 text-white hover:bg-purple-700 shadow-md hover:shadow-lg font-bold",
+        escalate: "bg-amber-600 text-white hover:bg-amber-500 shadow-md hover:shadow-lg",
+        dismiss: "bg-gray-500 text-white hover:bg-gray-600",
+        deliver: "bg-indigo-600 text-white hover:bg-indigo-700 shadow-md hover:shadow-lg font-bold"
       },
       size: {
         default: "h-10 px-4 py-2",

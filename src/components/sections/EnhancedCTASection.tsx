@@ -1,94 +1,58 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Button } from "@/components/ui/button";
-import { Check, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import Reveal, { Eyebrow } from '@/components/home/Reveal';
+import { BILLING_TERMS } from '@/lib/brand';
 
-const EnhancedCTASection = () => {
-  return (
-    <section id="enhanced-cta" className="py-24 text-center bg-gradient-to-r from-premium-black to-premium-darkGray text-foreground">
-      <div className="container mx-auto px-6">
-        <h2 className="text-3xl md:text-5xl font-bold mb-6 text-shadow">Take Control of Your Online Reputation Today</h2>
-        <p className="text-lg md:text-xl mb-12 max-w-2xl mx-auto text-foreground">
-          Don't let others define your digital presence. Get ahead of potential threats and take charge of your narrative.
-        </p>
-        
-        <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto mb-12">
-          <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 flex flex-col items-center text-center">
-            <div className="bg-blue-600 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-              <span className="text-foreground font-bold text-lg">1</span>
-            </div>
-            <h3 className="text-xl font-bold mb-2 text-foreground">Request Your Scan</h3>
-            <p className="text-foreground mb-4">Get a comprehensive analysis of your current online presence.</p>
-            <Button asChild variant="outline" className="mt-auto border-white text-foreground hover:bg-white hover:text-premium-darkGray">
-              <Link to="/scan">Start Here</Link>
-            </Button>
-          </div>
-          
-          <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 flex flex-col items-center text-center">
-            <div className="bg-blue-600 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-              <span className="text-foreground font-bold text-lg">2</span>
-            </div>
-            <h3 className="text-xl font-bold mb-2 text-foreground">Review Your Report</h3>
-            <p className="text-foreground mb-4">Understand your risks and opportunities with our detailed analysis.</p>
-            <Button asChild variant="outline" className="mt-auto border-white text-foreground hover:bg-white hover:text-premium-darkGray">
-              <Link to="/blog">Learn More</Link>
-            </Button>
-          </div>
-          
-          <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 flex flex-col items-center text-center">
-            <div className="bg-blue-600 rounded-full w-12 h-12 flex items-center justify-center mb-4">
-              <span className="text-foreground font-bold text-lg">3</span>
-            </div>
-            <h3 className="text-xl font-bold mb-2 text-foreground">Take Action</h3>
-            <p className="text-foreground mb-4">Implement our recommendations or let us handle it for you.</p>
-            <Button asChild variant="outline" className="mt-auto border-white text-foreground hover:bg-white hover:text-premium-darkGray">
-              <Link to="/pricing">View Plans</Link>
-            </Button>
-          </div>
-        </div>
-        
-        <div className="space-y-6">
-          <Button asChild size="lg" className="bg-white text-premium-black px-12 py-7 text-lg font-bold rounded-md shadow-lg hover:bg-gray-200 hover:shadow-xl transition-all duration-300">
-            <Link to="/scan" className="flex items-center">
-              Get Your Free Reputation Scan <ArrowRight className="ml-2 h-5 w-5" />
+const NEXT = [
+  {
+    title: 'Compare the plans',
+    body: 'Monitor, Protect and Defend, side by side, with what each includes.',
+    to: '/pricing',
+    label: 'View pricing',
+  },
+  {
+    title: 'Legal Shield',
+    body: 'General legal information, evidence organisation and solicitor hand-off. Not a law firm and not legal advice.',
+    to: '/services/legal-shield',
+    label: 'Read about Legal Shield',
+  },
+  {
+    title: 'Speak in confidence',
+    body: 'Tell us what concerns you. Your enquiry is prepared as an email for you to send.',
+    to: '/#assessment',
+    label: 'Confidential assessment',
+  },
+];
+
+const EnhancedCTASection = () => (
+  <section id="enhanced-cta" className="border-t border-border py-16 md:py-24">
+    <div className="container mx-auto px-6">
+      <Reveal>
+        <Eyebrow>Next</Eyebrow>
+        <h2 className="mt-4 max-w-2xl font-display text-3xl leading-tight text-foreground md:text-5xl">
+          Where to go from here
+        </h2>
+      </Reveal>
+
+      <div className="mt-10 grid gap-6 md:grid-cols-3">
+        {NEXT.map((item) => (
+          <div key={item.title} className="flex flex-col border-t border-primary/50 pt-6">
+            <h3 className="font-display text-2xl text-foreground">{item.title}</h3>
+            <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
+            <Link
+              to={item.to}
+              className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-primary underline-offset-4 hover:underline"
+            >
+              {item.label} <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
-          </Button>
-          
-          <p className="text-sm text-foreground mt-4">
-            No credit card required.
-          </p>
-          
-          <div className="flex flex-wrap items-center justify-center gap-6 mt-8">
-            <div className="flex items-center gap-2 text-sm">
-              <Check className="h-5 w-5 text-green-400" />
-              <span className="text-foreground">Free initial scan</span>
-            </div>
-            <div className="flex items-center gap-2 text-sm">
-              <Check className="h-5 w-5 text-green-400" />
-              <span className="text-foreground">Clear monthly terms</span>
-            </div>
-            <div className="flex items-center gap-2 text-sm">
-              <Check className="h-5 w-5 text-green-400" />
-              <span className="text-foreground">Continuous monitoring</span>
-            </div>
-            <div className="flex items-center gap-2 text-sm">
-              <Check className="h-5 w-5 text-green-400" />
-              <span className="text-foreground">Expert recommendations</span>
-            </div>
           </div>
-          
-          <div className="inline-block mt-8">
-            <Button asChild variant="link" className="text-foreground hover:text-foreground">
-              <Link to="/contact" className="flex items-center">
-                Or schedule a 1-on-1 consultation <ArrowRight className="ml-1 h-4 w-4" />
-              </Link>
-            </Button>
-          </div>
-        </div>
+        ))}
       </div>
-    </section>
-  );
-};
+
+      <p className="mt-10 max-w-3xl text-sm leading-relaxed text-muted-foreground">{BILLING_TERMS}</p>
+    </div>
+  </section>
+);
 
 export default EnhancedCTASection;

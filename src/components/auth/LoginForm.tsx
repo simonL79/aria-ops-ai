@@ -194,7 +194,7 @@ const LoginForm = ({ defaultSignUp = false }: LoginFormProps) => {
         <h3 className="text-lg font-medium">Sign in with Magic Link</h3>
         
         {magicLinkSent ? (
-          <div className="p-4 bg-green-50 border border-green-100 rounded-md text-green-800">
+          <div className="p-4 bg-card border border-border rounded-md text-foreground">
             <p className="mb-2 font-medium">Magic link sent!</p>
             <p className="text-sm mb-3">Please check your email inbox (and spam folder) for the magic link to sign in.</p>
             <Button 
@@ -222,7 +222,7 @@ const LoginForm = ({ defaultSignUp = false }: LoginFormProps) => {
                     <FormLabel>Email</FormLabel>
                     <FormControl>
                       <div className="relative">
-                        <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-500" />
+                        <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                         <Input 
                           placeholder="name@example.com" 
                           className="pl-10"
@@ -272,7 +272,7 @@ const LoginForm = ({ defaultSignUp = false }: LoginFormProps) => {
         <h3 className="text-lg font-medium">Reset your password</h3>
         
         {resetSent ? (
-          <div className="p-4 bg-green-50 border border-green-100 rounded-md text-green-800">
+          <div className="p-4 bg-card border border-border rounded-md text-foreground">
             <p className="mb-2 font-medium">Reset link sent!</p>
             <p className="text-sm mb-3">Please check your email inbox (and spam folder) for the password reset link.</p>
             <Button 
@@ -300,7 +300,7 @@ const LoginForm = ({ defaultSignUp = false }: LoginFormProps) => {
                     <FormLabel>Email</FormLabel>
                     <FormControl>
                       <div className="relative">
-                        <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-500" />
+                        <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
                         <Input 
                           placeholder="name@example.com" 
                           className="pl-10"

@@ -5,7 +5,6 @@ import SEO from '@/components/seo/SEO';
 import LegalShieldEscalationWorkflow from '@/components/services/LegalShieldEscalationWorkflow';
 import SectionDivider from '@/components/ui/SectionDivider';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
-import CinematicImage, { CINEMATIC_VARIANTS } from '@/components/ui/CinematicImage';
 import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
 import StickyPricingBar from '@/components/widgets/StickyPricingBar';
@@ -282,15 +281,6 @@ const LegalShieldPage = () => {
         {/* Preload the AVIF hero so the LCP image is discovered before JS/CSS
             parse. AVIF-only preload avoids a duplicate WebP fetch on capable
             browsers; non-AVIF browsers fall back to the <picture> WebP/JPEG. */}
-        <link
-          rel="preload"
-          as="image"
-          type="image/avif"
-          // @ts-expect-error imagesrcset/imagesizes are valid on preload links
-          imagesrcset={CINEMATIC_VARIANTS.hero.avif}
-          imagesizes="100vw"
-          fetchpriority="high"
-        />
       </Helmet>
       <SEO
         title="ARIA Legal Shield™: Legal Information and Evidence Preparation Before You See a Solicitor"
@@ -302,7 +292,6 @@ const LegalShieldPage = () => {
       <article className="text-foreground">
         {/* Hero */}
         <section className="relative overflow-hidden">
-          <CinematicImage variant="hero" priority className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-50" />
           <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/60 to-background" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,hsl(var(--primary)/0.10),transparent_60%)]" aria-hidden />
           <div
@@ -518,14 +507,14 @@ const LegalShieldPage = () => {
                 tone === 'green'
                   ? 'border-primary/50'
                   : tone === 'amber'
-                  ? 'border-amber-500/40'
-                  : 'border-destructive/40';
+                  ? 'border-border'
+                  : 'border-border';
               const dot =
                 tone === 'green'
                   ? 'bg-primary'
                   : tone === 'amber'
-                  ? 'bg-amber-500'
-                  : 'bg-destructive';
+                  ? 'bg-info'
+                  : 'bg-muted-foreground';
               return (
                 <div key={title} className={`glass-card ${accent} p-6 flex flex-col`}>
                   <div className="flex items-center gap-2 mb-3">
@@ -588,9 +577,9 @@ const LegalShieldPage = () => {
             From everyday consumer issues to complex commercial matters, general information and
             structured preparation across the situations that matter most.
           </p>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {supportAreas.map(({ icon: Icon, title, items, href, linkLabel }) => (
-              <div key={title} className="glass-card p-6 flex flex-col">
+              <div key={title} className="glass-card min-w-0 p-6 flex flex-col">
                 <div className="flex items-center gap-3 mb-4">
                   <Icon className="h-6 w-6 text-primary shrink-0" />
                   <h3 className="text-lg font-bold">{title}</h3>
@@ -603,7 +592,7 @@ const LegalShieldPage = () => {
                     </li>
                   ))}
                 </ul>
-                <Button asChild variant="outline" className="mt-auto w-full group">
+                <Button asChild variant="outline" className="mt-auto h-auto min-h-11 w-full whitespace-normal py-2 text-center group">
                   <Link to={href}>
                     {linkLabel}
                     <ArrowRight className="ml-2 h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -679,7 +668,6 @@ const LegalShieldPage = () => {
         {/* CTA */}
         <section className="container mx-auto px-6 py-16 max-w-4xl">
           <div className="glass-card border-primary/30 p-10 md:p-14 text-center relative overflow-hidden">
-            <CinematicImage variant="cta" className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-50" />
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,hsl(var(--primary)/0.12),transparent_70%)]" aria-hidden />
             <div className="relative">
               <Mail className="h-10 w-10 text-primary mx-auto mb-4" />
