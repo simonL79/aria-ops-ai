@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import PublicLayout from '@/components/layout/PublicLayout';
 import { Button } from '@/components/ui/button';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, MapPin } from 'lucide-react';
 import SEO from '@/components/seo/SEO';
 import RelatedLinks, { CORE_LINKS } from '@/components/seo/RelatedLinks';
 import EnquiryEmailReady from '@/components/forms/EnquiryEmailReady';
@@ -66,21 +66,11 @@ const ContactPage = () => {
                 </div>
                 
                 <div className="flex flex-col items-center space-y-4">
-                  <Phone className="h-6 w-6 text-primary" />
-                  <div>
-                    <h2 className="font-sans text-lg font-semibold mb-2 text-foreground">Call Us</h2>
-                    <p className="text-muted-foreground">Available upon request</p>
-                  </div>
-                </div>
-                
-                <div className="flex flex-col items-center space-y-4">
                   <MapPin className="h-6 w-6 text-primary" />
-                  <div>
-                    <h2 className="font-sans text-lg font-semibold mb-2 text-foreground">Locations</h2>
-                    <p className="text-muted-foreground">United Kingdom</p>
-                    <p className="text-muted-foreground">New York</p>
-                    <p className="text-muted-foreground">Los Angeles</p>
-                  </div>
+                  <p className="text-muted-foreground">
+                    United Kingdom based, available worldwide. Contact by email:{' '}
+                    <a href={ENQUIRY_MAILTO} className="text-primary underline break-all">{ENQUIRY_EMAIL}</a>
+                  </p>
                 </div>
               </div>
               
